@@ -1,0 +1,952 @@
+.ofmas-container-Rosania {
+    background-image: url('../img/fondoRosania.jpeg');
+    padding: 100px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: -1;
+}
+
+.ofmas-container-mariscal {
+    background-image: url('../img/fondoMariscal.jpg');
+    padding: 100px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: -1;
+}
+
+.prev-btn-rosania:hover,
+.next-btn-rosania:hover {
+    background-color: transparent;
+}
+
+.decoracion-rosania {
+    width: 4%;
+    height: auto;
+}
+
+.gridmar-rosania {
+    display: grid;
+    grid-template-columns: repeat(3, 25em);
+    gap: 20px;
+    justify-items: center;
+}
+
+.ofmas-title {
+    margin-left: 250px;
+}
+
+.card-title-office-rosania {
+    font-size: 4.4rem;
+    line-height: 1;
+    font-family: 'ITC Bauhaus', Arial, sans-serif;
+    color: white;
+}
+
+.card-title-office-rosania span {
+    font-size: 4.5rem;
+    display: block;
+    margin-left: 0.2em;
+
+}
+
+.cardmar-rosania {
+    background-color: white;
+    padding: 15px 15px 15px 15px;
+    border-radius: 15px;
+}
+
+.content-container-rosania {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.item-image-Rosania {
+    width: 170px;
+    height: 170px;
+    border-radius: 10px;
+}
+
+.icon-Rosania {
+    margin-left: 73px;
+    margin-bottom: 10px;
+    margin-top: -19px;
+    width: 50px;
+    height: 50px;
+    transform: scale(1.7);
+}
+
+.item-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    /* Alinea el contenido al inicio del contenedor */
+}
+
+.item-name-rosania {
+    font-size: 29px;
+    font-family: 'ITC Bauhaus', Arial, sans-serif;
+    margin-top: 5px;
+    margin-left: 10px;
+}
+
+.btn-rosania-grid {
+    background-color: #648dcb;
+    color: white;
+    font-family: 'ITC Bauhaus';
+    margin-top: 0;
+    font-size: 15px;
+    padding: 5px 20px;
+    border-radius: 50px;
+    margin-left: 20px;
+}
+
+.prev-btn-rosania,
+.next-btn-rosania {
+    position: absolute;
+    top: 58%;
+    transform: translateY(-50%);
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+    font-size: 2.5rem;
+    color: #000000;
+    z-index: 2;
+    opacity: 0.8;
+}
+
+.prev-btn-rosania {
+    left: 10px;
+}
+
+.next-btn-rosania {
+    right: 10px;
+}
+
+
+.btn-AllSpace {
+    margin-top: 60px;
+    background-color: gainsboro;
+    color: black;
+    padding: 10px 30px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+}
+
+.btn-AllSpace:hover {
+    background-color: gainsboro;
+}
+
+.btn-AllSpace:active {
+    background-color: orange;
+    color: white;
+    transform: scale(0.95);
+    /* Efecto de presión */
+}
+
+.title-allSpace {
+    font-size: 3.5rem;
+    line-height: 1;
+    font-family: 'ITC Bauhaus', Arial, sans-serif;
+    color: black;
+    margin-left: -250px;
+}
+
+.title-allSpaces {
+    font-family: 'ITC Bauhaus', Arial, sans-serif;
+    font-size: 20px;
+
+}
+
+.container-allSpace {
+    width: 70%;
+    margin-left: 220px;
+}
+
+/* Estilo para la cuadrícula externa */
+.allSpace-grid-container {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    /* Dos columnas */
+    grid-template-rows: repeat(2, 1fr);
+    /* Dos filas */
+    gap: 40px;
+    /* Espacio entre los elementos */
+}
+
+.saleReuniones-inner-grid {
+    padding: 10px;
+    border-radius: 8px;
+    border: solid 3.5px orange;
+    border-radius: 30px;
+}
+
+.saleEquipos-grid-item {
+    padding: 10px;
+    border-radius: 8px;
+    border: solid 3.5px blue;
+    border-radius: 30px;
+}
+
+.salePrivate-grid-item {
+    padding: 10px;
+    border-radius: 8px;
+    border: solid 3.5px yellow;
+    border-radius: 30px;
+}
+
+.saleCoworking-grid-item {
+    padding: 10px;
+    border-radius: 8px;
+    border: solid 3.5px red;
+    border-radius: 30px;
+}
+
+/* Estilo para la cuadrícula interna */
+.allSpace-inner-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    /* Dos columnas */
+    gap: 0;
+    /* Espacio entre los elementos internos */
+}
+
+.allSpace-inner-item {
+    padding: 10px;
+    border-radius: 4px;
+    text-align: center;
+}
+
+.icon-Rosania2 {
+    width: 50px;
+    height: 50px;
+    transform: scale(1.7);
+    margin-top: 10px
+}
+
+
+@media(max-width:1385px) {
+    .gridmar-rosania {
+        grid-template-columns: repeat(2, 37em);
+
+    }
+
+    .prev-btn-rosania,
+    .next-btn-rosania {
+        top: 58%;
+    }
+}
+
+@media(max-width: 1285px) {
+    .gridmar-rosania {
+        grid-template-columns: repeat(2, 31em);
+    }
+}
+
+@media (max-width: 1212px) {
+    .allSpace-grid-container {
+        width: 60%;
+    }
+
+    .title-allSpace {
+        margin-left: -330px;
+    }
+}
+
+@media(max-width:1126px) {
+    .gridmar-rosania {
+        grid-template-columns: repeat(2, 27em);
+    }
+
+
+
+}
+
+@media(max-width: 1044px) {
+    .allSpace-grid-container {
+        width: 60%;
+        margin-left: -63px;
+    }
+
+}
+
+@media (max-width: 1024px) {
+    .gridmar-rosania {
+        grid-template-columns: repeat(1, 53em);
+    }
+
+    .item-image-Rosania {
+        width: 200px;
+        /* Imagen completa */
+        height: 200px;
+    }
+
+    .title-allSpace {
+        font-size: 2.5rem;
+        margin-left: 10px;
+        line-height: 1;
+
+    }
+
+    .ofmas-title {
+        margin-left: 1px;
+    }
+
+    .btn-AllSpace {
+        width: 50%;
+        /* Botones de ancho completo */
+        padding: 10px;
+        /* Ajustar el padding */
+    }
+
+    .btn-rosania {
+        width: 100%;
+
+    }
+
+
+
+    .next-btn-rosania {
+        right: 160px;
+    }
+
+    .prev-btn-rosania {
+        left: 160px;
+    }
+
+    .container-allSpace {
+        width: 80%;
+        margin-left: 100px;
+    }
+
+}
+
+@media (max-width: 953px) {
+    .card-title-office-rosania {
+        font-size: 3.4rem;
+    }
+
+    .gridmar-rosania {
+        grid-template-columns: repeat(1, 46em);
+    }
+
+
+}
+
+
+
+@media(max-width:895px) {
+    .gridmar-rosania {
+        grid-template-columns: repeat(1, 42em);
+    }
+
+    .prev-btn-rosania {
+        left: 129px;
+    }
+
+}
+
+@media(max-width:868px) {
+    .allSpace-grid-container {
+        grid-template-columns: repeat(1, 1fr);
+        margin-left: 9em;
+    }
+}
+
+@media (max-width: 858px) {
+    .allSpace-grid-container {
+        margin-left: 120px;
+        width: 70%;
+    }
+
+    .prev-btn-rosania {
+        left: 90px;
+    }
+
+    .gridmar-rosania {
+        grid-template-columns: repeat(1, 36em);
+    }
+}
+
+@media(max-width:814px) {
+    .prev-btn-rosania {
+
+        left: 77px;
+    }
+
+    .gridmar-rosania {
+        grid-template-columns: repeat(1, 34em);
+
+    }
+
+    .next-btn-rosania {
+        right: 114px;
+    }
+}
+
+@media (max-width: 795px) {
+    .allSpace-grid-container {
+        margin-left: 60px;
+        width: 75%;
+    }
+}
+
+@media (max-width: 781px) {
+    .card-title-office-rosania {
+        font-size: 3.3rem;
+    }
+}
+
+@media (max-width: 765px) {
+    .next-btn-rosania {
+        right: 82px;
+    }
+
+    .ofmas-container-Rosania {
+        padding: 53px;
+    }
+
+    .gridmar-rosania {
+        grid-template-columns: repeat(1, 41em);
+    }
+
+    .prev-btn-rosania,
+    .next-btn-rosania {
+        top: 55%;
+    }
+
+}
+
+
+
+@media (max-width: 742px) {
+    .allSpace-grid-container {
+        margin-left: 30px;
+        width: 80%;
+    }
+
+    .title-allSpace {
+        margin-left: -54px;
+    }
+}
+
+@media(max-width:731px) {
+    .prev-btn-rosania {
+        left: 52px;
+    }
+
+    .gridmar-rosania {
+        grid-template-columns: repeat(1, 36em);
+    }
+
+    .next-btn-rosania {
+        right: 62px;
+    }
+}
+
+@media (max-width: 696px) {
+    .allSpace-grid-container {
+        margin-left: -2px;
+        width: 90%;
+    }
+}
+
+@media(max-width:681px) {
+    .card-title-office-rosania {
+        font-size: 3.1rem;
+    }
+}
+
+@media(max-width:675px) {
+    .prev-btn-rosania {
+        left: 37px;
+    }
+
+    .next-btn-rosania {
+        right: 37px;
+    }
+
+}
+
+@media(max-width:652px) {
+    .gridmar-rosania {
+        grid-template-columns: repeat(1, 33em);
+    }
+}
+
+@media(max-width:635px) {
+    .card-title-office-rosania {
+        font-size: 3rem;
+    }
+
+    .prev-btn-rosania {
+        left: 28px;
+    }
+
+    .gridmar-rosania {
+        grid-template-columns: repeat(1, 32em);
+    }
+
+    .next-btn-rosania {
+        right: 28px;
+    }
+}
+
+@media (max-width: 618px) {
+    .item-image-Rosania {
+        width: 172px;
+        height: 163px;
+    }
+
+    .card-title-office-rosania {
+        font-size: 2.8rem;
+    }
+
+    .prev-btn-rosania,
+    .next-btn-rosania {
+        top: 47%;
+    }
+}
+
+@media(max-width:591px) {
+    .card-title-office-rosania {
+        font-size: 2.6rem;
+    }
+
+    .prev-btn-rosania {
+        left: 20px;
+    }
+
+    .next-btn-rosania {
+        right: 20px;
+    }
+
+    .gridmar-rosania {
+        grid-template-columns: repeat(1, 27em);
+    }
+}
+
+@media (max-width: 564px) {
+    .card-title-office-rosania {
+        font-size: 2.3rem;
+    }
+
+
+    .item-name-rosania {
+        margin-left: -3px;
+        font-size: 26px;
+    }
+
+    .btn-rosania-grid {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 526px) {
+    .title-allSpace {
+        margin-left: -69px;
+        font-size: 30px;
+    }
+
+    .allSpace-grid-container {
+        margin-left: -29px;
+    }
+
+    .prev-btn-rosania {
+        left: 9px;
+    }
+
+    .next-btn-rosania {
+        right: 9px;
+    }
+
+    .gridmar-rosania {
+        grid-template-columns: repeat(1, 23.7em);
+        margin-left: 23px;
+    }
+
+    .card-title-office-rosania {
+        font-size: 2.2rem;
+        margin-top: 36px;
+    }
+
+    .ofmas-container-Rosania {
+        padding: 42px;
+    }
+
+    .prev-btn-rosania,
+    .next-btn-rosania {
+        top: 41%;
+    }
+}
+
+@media (max-width: 500px) {
+    .title-allSpace {
+        margin-left: -113px;
+    }
+
+    .container-allSpace {
+        width: 318px;
+    }
+
+    .title-allSpace {
+        margin-left: -26px;
+    }
+}
+
+@media(max-width: 485px) {
+    .prev-btn-rosania {
+        left: 0px;
+    }
+
+    .next-btn-rosania {
+        right: 0px;
+    }
+
+    .gridmar-rosania {
+        grid-template-columns: repeat(1, 23.7em);
+        margin-left: 0px;
+    }
+}
+
+@media (max-width: 466px) {
+    .allSpace-grid-container {
+        margin-left: -49px;
+    }
+
+    .ofmas-container-Rosania {
+        padding: 10px;
+    }
+
+    .card-title-office-rosania {
+        font-size: 2.1rem;
+        margin-top: 74px;
+    }
+
+    .gridmar-rosania {
+        grid-template-columns: repeat(1, 23.7em);
+        margin-left: 30px;
+    }
+}
+
+@media (max-width: 455px) {
+    .card-title-office-rosania {
+        font-size: 2.1rem;
+    }
+
+    .item-name-rosania {
+        font-size: 22px;
+    }
+
+    .icon-Rosania {
+        margin-left: 47px;
+        transform: scale(1.5);
+    }
+
+    .btn-rosania-grid {
+        font-size: 11px;
+    }
+
+    .btn-AllSpace {
+        width: 105%;
+        padding: 8px;
+    }
+
+    .ofmas-container-Rosania {
+        padding: 20px;
+    }
+
+    .gridmar-rosania {
+        grid-template-columns: repeat(1, 20.3em);
+        margin-left: 30px;
+    }
+}
+
+
+
+
+@media (max-width: 418px) {
+    .container-allSpace {
+        width: 69%;
+    }
+
+    .allSpace-grid-container {
+        margin-left: -64px;
+    }
+}
+
+@media (max-width: 411px) {
+    .card-title-office-rosania {
+        font-size: 1.7em;
+    }
+
+    .prev-btn-rosania,
+    .next-btn-rosania {
+        top: 40%;
+    }
+
+    .item-image-Rosania {
+        width: 158px;
+        height: 144px;
+    }
+    .btn-AllSpace {
+        width: 91%;
+        padding: 8px;
+    }
+}
+
+@media (max-width: 405px) {
+    .card-title-office-rosania {
+        font-size: 1.5em;
+    }
+
+    .gridmar-rosania {
+        margin-left: 9px;
+    }
+
+    .item-name-rosania {
+        font-size: 15px;
+        margin-left: 11px;
+    }
+
+    .icon-Rosania {
+        margin-left: 30px;
+        transform: scale(1.2);
+    }
+
+    .btn-rosania-grid {
+        font-size: 8px;
+    }
+
+    .title-allSpace {
+        margin-left: -73px;
+        font-size: 22px;
+    }
+
+    .title-allSpaces {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 387px) {
+    .item-image-Rosania {
+        width: 145px;
+        height: 125px;
+    }
+
+    .prev-btn-rosania,
+    .next-btn-rosania {
+        top: 40%;
+    }
+}
+
+@media (max-width: 373px) {
+    .cardmar-rosania {
+        padding: 10px;
+    }
+}
+
+@media(max-width: 369px) {
+    .card-title-office-rosania {
+        font-size: 1.8em;
+    }
+
+    .prev-btn-rosania {
+        left: -10px;
+    }
+
+    .next-btn-rosania {
+        right: -8px;
+    }
+
+    .prev-btn-rosania,
+    .next-btn-rosania {
+        top: 46%;
+    }
+
+    .gridmar-rosania {
+        margin-left: -3px;
+    }
+
+    .btn-rosania-grid {
+        font-size: 14px;
+        padding: 7px 8px;
+        margin-left: 2px;
+    }
+
+    .ofmas-container-Rosania {
+        padding: 12px;
+        padding-bottom: 119px;
+        margin-bottom: -88px;
+        margin-right: -8px;
+    }
+
+    .btn-AllSpace {
+        width: 88%;
+        padding: 8px;
+    }
+
+    .title-allSpace {
+        margin-left: -73px;
+        font-size: 22px;
+        margin-top: 48px;
+    }
+    .prev-btn-rosania, .next-btn-rosania {
+        top: 37%;
+    }
+}
+
+@media (max-width: 366px) {
+    .card-title-office-rosania {
+        font-size: 1.4em;
+    }
+
+}
+
+
+@media (max-width: 355px) {
+
+    .prev-btn-rosania,
+    .next-btn-rosania {
+        top: 34%;
+    }
+
+    .allSpace-grid-container {
+        margin-left: -75px;
+    }
+
+    .ofmas-title {
+        margin-left: -10px;
+    }
+}
+
+@media (max-width: 350px) {
+    .item-name-rosania {
+        font-size: 14px;
+        margin-left: 9px;
+    }
+
+    .item-image-Rosania {
+        width: 132px;
+        height: 111px;
+    }
+
+    .btn-rosania-grid {
+        margin-left: 5px;
+    }
+
+    .icon-Rosania {
+        margin-left: 22px;
+        transform: scale(1.1);
+        margin-bottom: -9px;
+    }
+
+
+    .prev-btn-rosania,
+    .next-btn-rosania {
+        top: 32%;
+    }
+}
+
+@media (max-width: 338px) {
+    .cardmar-rosania {
+        padding: 7px;
+    }
+
+    .gridmar-rosania {
+        margin-left: -10px;
+    }
+
+    .icon-Rosania2 {
+        width: 50px;
+        height: 50px;
+        transform: scale(1.2);
+        margin-top: -16px;
+        margin-bottom: -18px;
+    }
+}
+
+@media (max-width: 330px) {
+    .btn-rosania-grid {
+        font-size: 11px;
+    }
+}
+
+/*
+@media (max-width: 330px) {
+    .card-title-office-rosania {
+        font-size: 1.1em;
+    }
+
+    .prev-btn-rosania,
+    .next-btn-rosania {
+        top: 33%;
+    }
+
+    .item-image-Rosania {
+        width: 123px;
+        height: 103px;
+    }
+
+    .item-name-rosania {
+        font-size: 13px;
+        margin-left: 3px;
+    }
+
+    .icon-Rosania {
+        transform: scale(0.9);
+    }
+
+    .btn-rosania-grid {
+        margin-left: 2px;
+        font-size: 6px;
+        margin-right: -5px;
+    }
+
+    .gridmar-rosania {
+        margin-left: -37px;
+    }
+
+    .title-allSpace {
+        margin-left: -93px;
+        font-size: 19px;
+    }
+
+    .icon-Rosania2 {
+        transform: scale(1.1);
+    }
+}
+
+@media (max-width: 323px) {
+    .card-title-office-rosania {
+        margin-left: -1px;
+    }
+}
+
+@media (max-width: 321px) {
+    .card-title-office-rosania {
+        margin-left: -2px;
+    }
+
+    .btn-AllSpace {
+        width: 140%;
+        padding: 8px;
+        margin-left: -19px;
+    }
+
+    .gridmar-rosania {
+        margin-left: -41px;
+    }
+
+    .allSpace-grid-container {
+        gap: 10px;
+    }
+}
+    */

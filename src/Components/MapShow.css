@@ -1,0 +1,97 @@
+.mapShow-continer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 70px;
+    margin-bottom: 20px;
+}
+
+
+.main-content {
+    display: flex;
+    height: 60%;
+    width: 90%;
+    justify-content: center; /* Ajusta el espacio entre los elementos principales */
+    align-items: stretch; /* Ajusta el tamaño de los elementos principales */
+    flex-direction: row;
+    margin: 0 auto;
+    margin-bottom: 10px;
+}
+.sidebar1 {
+    width: 15%;
+    padding: 20px;
+    overflow-y: auto;
+    border-right: 1px solid #ccc;
+}
+
+.sidebar2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 10%;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+
+.search-bar {
+    display: flex;
+    justify-content: center;
+}
+
+.search-bar input,
+.search-bar select {
+    width: 300px;
+    border-radius: 5px;
+    padding: 10px;
+    font-size: 15px;
+    border: none;
+}
+
+.search-bar input {
+    margin-right: 10px;
+    height: 30px;
+}
+
+.search-bar select{
+    height: 50px;
+    margin-top: 5px;
+
+}
+
+.space-item {
+    cursor: pointer;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+    transition: background-color 0.3s;
+    font-size: 0.9rem; /* Ajusta el tamaño del texto */
+    width: fit-content; /* Ajusta el ancho del botón */
+    padding: 5px 10px; /* Ajusta el padding del botón */
+}
+
+.space-item:hover {
+    background-color: #e0e0e0;
+}
+
+/* Centrar el PlaceCard */
+.places-list {
+    display: flex;
+    justify-content: center;
+}
+
+.place-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin: 20px 0;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
+    width: 80%; /* Ajusta el ancho del card */
+}
+

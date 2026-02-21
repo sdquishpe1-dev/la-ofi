@@ -1,0 +1,358 @@
+  .coin-purchase-container {
+    margin-top: 50px;
+    margin-left: 20px;
+    margin-bottom: 0px;
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    justify-content: center;
+    gap: 0px;
+  }
+
+  .card-title {
+    font-size: 3em;
+    margin-bottom: 40px;
+  }
+
+  .package-flex {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    width: 80%;
+    padding: 20px;
+    justify-content: center;
+    margin: 0 auto;
+  }
+
+  .package-flex>* {
+    flex: 1 1 calc(33.333% - 40px);
+    max-width: calc(33.333% - 40px);
+    box-sizing: border-box;
+  }
+
+  @media (max-width: 768px) {
+    .package-flex>* {
+      flex: 1 1 100%;
+      max-width: 100%;
+    }
+  }
+
+  @media (max-width: 1070px) {
+    .package-flex>* {
+      flex: 2 2 100%;
+      max-width: 100%;
+    }
+  }
+
+
+  @keyframes slideIn {
+    from {
+      transform: translateY(-50px);
+      opacity: 0;
+    }
+
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+
+  .coin-card {
+    flex: 1 1 calc(25% - 20px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    border-radius: 20px;
+    text-align: center;
+    box-sizing: border-box;
+    margin-left: 20px;
+    opacity: 0;
+    animation: slideIn 0.5s ease-out forwards;
+    animation-delay: var(--animation-delay, 0s);
+    margin-bottom: 35px;
+  }
+
+
+  .package-name {
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 10px;
+  }
+
+
+
+  .coin-card-header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+    height: 125px;
+    background-color: #ff830f88;
+    margin-top: -20px;
+    border-bottom-left-radius: 150px;
+    /* Radio del borde superior izquierdo */
+    border-bottom-right-radius: 150px;
+    /* Radio del borde superior derecho */
+  }
+
+  .coin-card-header h3 {
+    font-size: 2em;
+    margin-top: -30px;
+    margin-bottom: 30px;
+  }
+
+  .coin-amount,
+  .price {
+    font-size: 2em;
+    margin-bottom: 5px;
+    color: #ffffff;
+    font-family: 'ITC Bauhaus';
+  }
+
+  .coin-card i {
+    font-size: 4em;
+  }
+
+  .coin-card button {
+    margin-top: auto;
+    margin-bottom: 30px;
+    width: 65%;
+    height: 50px;
+    padding: 10px 20px;
+    background-color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: 'ITC Bauhaus';
+    font-size: 1em;
+  }
+
+  .coin-card button:hover {
+    background-color: #eeeeee;
+  }
+
+
+
+
+  @media (max-width: 330px) {
+    .imagen-lateral3 {
+      width: 30em;
+    }
+
+    .pending-purchases {
+      margin-left: 0px;
+    }
+  }
+
+  .produbanco-logo {
+    width: 40%;
+  }
+
+  /* Estilo general del overlay */
+  .modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    /* Fondo oscuro semitransparente */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+  }
+
+  /* Estilo del contenido del modal */
+  .modal-content {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    width: 80%;
+    max-width: 500px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  /* Título del modal */
+  .modal-title {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: #333;
+  }
+
+  /* Estilo de los botones dentro del modal */
+  .payment-btn,
+  .btn-volver,
+  .btn-cerrar,
+  .btn-confirmar-pago {
+    padding: 10px 20px;
+    margin-top: 10px;
+    font-size: 1rem;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+
+  /* Estilo del botón de pago */
+  .payment-btn {
+    background-color: #f1b23d;
+    color: white;
+    min-width: 200px;
+    max-width: 350px;
+  }
+
+  .payment-btn:hover {
+    background-color: #dfae0e;
+  }
+
+  /* Estilo de los botones secundarios */
+  .btn-volver {
+    background-color: #9e9e9e;
+    color: white;
+    top: 0px;
+    margin: 10px;
+  }
+
+  .btn-confirmar-pago {
+    background-color: #0b8100;
+    color: white;
+    top: 0px;
+    margin: 10px;
+  }
+
+  .btn-volver:hover {
+    background-color: #757575;
+  }
+
+  /* Estilo del botón "cerrar" */
+  .btn-cerrar {
+    background-color: #f81c1c;
+    color: white;
+  }
+
+  .btn-cerrar:hover {
+    background-color: #c21313;
+  }
+
+  /* Estilo del campo para cargar archivos */
+  input[type="file"] {
+    padding: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+  }
+
+  /* Estilo de la información de la transferencia bancaria */
+  .transferencia-info {
+    text-align: center;
+    margin-top: 20px;
+  }
+
+  .transferencia-info p {
+    text-align: left;
+  }
+
+  /* Estilo de los textos dentro del modal */
+  .transferencia-info p {
+    font-size: 1rem;
+    margin: 5px 0;
+  }
+
+  .payment-methods {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  /* Iconos de los métodos de pago */
+  .payment-icon {
+    margin-right: 10px;
+  }
+
+  .coin-card {
+  background-color: #f9f9f9;
+  border: 1px solid #e0e0e0;
+  border-radius: 16px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+  padding: 20px;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+  max-width: 300px;
+  margin: 20px auto;
+}
+
+.coin-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+.container-coins {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.coin-card-header {
+  margin-bottom: 10px;
+}
+
+.package-name {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #333;
+  margin-top: 10px;
+  text-align: center;
+}
+
+.price {
+  font-size: 1.5rem;
+  color: #007bff;
+  margin: 10px 0 5px 0;
+  font-weight: bold;
+  text-align: center;
+}
+
+.price p {
+  font-size: 0.85rem;
+  color: #888;
+  margin: 5px 0 0 0;
+}
+
+.coin-amount {
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: #444;
+  margin: 10px 0;
+  text-align: center;
+}
+
+.coin-card span {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 15px;
+  display: block;
+  text-align: center;
+}
+
+.coin-card button {
+  background-color: #FF820F;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+  margin-top: 15px;
+}
+
+.coin-card button:hover {
+  background-color: #ffaa5b;
+}

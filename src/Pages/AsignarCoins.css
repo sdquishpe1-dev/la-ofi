@@ -1,0 +1,87 @@
+.asignar-coins-container {
+  max-width: 600px;
+  margin: auto;
+  padding: 2rem;
+  background-color: #f8f9fa;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  margin-top: 0px;
+  
+
+}
+.asignar-coins-title{
+    margin-top: 75px;
+}
+
+input[type='text'],
+input[type='number'] {
+  width: 100%;
+  padding: 0.8rem;
+  margin: 0.5rem 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.user-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.user-list li {
+  padding: 0.6rem;
+  cursor: pointer;
+  border-bottom: 1px solid #eee;
+}
+
+.user-list li:hover {
+  background-color: #e9ecef;
+}
+
+.assign-section {
+  margin-top: 1.5rem;
+}
+
+button {
+  padding: 0.6rem 1.2rem;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  margin-top: 1rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+.status-msg {
+  margin-top: 1rem;
+  font-weight: bold;
+}
+
+
+body.dark-mode .asignar-coins-container {
+  background-color: #1e1e1e;
+  color: #fff;
+}
+
+body.dark-mode .asignar-coins-title{
+  color: #fff;
+}
+
+body.dark-mode .asignar-coins-container input[type='text'],
+body.dark-mode .asignar-coins-container input[type='number'] {
+  background-color: #1e1e1e;
+  color: #fff;
+}
+
+body.dark-mode .asignar-coins-container input[type='date'] {
+  background-color: #1e1e1e;
+  color: #fff;
+}

@@ -1,0 +1,445 @@
+.sala_re-container {
+  background-image: url('../images/fondo-salare.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: -1;
+  padding: 18px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 31em);
+  /* Mantiene dos columnas, pero permite que las tarjetas se expandan */
+  gap: 10px;
+  /* Incrementa el espacio entre tarjetas */
+}
+
+.card-title-office {
+  font-size: 3rem;
+  /* Aumenta el tamaño de "Mariscal" */
+  line-height: 1.1;
+  margin-bottom: 73px;
+  margin-top: 74px;
+}
+
+.card-title-office span {
+  font-size: 3rem;
+  /* Aumenta el tamaño de "Premium Offices" */
+  margin-left: 0.1em;
+}
+
+.card {
+  background-color: white;
+  padding: 12px;
+  /* Aumenta el padding para que se vea más espacioso */
+  border-radius: 20px;
+  /* Mayor curvatura en las esquinas */
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  /* Aumenta la sombra para que resalte más */
+  height: 13em;
+  /* Aumenta ligeramente la altura */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin: -21px;
+  /* Aumenta el margen horizontal */
+  transform: scale(1.1);
+  width: 24em;
+  margin-left: 137px;
+}
+
+.imagen1 {
+  width: 10em;
+  margin-top: -12em;
+  transform: scaleX(1.2);
+  margin-left: 26px;
+  
+}
+
+.imagen1, .imagenMa {
+  transition: transform 0.3s ease-in-out; /* Agrega una transición suave */
+}
+
+.imagen1:hover {
+  transform: scale(1.1); /* Aumenta el tamaño en un 10% */
+}
+.imagenMa:hover {
+  transform: scale(1.1); /* Aumenta el tamaño en un 10% */
+}
+.imagenMa {
+  width: 13em;
+  margin-top: -13em;
+  margin-left: 0px;
+}
+
+.textRos {
+  margin-left: 14pc;
+  text-align: left;
+  font-size: 2em;
+}
+
+.textMar {
+  text-align: left;
+  margin-left: 14pc;
+  font-size: 2em;
+}
+
+.stars {
+  display: flex;
+  flex-direction: row-reverse;
+  margin-right: 19px;
+}
+
+.star {
+  color: rgb(214, 214, 57);
+  margin-right: 5px;
+  font-size: 25px;
+  /* Ajusta el tamaño de las estrellas si es necesario */
+}
+
+.mas_espacios {
+  background-color: white !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 47px;
+  padding: 10px;
+  /* Corrige el padding */
+  border-radius: 13px;
+  margin-left: 39em;
+}
+
+.mas_espacios span {
+  display: flex;
+  align-items: center;
+  /* Alinea verticalmente el texto y el ícono */
+}
+
+
+.espacios {
+  color: black;
+  display: flex;
+  align-items: center;
+  margin: 0;
+}
+
+.lateral2 {
+  z-index: 0;
+  width: 133px;
+  height: 7em;
+  position: absolute;
+  left: -67px;
+  top: 76px;
+}
+
+.lateral1 {
+  z-index: 0;
+  width: 133px;
+  height: 7em;
+  position: absolute;
+  left: -67px;
+  top: 188px;
+}
+
+.lateral3 {
+  z-index: 0;
+  width: 100px;
+  height: 6em;
+  position: absolute;
+  right: 0;
+  bottom: 164px;
+}
+
+.lateral4 {
+  z-index: 0;
+  width: 100px;
+  height: 6em;
+  position: absolute;
+  right: 0;
+  bottom: 68px;
+  transform: rotate(180deg);
+}
+
+@media screen and (max-width: 1024px) {
+  .grid {
+    gap: 32px;
+    grid-template-columns: repeat(2, 25em);
+  }
+
+  .card {
+    height: 194px;
+    margin: -23px;
+    width: 20em;
+    margin-left: 81px;
+  }
+
+  .imagen1 {
+    width: 9.4em;
+    margin-top: -11.5em;
+    transform: scaleX(1);
+    margin-left: 10px;
+    margin-bottom: 7px;
+  }
+
+  .textRos {
+    margin-left: 11pc;
+    text-align: left;
+    margin-top: 2px;
+    font-size: 1.8em;
+  }
+
+  .imagenMa {
+    width: 10em;
+    margin-top: -9em;
+    margin-bottom: 30px;
+    margin-left: 0px;
+    height: 163px;
+  }
+
+  .textMar {
+    margin-left: 12pc;
+    font-size: 1.8em;
+    margin-top: 15px;
+  }
+
+  .stars {
+    margin-right: 5px;
+  }
+
+  .mas_espacios {
+    margin-left: 29em;
+    margin-top: 47px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .grid {
+    gap: 117px;
+    grid-template-columns: repeat(2, 16em);
+  }
+
+  .card {
+    height: 176px;
+    margin: -23px;
+    width: 18em;
+    margin-left: 13px;
+  }
+
+  .imagen1 {
+    width: 9em;
+    margin-top: -14em;
+    transform: scaleX(1);
+    margin-left: 7px;
+    margin-bottom: -2px;
+  }
+
+  .textRos {
+    margin-left: 11pc;
+    margin-top: 33px;
+    font-size: 1.4em;
+  }
+
+  .imagenMa {
+    width: 10em;
+    margin-top: -15em;
+    margin-bottom: 4px;
+    margin-left: 0px;
+  }
+
+  .textMar {
+    margin-left: 11pc;
+    font-size: 1.4em;
+    margin-top: 30px;
+  }
+
+  .stars {
+    margin-right: -8px;
+    margin-top: -80px;
+  }
+
+  .star {
+    margin-right: 5px;
+    font-size: 20px;
+  }
+
+  .mas_espacios {
+    margin-left: 20em;
+    margin-top: 71px;
+  }
+
+  .lateral1 {
+    left: -143px;
+  }
+
+  .lateral3 {
+    left: -100px;
+  }
+
+  .lateral4 {
+    bottom: -26px;
+    right: -50px;
+  }
+}
+
+@media screen and (max-width: 425px) {
+  .card-title-office {
+    margin-top: -11px;
+
+  }
+
+  .grid {
+    gap: 117px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .card {
+    height: 168px;
+    margin: -23px;
+    width: 18em;
+    margin-left: 24px;
+    margin-top: -60px;
+  }
+
+  .imagen1 {
+    width: 8em;
+    margin-top: -9em;
+    transform: scaleX(1);
+    margin-left: 10px;
+    margin-bottom: 29px;
+  }
+
+  .textRos {
+    margin-left: 10pc;
+    margin-top: 33px;
+    font-size: 1.4em;
+    margin-bottom: 64px;
+  }
+
+  .imagenMa {
+    width: 9em;
+    margin-top: -12em;
+    margin-bottom: 4px;
+    margin-left: 3px;
+  }
+
+  .textMar {
+    margin-left: 10.4pc;
+    font-size: 1.4em;
+    margin-top: 30px;
+  }
+
+  .stars {
+    margin-right: -8px;
+    margin-top: -50px;
+  }
+
+  .mas_espacios {
+    margin-left: 9em;
+    margin-top: 52px;
+  }
+
+  .lateral1 {
+    left: -143px;
+  }
+
+  .lateral3 {
+    left: -100px;
+  }
+
+  .lateral2 {
+    width: 99px;
+    height: 4em;
+    left: -49px;
+    top: 37px;
+  }
+
+  .lateral4 {
+    bottom: -156px;
+    height: 70px;
+    right: -50px;
+  }
+
+  .footer-component {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 375px) {
+  .card {
+    width: 17em;
+    margin-left: 17px;
+
+  }
+
+  .mas_espacios {
+    margin-left: 87px;
+  }
+
+  .lateral4 {
+    bottom: -148px;
+  }
+}
+
+@media screen and (max-width: 320px) {
+  .card {
+    width: 14em;
+    margin-left: 10px;
+    height: 150px;
+  }
+
+  .textRos {
+    margin-left: 8pc;
+    margin-top: 3px;
+    font-size: 1.4em;
+    margin-bottom: 62px;
+  }
+
+  .imagen1 {
+    width: 7em;
+    margin-top: -7em;
+    transform: scaleX(1);
+    margin-left: -3px;
+    margin-bottom: 19px;
+  }
+
+  .textMar {
+    margin-left: 8pc;
+    font-size: 1.4em;
+    margin-top: 3px;
+    margin-bottom: -16px;
+  }
+
+  .imagenMa {
+    width: 7em;
+    margin-top: -12em;
+    margin-bottom: 4px;
+    margin-left: 3px;
+    height: 141px;
+  }
+
+  .starts {
+    margin-right: -12px;
+    margin-top: -50px;
+  }
+
+  .star {
+    margin-right: 2px;
+    font-size: 20px;
+  }
+
+  .mas_espacios {
+    margin-left: 63px;
+  }
+
+  .lateral4 {
+    display: none;
+  }
+
+  .lateral2 {
+    width: 89px;
+    height: 3em;
+  }
+}

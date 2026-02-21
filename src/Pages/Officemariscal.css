@@ -1,0 +1,90 @@
+.ofmas-container {
+  padding: 100px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: -1;
+}
+
+.gridmar {
+  display: grid;
+  grid-template-columns: repeat(3, 25rem);
+  gap: 5px;
+  justify-items: center;
+}
+
+.ofmas-title {
+  grid-template-columns: 'auto 1fr' !important;
+  gap: '20px' !important;
+  align-items: 'center' !important;
+}
+
+.card-title-office {
+  font-size: 3.5rem;
+  /* Tamaño grande para "Mariscal" */
+  line-height: 1;
+  /* Ajuste de la altura de línea */
+}
+
+.card-title-office span {
+  font-size: 2.5rem;
+  /* Tamaño ligeramente más pequeño para "Premium Offices" */
+  display: block;
+  margin-left: 0.2em;
+  /* Ajuste para alinear "Premium Offices" al ancho de "Mariscal" */
+}
+
+.cardmar {
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 11px;
+  border-radius: 15px;
+}
+
+.content-container {
+  display: flex;
+  flex-direction: row;
+  /* Disposición horizontal */
+  align-items: center;
+}
+
+.item-image {
+  width: 35%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-right: 16px;
+  /* Espacio entre la imagen y el texto */
+}
+
+.item-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  /* Alinea el contenido al inicio del contenedor */
+}
+
+.item-name {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: -9px;
+}
+
+.stars-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 8px;
+}
+
+.info-icon a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+/* Añadir estilos para estrellas */
+.text-yellow-500 {
+  color: #f59e0b;
+}
+
+.text-gray-300 {
+  color: #d1d5db;
+}

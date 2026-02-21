@@ -1,0 +1,59 @@
+.place-popup {
+    max-width: 80%;
+    margin: auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    position: relative;
+    z-index: 1050; /* Asegúrate de que el z-index sea alto */
+}
+
+.place-popup-overlay {
+    background: rgba(0, 0, 0, 0.5);
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 1040; /* Asegúrate de que el z-index sea alto */
+}
+
+.place-popup-body {
+    margin-top: 16px;
+}
+
+.place-popup-image-container {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.place-popup-main-image {
+    min-width: 400px;
+    max-width: 550px;
+    height: auto;
+    border-radius: 8px;
+}
+
+.carousel {
+    display: flex;
+    overflow-x: auto;
+}
+
+.carousel-image {
+    width: 100px;
+    height: 100px;
+    margin-right: 8px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.close-btn {
+    background: #333;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 4px;
+    margin-top: 20px;
+}

@@ -1,0 +1,42 @@
+.icon-selector-container {
+    position: relative;
+    display: inline-block;
+    display: flex;
+    flex-direction: row;
+  }
+  
+  .icon-display {
+    cursor: pointer;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    display: inline-block;
+    min-width: 150px;
+  }
+  
+  .icon-selector {
+    position: absolute;
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    z-index: 1000;
+    padding: 10px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  
+  .icon-button {
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-size: 24px;
+    padding: 10px;
+    background-color: black;
+  }
+  
+  .icon-button.selected {
+    border: 2px solid #007bff;
+    border-radius: 50%;
+  }
+  

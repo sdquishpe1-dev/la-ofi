@@ -1,0 +1,418 @@
+.img-perfil {
+  display: block;
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin: 0 auto 16px auto;
+  border: 2px solid #FF820F;
+}
+
+.pantalla-completa {
+  height: 100vh;
+  width: 100vw;
+  background-image: url("https://images.unsplash.com/photo-1603791440384-56cd371ee9a7");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.contenedor-bienvenida {
+  background-color: rgb(253, 253, 253, 0.85);
+  padding: 2rem;
+  padding-bottom: 5rem;
+  border-radius: 1rem;
+  max-width: 900px;
+  width: 100%;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  min-height: 80vh;
+  height: auto;
+    position: relative; /* agregar para posicionar botón */
+
+}
+
+.contenedor-bienvenida h1 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.saludo-titulo {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 0.5rem;
+}
+
+.texto-bienvenida {
+  font-size: 1rem;
+  color: #1f1f1f;
+  margin-bottom: 1.5rem;
+  max-width: 900px;
+  line-height: 1.4;
+  font-family: 'Righteous', sans-serif;
+  font-weight: 100;
+}
+
+.label-campo {
+  display: block;
+  font-weight: 600;
+  color: #34495e;
+  margin-bottom: 0.3rem;
+  font-size: 0.9rem;
+}
+
+.input-nombre {
+  font-size: 1rem;
+  padding: 6px 4px;
+  max-width: 280px !important;
+  border: none;
+  border-bottom: 1.5px solid #bdc3c7;
+  background: transparent;
+  outline: none;
+  color: #222222;
+  transition: border-color 0.3s ease;
+  border-radius: 0;
+}
+body.dark-mode .input-nombre {
+  color: #fff;
+}
+
+.input-nombre::placeholder {
+  color: #95a5a6;
+  font-style: italic;
+}
+body.dark-mode .input-nombre::placeholder {
+  color: #bebebe;
+}
+
+.input-nombre:focus {
+  border-color: none !important;
+  border-bottom-color: #FF820F !important;
+  color: #2B201B;
+}
+body.dark-mode .input-nombre:focus {
+  border-color: none !important;
+  border-bottom-color: #FF820F !important;
+  color: #ffffff;
+}
+
+.mensaje-pequena {
+  font-size: 1.5rem;
+  color: #242424;
+  margin-top: 0.2rem;
+  margin-bottom: 1rem;
+  max-width: 900px;
+  font-weight: 200;}
+
+select.input-nombre {
+  padding: 6px 8px;
+  border: 1px solid #FF820F;
+  border-radius: 4px;
+  width: 300px;
+  background: white;
+  color: #272727;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: border-color 0.3s ease;
+}
+body.dark-mode select.input-nombre {
+  background: rgb(24, 24, 24);
+  color: #FF820F;
+}
+select.input-nombre:focus {
+  border-color: #FF820F;
+  outline: none;
+}
+
+.boton-proximo,
+.boton-regresar {
+  position: absolute;
+  bottom: 20px;
+  background-color: #2B201B;
+  color: white;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(41, 128, 185, 0.3);
+  transition: background-color 0.3s ease;
+  /* ancho mínimo para no colapsar */
+  min-width: 110px;
+  z-index: 10;
+}
+.boton-proximo {
+  right: 20px;
+}
+.boton-regresar {
+  left: 20px;
+}
+.boton-proximo:hover {
+  background-color: #0a0806 !important;
+  box-shadow: 0 4px 8px rgba(240, 140, 27, 0.856);
+}
+
+body.dark-mode .boton-proximo:hover {
+  background-color: #0a0806 !important;
+  box-shadow: 0 4px 8px rgba(240, 140, 27, 0.856);
+
+}
+
+body.dark-mode .boton-proximo:active {
+  background-color: #1b1b1b !important;
+  box-shadow: 0 4px 8px rgba(240, 140, 27, 0.856);
+
+}
+
+body.dark-mode .contenedor-bienvenida {
+  background-color: rgba(5, 5, 5, 0.95);
+
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+body.dark-mode .texto-bienvenida {
+  color: #fff;
+}
+
+body.dark-mode .mensaje-pequena {
+  color: #fff;
+}
+
+body.dark-mode .label-campo {
+  color: #fff;
+}
+
+body.dark-mode .saludo-titulo {
+  color: #fff;
+}
+
+body.dark-mode select.input-nombre {
+  background: white;
+  color: #2c3e50;
+}
+
+body.dark-mode .input-nombre {
+  color: #2c3e50;
+}
+
+body.dark-mode .input-nombre::placeholder {
+  color: #95a5a6;
+  font-style: italic;
+}
+
+body.dark-mode .input-nombre:focus {
+  border-color: none !important;
+  border-bottom-color: #FF820F !important;
+
+  color: #2B201B;
+}
+/* Contenedor para cada red social agregada */
+.campo-red {
+  margin-bottom: 1rem;
+}
+
+/* Etiqueta para cada red */
+.label-red {
+  display: block;
+  font-weight: 600;
+  color: #34495e;
+  margin-bottom: 0.25rem;
+  font-size: 0.9rem;
+}
+
+/* Contenedor del input con icono y botón */
+.input-con-icono {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  max-width: 350px;
+}
+
+/* Iconos redes sociales */
+.input-con-icono svg {
+  color: #FF820F;
+  font-size: 1.3rem;
+  min-width: 24px;
+}
+
+/* Input para redes sociales */
+.input-red-social {
+  flex: 1;
+  padding: 6px 10px;
+  font-size: 1rem;
+  border: 1.5px solid #bdc3c7;
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.3s ease;
+  color: #222222;
+  background-color: #fff;
+}
+
+.input-red-social::placeholder {
+  color: #95a5a6;
+  font-style: italic;
+}
+
+.input-red-social:focus {
+  border-color: #FF820F;
+  background-color: #fff;
+  color: #2B201B;
+}
+
+/* Botón para eliminar red social */
+.btn-eliminar-red {
+  background: transparent;
+  border: none;
+  color: #ff4d4d;
+  font-weight: 700;
+  font-size: 1.2rem;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: color 0.3s ease;
+  user-select: none;
+}
+
+.btn-eliminar-red:hover {
+  color: #d60000;
+}
+
+/* PhoneInput estilizado (input-nombre ya existe) */
+.input-nombre {
+  font-size: 1rem;
+  padding: 6px 12px;
+  max-width: 280px;
+  border: 1.5px solid #bdc3c7;
+  border-radius: 6px;
+  background: white;
+  outline: none;
+  color: #222222;
+  transition: border-color 0.3s ease;
+}
+
+.input-nombre:focus {
+  border-color: #FF820F;
+  color: #2B201B;
+}
+
+/* Select estilo coherente con input */
+select.input-nombre {
+  padding: 6px 12px;
+  border: 1.5px solid #FF820F;
+  border-radius: 6px;
+  width: 300px;
+  background: white;
+  color: #272727;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: border-color 0.3s ease;
+}
+
+select.input-nombre:focus {
+  border-color: #FF820F;
+  outline: none;
+}
+
+/* Dark mode adjustments */
+body.dark-mode {
+  background-color: #121212;
+  color: #eee;
+}
+
+body.dark-mode .input-nombre,
+body.dark-mode .input-red-social,
+body.dark-mode select.input-nombre {
+  background-color: #222;
+  color: #FF820F;
+  border-color: #FF820F;
+}
+
+body.dark-mode .input-nombre::placeholder,
+body.dark-mode .input-red-social::placeholder {
+  color: #d3a55f;
+  font-style: italic;
+}
+
+body.dark-mode .input-nombre:focus,
+body.dark-mode .input-red-social:focus,
+body.dark-mode select.input-nombre:focus {
+  border-color: #ffaa33;
+  color: #fff;
+}
+
+body.dark-mode .btn-eliminar-red {
+  color: #ff6b6b;
+}
+
+body.dark-mode .btn-eliminar-red:hover {
+  color: #ff3b3b;
+}
+.boton-secundario {
+  background-color: transparent;
+  border: 2px solid #FF820F;
+  color: #FF820F;
+  padding: 0.65rem 1rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.boton-secundario:hover {
+  background-color: #FF820F;
+  color: white;
+}
+
+.radio-button-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin: 20px 0;
+}
+
+.radio-button {
+  background-color: #f0f0f0;
+  padding: 15px 25px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.radio-button input {
+  display: none;
+}
+
+.radio-button.selected {
+  background-color: #e98132;
+  color: white;
+  border-color: #e98132;
+}
+
+body.dark-mode .radio-button {
+  background-color: #2a2a2a;
+}
+body.dark-mode .radio-button.selected {
+  background-color: #FF820F;
+}
+
+.radio-button.selected:hover {
+  background-color: #e98132;
+}
+
+body.dark-mode .radio-button.selected:hover {
+  background-color: #FF820F;
+}

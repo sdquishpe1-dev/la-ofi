@@ -1,0 +1,1143 @@
+/* Estilos generales (para pantallas de 1440px y superior) */
+.rosania_content {
+  text-align: left;
+  padding-left: 105px;
+  padding-Top: 65px;
+  display: grid;
+  grid-Template-Columns: 1fr 1fr;
+  gap: 171px;
+}
+/* Día de inicio y final */
+.start-date,
+.end-date {
+    background-color: #0078D7; /* Color azul intenso */
+    color: white;
+    border-radius: 0%; /* Hace el día redondo */
+}
+
+/* Días intermedios (más opacos) */
+.range-date {
+    background-color: rgba(0, 120, 215, 0.5); /* Azul opaco */
+    color: white;
+    border-radius: 0; /* Mantiene el fondo rectangular */
+}
+
+
+.arrow_right,
+.arrow_left {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0px;
+  background: none;
+  border:none;
+  cursor: pointer;
+}
+
+.arrow_right:hover,
+.arrow_left:hover {
+  background-color: transparent;
+}
+
+.Rosania1,
+.Rosania2,
+.Rosania3 {
+  width: 100px;
+  height: 100px;
+  cursor: pointer;
+  border-radius: 20px;
+}
+.CircleArrow{
+  width: 30px;
+  height: 30px;
+  fill: black;
+}
+
+
+.rosania_left_titulo,
+.rosania_left_lugar,
+.rosania_left_space,
+.rosania_left_esp {
+  margin-top: 5px;
+  margin-bottom: 10px;
+}
+
+.volcan_amarillo {
+  width: 75px;
+  margin-left: 27px;
+  margin-top: -30px;
+  margin-bottom: -29px;
+}
+
+.rosania_left_titulo {
+  font-size: 4em;
+}
+
+.rosania_left_esp {
+  font-size: 27px;
+  margin-block-end: 1.1em;
+  font-weight: unset;
+}
+
+.rosania_left_lugar {
+  font-weight: normal;
+  font-size: 2.4em;
+}
+
+.rosania_left_space {
+  font-size: 2.3em;
+}
+
+.DiseñoIzquierda {
+  z-index: -1;
+  width: 45px;
+  height: 24em;
+  position: absolute;
+  left: 0;
+  bottom: 1em;
+
+}
+
+.Rosania4 {
+  margin-left: 50px;
+  margin-top: 55px;
+  border-radius: 20px;
+  width: 400px;
+  height: 400px;
+}
+
+.gridReservacionPlace {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr; /* La segunda columna es un 20% más ancha */
+  gap: 62px;
+}
+
+.textprincipaltab1 {
+  color: #ffffff;
+  width: 20em;
+  margin-left: 66px;
+  font-size: 21px;
+  padding: 11px;
+}
+
+.p-4 {
+  padding: 1rem;
+}
+
+.flex {
+  display: flex;
+  justify-content: center;
+}
+
+.flex-col {
+  flex-direction: column;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.mb-2 {
+  margin-bottom: 0.5rem;
+}
+
+.mr-2 {
+  margin-right: 0.5rem;
+}
+
+.w-6 {
+  width: 1.5rem;
+}
+
+.h-6 {
+  height: 1.5rem;
+}
+
+.w-32 {
+  width: 8rem;
+}
+
+.h-32 {
+  height: 8rem;
+}
+
+.rounded-full {
+  border-radius: 9999px;
+}
+
+.text-xl {
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+
+.cuadroreseñas {
+  margin-left: 116px;
+  background-color: rgb(252, 191, 73);
+  margin-top: 4em;
+  margin-right: 57px;
+  border-radius: 14px;
+}
+
+.textprincipalreseña {
+  color: white;
+  text-align: left;
+  font-size: 35px;
+  margin-left: 15px;
+  margin-bottom: 24px;
+}
+
+.gridlogos {
+  display: grid;
+  grid-template-columns: 50px 1fr;
+  align-items: center;
+  width: 143px;
+}
+
+.iconreseñas {
+  /* Para centrar el logo y el texto verticalmente */
+  gap: 10px;
+  /* Añadir un pequeño espacio entre el logo y el texto */
+  background-color: white;
+  color: black;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 0px;
+  color: black;
+  font-size: 20px;
+}
+
+.nombrelogo {
+  color: black;
+}
+
+.reseñastemp {
+  width: 75%;
+  margin-left: 76px;
+  padding: 20px;
+  margin-bottom: 78px;
+
+}
+
+
+
+.ReservaFecha {
+
+  padding: 7px;
+  font-size: 24px;
+  width: 60%;
+  border-radius: 17px;
+ margin-left: 20%;
+  background-color: #b7b5b5d4;
+  margin-bottom: 4%;
+}
+
+.react-calendar {
+  background-color: white !important;
+  max-width: 250px;
+  border: none !important;
+  text-align: center;
+  margin: 25px;
+}
+
+.react-calendar,
+.react-calendar__tile {
+  color: black;
+  /* Cambia el color del texto a negro */
+
+}
+
+.react-calendar .react-calendar__navigation button {
+  color: black;
+
+}
+
+.horizontal-slider-comp {
+  margin-right: 109px;
+}
+
+.track {
+  background: #ddd;
+  height: 8px;
+  border-radius: 5px;
+}
+
+.thumb {
+  height: 20px;
+  width: 20px;
+  border-radius: 50%;
+  cursor: pointer;
+  margin-top: -6px;
+  /* Centrar el thumb verticalmente */
+}
+
+.react-slider {
+  width: 100%;
+  margin: 0 auto;
+}
+
+.slider-cointer-pri {
+  margin-left: 4em;
+  margin-right: 9em;
+  margin-top: -9px;
+}
+
+.confirmarReservacion {
+  margin-top: 3px;
+  margin-right: 82px;
+  background-color: #005dffd9 !important;
+  padding-inline: 40px;
+  padding-block: 13px;
+  border-radius: 16px;
+  font-size: 16px;
+}
+
+@media(max-width: 1320px) {
+  .Rosania4 {
+    margin-left: 0px;
+  }
+}
+
+@media(max-width: 1265px) {
+  .Rosania4 {
+    margin-left: -87px;
+  }
+
+  .rosania_left_titulo,
+  .rosania_left_lugar,
+  .rosania_left_space,
+  .rosania_left_esp {
+    margin-top: -1px;
+    margin-bottom: 10px;
+  }
+}
+
+@media(max-width:1180px) {
+  .Rosania4 {
+    margin-left: -130px;
+  }
+}
+
+@media(max-width:1135px) {
+  .Rosania4 {
+    width: 350px !important;
+    height: 350px !important;
+  }
+}
+
+@media(max-width:1085px) {
+  .other_images_container {
+    gap: 20px;
+  }
+
+  .Rosania4 {
+    margin-left: -151px !important;
+  }
+
+}
+
+@media(max-width:1063px) {
+  .rosania_left {
+    margin-left: -51px;
+  }
+}
+
+/* Estilos para pantallas de 1024px o menos */
+@media (max-width: 1024px) {
+
+  .rosania_left {
+    margin-left: -16px;
+  }
+
+  /* Cambiado a max-width */
+  .rosania_content {
+    padding-left: 52px;
+    padding-top: 50px;
+    gap: 188px
+  }
+
+  .other_images_container {
+    gap: 17px !important;
+  }
+
+  .rosania_left_titulo {
+    font-size: 3em;
+    margin-top: 17px;
+  }
+
+  .rosania_left_lugar {
+    font-size: 2em;
+  }
+
+  .rosania_left_space {
+    font-size: 1.8em;
+  }
+
+  .rosania_left_esp {
+    font-size: 24px;
+  }
+
+  .volcan_amarillo {
+    width: 10%;
+    margin-left: 8px;
+    margin-bottom: -12px;
+  }
+
+
+  .Rosania4 {
+    width: 300px !important;
+    height: 300px !important;
+    border-radius: 20px;
+    margin-left: -47px;
+    margin-top: 36px;
+
+  }
+
+  .DiseñoIzquierda {
+    bottom: 11px;
+    width: 38px;
+    height: 21em;
+
+  }
+
+
+  .react-calendar {
+    margin-left: 21px !important;
+  }
+
+  .selecthroas {
+    text-align: center !important;
+    font-size: 18px !important;
+    margin-bottom: 19px !important;
+    margin-left: 47px !important;
+    margin-right: 38px !important;
+  }
+
+  .horizontal-slider-comp {
+    margin-right: 40px;
+  }
+
+  .textprincipaltab1 {
+    margin-left: 25px;
+  }
+
+  .confirmarReservacion {
+    margin-right: 21px;
+  }
+}
+
+@media(max-width:914px) {
+  .rosania_content {
+    gap: 159px;
+
+  }
+  .ReservaFecha {
+    width: 90%;
+    margin-right: 0px;
+    margin-left: 5%;
+  }
+}
+
+@media(max-width:885px) {
+  .rosania_content {
+    gap: 155px;
+
+  }
+
+  .other_images {
+    gap: 14px
+  }
+
+  .arrow_left {
+    margin-left: -20px;
+  }
+}
+
+@media(max-width:835px) {
+  .arrow_right {
+    margin-left: 12px;
+  }
+}
+
+@media(max-width:820px) {
+  .arrow_left {
+    margin-right: -12px;
+  }
+}
+
+/* Estilos para pantallas de 768px o menos */
+@media (max-width: 768px) {
+  .rosania_content {
+    padding-left: 28px;
+    padding-top: 108px;
+  }
+
+  .Rosania4 {
+    width: 255px !important;
+    height: 250px !important;
+    margin-left: -162px;
+    margin-top: -32px;
+
+  }
+
+  .Rosania1,
+  .Rosania2,
+  .Rosania3 {
+    width: 85px;
+    height: auto;
+  }
+
+  .rosania_left_titulo {
+    font-size: 2.5em;
+  }
+
+  .rosania_left_lugar {
+    font-size: 1.8em;
+  }
+
+  .rosania_left_space {
+    font-size: 1.6em;
+  }
+
+  .rosania_left_esp {
+    font-size: 19px;
+    margin-right: 122px;
+  }
+
+  .other_images_container {
+    gap: 1px !important;
+  }
+
+  .volcan_amarillo {
+    width: 12%;
+    margin-left: 15px;
+  }
+
+
+  .DiseñoIzquierda {
+    bottom: 99px;
+    width: 28px;
+    height: 17em;
+  }
+
+  .gridReservacionPlace {
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+    margin-top: 2em;
+  }
+
+  
+  .ReservaTitulo {
+    margin-left: 40px;
+  }
+
+  .nombrelugar {
+    margin-left: 40px
+  }
+
+
+
+  .react-calendar {
+    line-height: 1em;
+    margin-left: 210px !important;
+  }
+
+  .horizontal-slider-comp {
+    margin-right: 110px;
+    margin-left: 110px;
+  }
+
+  .confirmarReservacion {
+    margin-right: 0px;
+    margin-bottom: 35px;
+  }
+
+  .reseñastemp {
+    margin-bottom: 10px;
+  }
+}
+
+@media(max-width:720px) {
+  .Rosania4 {
+    width: 243px !important;
+    height: 242px !important;
+    margin-left: -186px;
+    margin-top: 10px;
+  }
+
+  .rosania_content {
+    padding-top: 68px;
+  }
+}
+
+@media(max-width: 685px) {
+  .Rosania4 {
+    width: 230px !important;
+    height: 224px !important;
+    margin-left: -199px;
+    margin-top: 28px;
+  }
+
+}
+
+@media(max-width: 500px) {
+  .rosania_content {
+    padding-left: 26px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .Rosania4 {
+    width: 72% !important;
+    height: 100%;
+    margin-left: 3.4em;
+    margin-top: -220px;
+  }
+
+  .other_images {
+    gap: 0px;
+  }
+
+  .other_images_container {
+    margin-top: 61px;
+    margin-bottom: -26px;
+  }
+
+  .arrow_right {
+    margin-left: 1em;
+  }
+
+  .arrow_left,
+  .arrow_right {
+    margin-top: 80px;
+  }
+}
+
+
+/* Estilos para pantallas de 425px o menos */
+@media (max-width: 425px) {
+  .rosania_left_titulo {
+    font-size: 2em;
+  }
+
+  .other_images_container {
+    margin-left: -87px !important;
+  }
+
+  .Rosania4 {
+    margin-left: 107px;
+  }
+
+  .rosania_left_lugar {
+    font-size: 1.6em;
+  }
+
+  .rosania_left_space {
+    font-size: 1.4em;
+  }
+
+  .rosania_left_esp {
+    font-size: 20px;
+    margin-right: 105px;
+    margin-bottom: 90px;
+  }
+
+  .volcan_amarillo {
+    width: 14%;
+    margin-left: 10px;
+  }
+
+  .DiseñoIzquierda {
+    width: 35px;
+    height: 18em;
+    bottom: 122px;
+  }
+
+  .flex {
+    margin-left: 5px;
+  }
+
+  .p-4 {
+    margin-left: -8px;
+  }
+
+  .gridlogos {
+    display: none;
+  }
+
+  .textprincipaltab1 {
+    margin-left: 13px;
+    font-size: 18px;
+  }
+
+  .accesorios_espacios {
+    font-size: 19px !important;
+  }
+
+
+
+  .react-calendar {
+    margin-left: 22px !important;
+  }
+
+  .horizontal-slider-comp {
+    margin-right: 50px;
+    margin-left: 6px;
+  }
+
+  .selecthroas {
+    margin-left: 20px !important;
+    margin-right: 19px !important;
+  }
+
+  .confirmarReservacion {
+    margin-right: 50px;
+  }
+
+  .icon-Rosania {
+    margin-left: 28px;
+  }
+
+  .rosania_left {
+    margin-left: 33px;
+  }
+
+  .other_images {
+    gap: 0px !important;
+  }
+
+  .rosania_right {
+    margin-top: -107px;
+  }
+
+  .Rosania1,
+  .Rosania2,
+  .Rosania3 {
+    margin-left: 47px;
+    margin-right: -54px;
+    width: 70px !important;
+  }
+
+  .Rosania4 {
+    margin-top: -28em;
+    margin-left: 32px !important;
+    width: 77% !important;
+  }
+
+  .arrow_left {
+    margin-left: 40px;
+    margin-right: -18px;
+  }
+
+  .arrow_right {
+    margin-left: 11.8em;
+  }
+
+  .arrow_left,
+  .arrow_right {
+    margin-top: 52px;
+  }
+
+  .reseñastemp {
+    display: none;
+  }
+
+  .textprincipaltab1 {
+    margin-left: -2px;
+    font-size: 18px;
+  }
+}
+
+@media(max-width: 400px) {
+  .Rosania4 {
+    width: 74% !important;
+  }
+
+  .Rosania1,
+  .Rosania2,
+  .Rosania3 {
+    width: 75px !important;
+  }
+
+  .arrow_right {
+    margin-left: 8.3em;
+  }
+
+  .textprincipaltab1 {
+    font-size: 16.5px;
+  }
+
+}
+
+@media(max-width: 384px) {
+
+  .Rosania1,
+  .Rosania2,
+  .Rosania3 {
+    width: 60px !important;
+  }
+
+  .arrow_right {
+    margin-left: 10.3em;
+  }
+}
+
+
+/* Estilos para pantallas de 375px o menos */
+@media (max-width: 375px) {
+  .rosania_content {
+    padding-left: 30px;
+  }
+
+  .rosania_left {
+    width: 371px;
+  }
+
+  .rosania_left_titulo {
+    font-size: 1.8em;
+  }
+
+  .rosania_left_lugar {
+    font-size: 1.5em;
+  }
+
+  .rosania_left_space {
+    font-size: 1.3em;
+    margin-bottom: 16px;
+    margin-top: 17px;
+
+  }
+
+  .rosania_left_esp {
+    font-size: 16px;
+  }
+
+  .volcan_amarillo {
+    width: 22%;
+    margin-left: 5px;
+}
+
+  .Rosania4 {
+    margin-left: 105px;
+  }
+
+  .react-calendar {
+    width: 300px !important;
+  }
+
+  .ReservaFecha {
+    font-size: 19px;
+  }
+
+  .horizontal-slider-comp {
+    margin-right: 8px;
+    margin-left: 4px;
+  }
+
+  .rosania_left {
+    width: 303px;
+  }
+
+  .other_images_container {
+    margin-left: -87px !important;
+    width: 100%;
+  }
+
+  .confirmarReservacion {
+    margin-right: -26px;
+    margin-bottom: 20px;
+  }
+
+  .DiseñoIzquierda {
+    bottom: 190px;
+  }
+
+  .arrow_left,
+  .arrow_right {
+    margin-top: -31px;
+  }
+}
+
+@media (max-width: 363px) {
+  .arrow_right {
+    margin-left: 9.3em;
+  }
+}
+
+@media(max-width: 355px) {
+  .arrow_right {
+    margin-left: 8.3em;
+  }
+}
+
+@media(max-width: 337px) {
+  .rosania_left {
+    margin-left: 18px;
+  }
+
+  .Rosania4 {
+    margin-left: 13px !important;
+  }
+
+  .arrow_left {
+    margin-left: 27px;
+    margin-right: -55px;
+  }
+}
+
+/* Estilos para pantallas de 320px o menos */
+@media screen and (max-width: 320px) {
+  .rosania_content {
+    padding-left: 25px;
+  }
+
+  .rosania_left_titulo {
+    font-size: 1.6em;
+  }
+
+  .textprincipaltab1 {
+    margin-left: -3px;
+  }
+
+  .rosania_left_lugar {
+    font-size: 1.4em;
+  }
+
+  .rosania_left_space {
+    font-size: 1.2em;
+  }
+
+  .rosania_left_esp {
+    font-size: 13px;
+  }
+
+  .volcan_amarillo {
+    width: 18%;
+  }
+
+  .Rosania4 {
+    margin-top: -39px;
+    margin-left: 94px;
+  }
+
+  .other_images_container {
+    margin-left: -97px !important;
+  }
+
+  .Rosania1,
+  .Rosania2,
+  .Rosania3 {
+    width: 73px;
+  }
+
+  .palabraPersonas {
+    margin-left: 40px;
+  }
+}
+.calendar-container {
+margin-left: 150px;  
+width: 100%;
+  max-width: 400px;
+  background: rgb(255, 255, 255);
+  border-radius: 30px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  align-items: center;
+}
+
+@media (max-width: 768px) {
+  .dual-calendar {
+    flex-direction: column;
+    align-items: center;
+  }
+  .calendar-container {
+    margin-left: 0px;  
+    
+    }
+  .react-calendar {
+    max-width: 90%; /* Se escala automáticamente */
+    transform: scale(0.95); /* Hace que el calendario sea más pequeño */
+  }
+
+
+}
+
+/* 📱 Ultra-pequeñas (menos de 480px) */
+@media (max-width: 480px) {
+  .react-calendar {
+    transform: scale(0.9); /* Reduce aún más en pantallas muy pequeñas */
+  }
+}
+
+.react-calendar__navigation__prev2-button,
+.react-calendar__navigation__next2-button {
+    display: none !important;
+}
+.select-button {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 20px;
+    background: #e0e0e0;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.select-button.active {
+    background: black;
+    color: white;
+}
+
+/* Estilos de los calendarios */
+
+.react-calendar button {
+    pointer-events: auto !important;
+  }
+
+
+
+/* Estilo de fechas seleccionadas */
+.react-calendar .start-date {
+    background-color: #007bff;
+    color: white;
+    border-radius: 50%;
+}
+
+.react-calendar .end-date {
+    background-color: #28a745;
+    color: white;
+    border-radius: 50%;
+}
+
+.react-calendar .range-date {
+    background-color: rgba(236, 203, 15, 0.863);
+    color: rgb(255, 255, 255);
+
+}
+
+/* Cambia el color del texto de los días deshabilitados */
+.react-calendar__tile--disabled {
+  background: none !important; /* Elimina el fondo gris */
+  color: #aaa !important; /* Cambia el color del texto a gris */
+  opacity: 1 !important; /* Evita que se vea desvanecido */
+  cursor: not-allowed; /* Indica que no es clickeable */
+}
+.grid_reserva{
+  text-align: center!important;
+  align-items: center!important;;
+  
+}
+.ReservaTitulo {
+  color: #648dcb;
+}
+.horas-disponibles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hora-seleccion {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  min-width: 150px; /* Asegura que cada select tenga un ancho mínimo */
+  margin-left: 60px;
+  margin-right: 60px;
+}
+
+.hora-seleccion h3 {
+  margin: 0;
+  font-size: 15px;
+  text-align: center;
+}
+
+.hora-seleccion select {
+  padding: 5px;
+  font-size: 15px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  width: 100%; /* Hace que los selects ocupen el ancho disponible */
+  max-width: 200px; /* Limita el ancho máximo en pantallas grandes */
+}
+.horas-disponibles {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+  width: 100%; /* Asegura que el contenedor ocupe el ancho completo */
+}
+
+.grid-horarios {
+  display: flex;
+  overflow-x: auto; /* Permite el scroll horizontal */
+  gap: 0px; /* Espacio entre las celdas */
+  padding: 10px 0;
+  width: 100%; /* Ocupa el ancho completo del contenedor padre */
+  max-width:680px; /* Asegura que no exceda el ancho del contenedor padre */
+}
+.encabezado-contenedor {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #c4c4c4; /* Opcional para resaltar */
+  text-align: center;
+}
+.horario-celda {
+  width: 80px;
+  height: 100px;
+  background-color: #e0e0e0;
+  text-align: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  border: #aaa 1px solid;
+  position: relative; /* Necesario para que el 'absolute' funcione dentro */
+}
+.horario-celda.ocupado {
+  background-color: #f77777;
+  color: white;
+  cursor: not-allowed;
+}
+
+.horario-celda.selected {
+  background-color:rgba(27, 133, 204, 0.863);
+  color: black;
+}
+
+@media (hover: hover) {
+  .horario-celda:hover:not(.ocupado) {
+    background-color: #ccc; /* Cambia el color al pasar el mouse */
+  }
+}
+
+/* Estilos para los botones de scroll */
+.scroll-button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  z-index: 1;
+}
+
+.scroll-button:first-child {
+  left: 10px;
+}
+
+.scroll-button:last-child {
+  right: 10px;
+}

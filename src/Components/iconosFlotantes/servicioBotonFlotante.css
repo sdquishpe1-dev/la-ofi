@@ -1,0 +1,23 @@
+
+.texto-flotante {
+  position: fixed;
+  bottom: 20px; /* arriba del botón */
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #FF820F; /* naranja */
+  color: #F6F4F1; /* claro */
+  padding: 10px 25px;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(43, 32, 27, 0.3);
+  transition: background-color 0.3s ease;
+  user-select: none;
+  z-index: 100;
+  font-family: 'Arial', sans-serif;
+  font-size: 16px;
+}
+
+.texto-flotante:hover {
+  background-color: #e06f00;
+}

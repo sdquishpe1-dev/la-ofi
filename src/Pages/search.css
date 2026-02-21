@@ -1,0 +1,151 @@
+/* Resultados.css */
+.espacios-slider {
+    display: flex;
+    justify-content: center;
+
+    align-items: center;
+}
+.resultados-header {
+    display: flex;
+    font-family: 'ITC Bauhaus', Arial, sans-serif;
+
+}
+
+.next-btn-tp-es:hover,
+.prev-btn-tp-es:hover {
+    background-color: transparent;
+}
+
+.next-btn-tp-es,
+.prev-btn-tp-es {
+
+    top: 62%;
+    transform: translateY(-50%);
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+    font-size: 2.5rem;
+    color: #333;
+    z-index: 2;
+    opacity: 0.8;
+}
+
+
+
+.resultados-container h1 {
+    font-size: 1.5em;
+    font-family: 'ITC Bauhaus', Arial, sans-serif;
+
+}
+
+.resultados-container {
+    text-align: center;
+    padding: 20px;
+}
+
+.select_tipo_es {
+    width: 17%;
+    padding: 6px;
+    margin-top: 8px;
+    margin-left: 17px;
+    margin-bottom: 11px;
+    font-family: 'ITC Bauhaus', Arial, sans-serif;
+
+}
+
+.espacios-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.espacio-card {
+    border: 1px solid #ccc;
+    padding: 18px;
+    background-color: #fff;
+    border-radius: 21px;
+    width: 21pc;
+    font-family: 'ITC Bauhaus', Arial, sans-serif;
+
+}
+
+.espacio-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+.espacio-card h3 {
+    font-family: cursive;
+    font-style: revert-layer;
+    font-size: 1em;
+}
+.espacio-card h4 {
+      font-family: 'ITC Bauhaus', Arial, sans-serif;
+    margin-block-end: 0px;
+    margin-block-start: 15px;
+    font-size: 1.03em;
+}
+
+.reservar-btn {
+    padding: 10px 20px;
+    background-color: #07a142;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 0px;
+    font-family: 'ITC Bauhaus', Arial, sans-serif;
+    font-size: 0.9em;
+
+}
+
+.reservar-btn:hover {
+    background-color: #13a509d4;
+}
+
+@media(max-width: 1167px) {
+    .select_tipo_es {
+        width: 23%;
+    }
+}
+
+@media(max-width: 805px) {
+    .select_tipo_es {
+        width: 29%;
+    }
+
+}
+
+@media(max-width:639px) {
+    .select_tipo_es {
+        width: 36%;
+    }
+
+}
+
+@media(max-width: 523px) {
+    .select_tipo_es {
+        width: 51%;
+        padding: 6px;
+        margin-top: -11px;
+        margin-left: 0px; 
+        margin-bottom: 0px; 
+    }
+
+    .resultados-header {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+@media(max-width:400px){
+    .espacio-card img{
+        height: 139px;
+    }
+}
+
+@media( max-width: 351px){
+    .select_tipo_es {
+        width: 70%;}
+}

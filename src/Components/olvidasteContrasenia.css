@@ -1,0 +1,112 @@
+.reset-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 400px;
+  margin: auto;
+  padding: 30px;
+  margin-top: 20px;
+}
+
+.reset-logo {
+  width: 30%;
+  height: auto;
+  margin-bottom: 20px;
+}
+
+.reset-title {
+  font-family: 'ITC Bauhaus', Arial, sans-serif;
+  font-size: 20px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.reset-description p {
+  font-size: 15px;
+  text-align: center;
+  color: #797979;
+  margin-bottom: 20px;
+}
+
+.reset-input-group {
+  width: 100%;
+}
+
+.reset-send-btn {
+  background-color: #FF820F;
+  color: #fff;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-family: 'ITC Bauhaus', Arial, sans-serif;
+  font-size: 15px;
+  margin-top: 20px;
+  width: 100%;
+}
+
+.reset-send-btn:hover {
+  background-color: #fa983c;
+}
+
+.reset-success {
+  color: #28a745;
+  font-size: 14px;
+  margin-top: 10px;
+  text-align: center;
+}
+
+.reset-error {
+  color: red;
+  font-size: 14px;
+  margin-top: 10px;
+  text-align: center;
+}
+
+.reset-footer {
+  margin-top: 20px;
+  font-size: 15px;
+  text-align: center;
+}
+
+.reset-link {
+  color: #FF820F;
+  cursor: pointer;
+  font-weight: bold;
+  margin-left: 5px;
+}
+
+.reset-link:hover {
+  color: #d86800;
+  text-decoration: underline;
+}
+
+/* 🌙 Modo oscuro */
+body.dark-mode .reset-title {
+  color: #ffffff;
+}
+
+body.dark-mode .reset-description p {
+  color: #cccccc;
+}
+
+body.dark-mode .reset-send-btn {
+  background-color: #FF820F;
+}
+
+body.dark-mode .reset-send-btn:hover {
+  background-color: #f89b43;
+}
+
+body.dark-mode .reset-success {
+  color: #8ff57b;
+}
+
+body.dark-mode .reset-error {
+  color: #ff6b6b;
+}
+
+body.dark-mode .reset-link {
+  color: #ffa94d;
+}

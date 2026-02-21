@@ -1,0 +1,1069 @@
+.detalle-lugar {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    /* Alinea las columnas en la parte superior */
+}
+
+.detalle-imagen {
+    max-width: 72%;
+    /* Asegura que la imagen no exceda el contenedor */
+    border-radius: 10px;
+    /* Bordes redondeados */
+
+}
+
+.boton-detalle {
+    padding: 10px 20px;
+    font-size: 1rem;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.boton-detalle:hover {
+    background-color: #0056b3;
+}
+
+.informacion-seleccionada {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 10px;
+    background-color: none;
+    margin-left: -6%;
+}
+
+.detalle-label {
+    font-family: 'ITC Bauhaus', Arial, sans-serif;
+    color: #333;
+    margin-left: 5px;
+}
+
+
+.boton-detalle {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.boton-detalle:hover {
+    background-color: #0056b3;
+}
+
+
+.input-group-mapUsert {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* Asegura que los elementos estén distribuidos */
+    width: 70%;
+    /* Ajusta el tamaño del contenedor */
+    padding: 1px;
+    border: 2px solid #fcbf49;
+    border-radius: 50px;
+    overflow: hidden;
+    /* Para que los bordes redondeados apliquen a todos los elementos */
+    background-color: white;
+    margin: 20px auto;
+    /* Centra el contenedor horizontalmente */
+    margin-top: 0px;
+}
+
+.rounded-button {
+    padding: 5px 1px;
+    border: none;
+    border-radius: 50px;
+    font-size: 25px;
+    background-color: #3ba1c8;
+    color: white;
+    margin: auto;
+    cursor: pointer;
+    outline: none;
+    width: 20%;
+    /* Ajusta el tamaño del botón */
+}
+
+.filtroMapUsert {
+    font-size: 20px;
+}
+
+.input-group-mapUsert-table {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* Asegura que los elementos estén distribuidos */
+    width: 900px;
+    /* Ajusta el tamaño del contenedor */
+    padding: 1px;
+    border: 2px solid #fcbf49;
+    border-radius: 50px;
+    overflow: hidden;
+    /* Para que los bordes redondeados apliquen a todos los elementos */
+    background-color: white;
+    margin: 20px auto;
+    /* Centra el contenedor horizontalmente */
+    margin-top: 50px;
+}
+
+.input-mapUsert {
+    font-size: 20px;
+    padding: 15px;
+    border: none;
+    outline: none;
+    width: 50%;
+}
+
+.rounded-select-mapUsert {
+    padding: 10px;
+    font-size: 20px;
+    color: rgb(88, 84, 76);
+    border: none;
+    outline: none;
+    background-color: white;
+    width: 25%;
+    /* Ajusta el ancho del select */
+    border-right: 1px solid #ccc;
+    /* Agrega separación entre el select y el botón */
+}
+
+.rounded-button-mapUsert {
+    padding: 5px 1px;
+    border: none;
+    border-radius: 50px;
+    font-size: 25px;
+    background-color: #3ba1c8;
+    color: white;
+    margin: auto;
+    cursor: pointer;
+    outline: none;
+    width: 20%;
+    /* Ajusta el tamaño del botón */
+}
+
+.rounded-button-mapUsert:hover {
+    background-color: rgb(255, 165, 0);
+}
+
+/* INICIO DE ESTILOS DAVID*/
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgb(245, 245, 245);
+}
+
+.contenedor-principal-mapUsert {
+    width: 97%;
+    margin-top: 120px;
+    display: flex;
+}
+
+.columna-1-mapUsert {
+    margin-left: 200px;
+    flex: 3;
+}
+
+.columna-2-mapUsert {
+    flex: 3;
+}
+
+.vertical-line-mapUsert {
+    border-left: 2px solid rgb(114, 105, 105);
+    height: 497px;
+    margin: 0 20px;
+}
+
+.contenedor-mapUsert {
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    border-radius: 15px;
+    flex-direction: column;
+    gap: 7em;
+    /* margin-left: -6px; */
+    margin-right: 6em;
+    width: 25%;
+}
+
+.lado-izquierdo-mapUsert {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+}
+
+.image-button-mapUsert {
+    width: 100%;
+    height: 100%;
+    padding: 0px;
+    background-color: transparent;
+}
+
+.image-button-mapUsert:hover {
+    background: none;
+}
+
+.image-button-mapUsert img {
+    width: 185%;
+    height: auto;
+
+}
+
+
+
+.image2-mapUsert {
+    display: block;
+    width: 30%;
+    height: auto;
+    margin-left: 200px;
+}
+
+.image3-mapUsert {
+    margin-left: -50px;
+    display: block;
+    width: 50%;
+    height: auto;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.image4-mapUsert {
+    display: block;
+    width: 40%;
+    height: auto;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.botones-mapUsert {
+    width: 50%;
+    height: auto;
+}
+
+.vertical-text-mapUsert {
+    display: inline-block;
+    transform: rotate(-90deg);
+    white-space: nowrap;
+    font-family: 'ITC Bauhaus', Arial, sans-serif;
+    font-size: 30px;
+    margin-left: -40px;
+    margin-top: 45px;
+}
+
+.btn-mapUsert {
+    background-color: rgb(251, 235, 120);
+    color: black;
+    font-weight: bold;
+}
+
+/* Estilos para el overlay del modal */
+.ReactModal__Overlay {
+    background-color: rgba(0, 0, 0, 0.7);
+    /* Fondo oscuro y transparente */
+    z-index: 1000;
+    /* Asegura que el overlay esté sobre todo lo demás */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    /* Asegura que el contenido no se desborde */
+}
+
+/* Estilos para el contenido del modal */
+.ReactModal__Content {
+    background-color: #ffffff;
+    /* Fondo blanco */
+    border-radius: 12px;
+    /* Esquinas redondeadas */
+    padding: 30px;
+    /* Espacio interno */
+    width: 100%;
+    max-width: 500px;
+    /* Ancho máximo del modal */
+    max-height: 80vh;
+    /* Limitar la altura máxima al 80% de la pantalla */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    /* Sombra suave */
+    position: relative;
+    animation: fadeIn 0.3s ease-in-out;
+    /* Animación suave al aparecer */
+    overflow-y: auto;
+    /* Agregar scroll vertical si el contenido es muy largo */
+}
+
+/* Estilos adicionales para el scroll */
+.ReactModal__Content::-webkit-scrollbar {
+    width: 8px;
+    /* Ancho de la barra de scroll */
+}
+
+.ReactModal__Content::-webkit-scrollbar-thumb {
+    background-color: rgba(0, 0, 0, 0.2);
+    /* Color del thumb de la barra */
+    border-radius: 10px;
+    /* Bordes redondeados */
+}
+
+.ReactModal__Content::-webkit-scrollbar-thumb:hover {
+    background-color: rgba(0, 0, 0, 0.4);
+    /* Cambia el color al pasar el mouse */
+}
+
+/* Encabezado del modal */
+.ReactModal__Content h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    color: #333;
+    /* Color del texto */
+    font-family: 'Helvetica Neue', sans-serif;
+    /* Fuente elegante */
+    text-align: center;
+    word-break: break-word;
+    /* Romper palabras largas si es necesario */
+}
+
+/* Estilos para los inputs dentro del modal */
+.ReactModal__Content input {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    /* Borde sutil */
+    border-radius: 8px;
+    /* Bordes redondeados */
+    font-size: 1rem;
+    color: #333;
+    /* Color del texto */
+    background-color: #f9f9f9;
+    transition: border-color 0.2s ease-in-out;
+}
+
+.ReactModal__Content input:focus {
+    border-color: rgb(48, 86, 158);
+    /* Borde azul cuando se selecciona */
+    outline: none;
+}
+
+/* Botones */
+.ReactModal__Content button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease-in-out;
+}
+
+.ReactModal__Content button[type="submit"] {
+    background-color: rgb(48, 86, 158);
+    color: white;
+}
+
+.ReactModal__Content button[type="submit"]:hover {
+    background-color: #0056b3;
+}
+
+.ReactModal__Content button.close-modal {
+    background-color: #6c757d;
+    color: white;
+}
+
+.ReactModal__Content button.close-modal:hover {
+    background-color: #495057;
+}
+
+/* Botón para eliminar */
+.ReactModal__Content button.delete-button {
+    background-color: #dc3545;
+    color: white;
+}
+
+.ReactModal__Content button.delete-button:hover {
+    background-color: #c82333;
+}
+
+/* Animación para mostrar el modal */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Estilos adicionales para el modal de confirmación de eliminación */
+.confirmation-modal {
+    text-align: center;
+}
+
+.confirmation-modal p {
+    color: #666;
+    margin-bottom: 20px;
+    font-size: 1rem;
+}
+
+/* Estilo para el contenedor del select */
+select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    font-size: 1rem;
+    color: #333;
+    transition: border-color 0.3s ease;
+    appearance: none;
+    /* Remover la flecha predeterminada del select */
+    background-image: url('data:image/svg+xml;charset=US-ASCII,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 4 5"><path fill="%23333" d="M2 0L0 2h4L2 0z"/></svg>');
+    /* Flecha personalizada */
+    background-repeat: no-repeat;
+    background-position: right 12px top 50%;
+    background-size: 12px;
+}
+
+select:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+select option {
+    font-size: 1rem;
+    padding: 10px;
+}
+
+/* Estilo del div contenedor del select */
+div p {
+    font-size: 1rem;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 5px;
+    font-family: 'Helvetica Neue', sans-serif;
+}
+
+/* Estilo cuando se pasa el mouse sobre las opciones del select */
+select option:hover {
+    background-color: #f1f1f1;
+}
+
+.filtrado-map {
+    width: 90%;
+}
+
+/* Contenedor para la tabla con desplazamiento */
+.table-container-mapUsert {
+    max-height: 400px;
+    /* Altura máxima del contenedor */
+    max-width: 100%;
+
+    overflow-x: auto;
+    /* Scroll horizontal */
+    overflow-y: auto;
+    /* Scroll vertical */
+    border: 1px solid #ddd;
+    /* Borde opcional alrededor del contenedor */
+    margin-top: 20px;
+    margin: 50px;
+}
+
+/* Estilo para los encabezados de la tabla */
+.table-header {
+    background-color: rgb(255, 165, 0);
+    color: white;
+    padding: 10px;
+    text-align: left;
+    position: sticky;
+    top: 0;
+    /* Para que el encabezado permanezca visible al hacer scroll */
+    z-index: 1;
+    /* Mantiene el encabezado en la parte superior */
+}
+
+/* Estilo para las filas de la tabla */
+.table-row {
+    border-bottom: 1px solid #ddd;
+}
+
+/* Estilo para las celdas de la tabla */
+.table-cell {
+    padding: 8px;
+    text-align: left;
+}
+
+/* Estilos para el botón de editar */
+.table-cell button {
+    padding: 5px 10px;
+    background-color: #4CAF50;
+    /* Color verde para editar */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.table-cell button:hover {
+    background-color: #45a049;
+    /* Color más oscuro para editar al pasar el cursor */
+}
+
+/* Estilos para el botón de eliminar */
+.table-cell button:nth-child(2) {
+    background-color: #f44336;
+    /* Color rojo para eliminar */
+}
+
+.table-cell button:nth-child(2):hover {
+    background-color: #e41e1e;
+    /* Color más oscuro para eliminar al pasar el cursor */
+}
+
+/* Estilos para el input de nombre del lugar */
+#nombreLugar {
+    width: 90%;
+}
+
+.mapa_geo {
+    height: 500px;
+    width: 90%;
+}
+
+.contener_img_1 {
+    display: flex;
+    flex-direction: row;
+    gap: 77px;
+    height: 161px;
+}
+
+.img_ROyMa {
+    width: 100%;
+    height: 100%;
+}
+
+.mapaUsert {
+    width: 100%;
+    height: 35em;
+    left: -70px;
+}
+
+.map-container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    /* Ajusta según el tamaño del mapa */
+}
+
+.floating-button {
+    position: absolute;
+    bottom: 50px;
+    /* Distancia desde el borde inferior del contenedor */
+    left: 1000px;
+    /* Distancia desde el borde izquierdo del contenedor */
+    background-color: white;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    padding: 10px;
+    font-size: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+    z-index: 1000;
+    /* Asegura que el botón esté encima del mapa */
+    transition: background-color 0.3s ease;
+}
+
+.floating-button:hover {
+    background-color: #0056b3;
+}
+
+
+@media(max-width: 1200px) {
+    .columna-1-mapUsert {
+        left: 100px;
+    }
+
+    .floating-button {
+        left: 700px;
+
+    }
+
+}
+
+
+@media (max-width: 1024px) {
+    .contenedor-principal-mapUsert {
+        width: 100%;
+    }
+
+    .verespacio {
+        margin-top: 27em !important;
+    }
+
+    .columna-1-mapUsert {
+        margin-left: 150px;
+        flex: 3 1;
+    }
+
+    .image-button-mapUsert {
+        width: 430px;
+    }
+
+    .vertical-text-mapUsert {
+        font-size: 25px;
+        margin-left: -355px;
+        margin-top: 66px;
+        margin-bottom: 80px;
+    }
+
+    .rounded-select-mapUsert {
+        margin-top: 2px;
+        margin-left: 21px;
+    }
+
+    .rounded-button {
+        margin-left: 61px;
+    }
+}
+
+@media(max-width: 973px) {
+    .columna-1-mapUsert {
+        left: 100px;
+    }
+}
+
+@media(max-width:893px) {
+    .columna-2-mapUsert {
+        flex: 3 1;
+        margin-left: -63px;
+    }
+
+    .input_bus_lug {
+        font-size: 17px;
+    }
+}
+
+@media(max-width:863px) {}
+
+@media (max-width: 768px) {
+    .floating-button {
+        left: 400px;
+    }
+
+    .vertical-line {
+        display: none;
+    }
+
+    .input-group-mapUsert {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        /* Asegura que los elementos estén distribuidos */
+        width: 80%;
+        /* Ajusta el tamaño del contenedor */
+        padding: 1px;
+        border: 2px solid #fcbf49;
+        border-radius: 50px;
+        overflow: hidden;
+        /* Para que los bordes redondeados apliquen a todos los elementos */
+        background-color: white;
+        /* Centra el contenedor horizontalmente */
+        margin-top: 90px;
+        margin-left: 80px;
+    }
+
+    .vertical-text-mapUsert {
+        font-size: 23px;
+        margin-left: -276px;
+        margin-top: 48px;
+        margin-bottom: 34px;
+    }
+
+    .columna-2-mapUsert {
+        margin-left: 28px;
+        margin-top: 23px;
+        display: flex;
+    }
+
+    .columna-1-mapUsert {
+        top: 30px;
+        left: 0;
+        width: 73%;
+        /* Abarca todo el ancho */
+        height: 100vh;
+        /* Abarca todo el alto */
+    }
+
+    .rounded-button {
+        font-size: 20px;
+    }
+
+    .rounded-select-mapUsert {
+        padding: 10px;
+        font-size: 18px;
+        color: rgb(88, 84, 76);
+        border: none;
+        outline: none;
+        background-color: white;
+        width: 25%;
+        /* Ajusta el ancho del select */
+        border-right: 1px solid #ccc;
+        /* Agrega separación entre el select y el botón */
+    }
+
+    .image-button-mapUsert {
+        width: 222px;
+    }
+
+    .contenedor-mapUsert {
+        margin-right: 0px;
+    }
+
+    .image-button-mapUsert img {
+        width: 71%;
+        height: 131px;
+        margin-left: -120px;
+    }
+
+    .input-group-mapUsert {
+        font-size: 16px;
+    }
+
+    .rounded-button-mapUsert {
+        padding: 5px 5px;
+        border: none;
+        border-radius: 50px;
+        font-size: 20px;
+        background-color: #3ba1c8;
+        color: white;
+
+        cursor: pointer;
+        outline: none;
+        width: 20%;
+        /* Ajusta el tamaño del botón */
+    }
+
+    .rounded-button-mapUsert:hover {
+        background-color: rgb(255, 165, 0);
+    }
+
+    .input-group-mapUsert-table {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        /* Asegura que los elementos estén distribuidos */
+        width: 80%;
+        /* Ajusta el tamaño del contenedor */
+        padding: 1px;
+        border: 2px solid #fcbf49;
+        border-radius: 50px;
+        overflow: hidden;
+        /* Para que los bordes redondeados apliquen a todos los elementos */
+        background-color: white;
+        margin: 20px auto;
+        /* Centra el contenedor horizontalmente */
+        margin-top: -50px;
+    }
+
+    .vertical-line-mapUsert {
+        display: none;
+    }
+
+    .contenedor-principal-mapUsert {
+        align-items: center;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .columna-2-mapUsert {
+        margin-left: 200px;
+    }
+}
+
+@media(max-width:605px) {
+    .verespacio {
+
+        margin-right: -24em !important;
+        width: 54% !important;
+    }
+
+}
+
+@media (max-width: 556px) {
+    .columna-2-mapUsert {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .image-button-mapUsert {
+        width: 234px;
+        margin-top: 35px;
+    }
+
+    .vertical-text-mapUsert {
+        font-size: 23px;
+        margin-left: -276px;
+        margin-top: 72px;
+        margin-bottom: 60px;
+    }
+
+    .input-group-mapUsert {
+        margin-left: 6px !important;
+        /* font-size: 14px !important; */
+        padding: 4px !important;
+        width: 93% !important;
+    }
+
+    .input_bus_lug {
+        font-size: 13px !important;
+        padding: 8px !important;
+        width: 48% !important;
+
+    }
+
+    .rounded-button {
+        font-size: 18px;
+    }
+
+    .rounded-select-mapUsert {
+        padding: 9px;
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 522px) {
+    .input_bus_lug {
+        font-size: 12px !important;
+        padding: 8px !important;
+        width: 48% !important;
+    }
+}
+
+@media (max-width: 495px) {
+
+    .rounded-button {
+        margin-left: 49px;
+    }
+
+    .input_bus_lug {
+        font-size: 12px !important;
+        padding: 8px !important;
+        width: 55% !important;
+    }
+
+    .mapaUsert {
+        width: 127%;
+        height: 400px;
+        left: -121px;
+    }
+
+    .verespacio {
+        margin-right: -17em !important;
+        margin-top: 25em !important;
+    }
+}
+
+@media (max-width: 445px) {
+    .rounded-button {
+        margin-left: 32px;
+        font-size: 16px;
+
+    }
+
+}
+
+@media (max-width: 433px) {
+    .informacion-seleccionada {
+        margin-left: -64%;
+        font-size: 12px;
+    }
+
+    .columna-1-mapUsert {
+        width: 275px;
+    }
+
+    .rounded-button {
+        margin-left: 26px;
+        font-size: 14px;
+        width: 96px;
+    }
+
+    element.style {
+        font-size: 11px;
+    }
+
+    .floating-button {
+        left: 230px;
+    }
+
+    .image-button-mapUsert {
+        width: 138px;
+    }
+
+    .columna-2-mapUsert {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .input-group-mapUsert {
+        width: 92%;
+        margin-left: 18px;
+        font-size: 10px !important;
+    }
+
+    .vertical-line-mapUsert {
+        display: none;
+    }
+
+    .contenedor-principal-mapUsert {
+        align-items: center;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .columna-2-mapUsert {
+        margin-left: 200px;
+    }
+
+    .input_bus_lug {
+        font-size: 11px !important;
+        padding: 8px !important;
+        width: 55% !important;
+    }
+
+    .rounded-select-mapUsert {
+        padding: 9px;
+        font-size: 14px;
+        margin-left: 0;
+    }
+
+    .filtroMapUsert {
+        font-size: 12px;
+    }
+
+    .mapaUsert {
+        height: 41em;
+        left: -108px;
+    }
+}
+
+@media (max-width: 410px) {
+    .rounded-select-mapUsert {
+        padding: 7px;
+        font-size: 14px;
+    }
+
+    .columna-1-mapUsert {
+        margin-left: 46px;
+    }
+
+    .image-button-mapUsert img {
+        width: 89%;
+        height: 131px;
+        margin-left: -150px;
+    }
+
+    .mapaUsert {
+        width: 126%;
+        height: 456px;
+        left: -63px;
+    }
+}
+
+@media (max-width: 383px) {
+    .input_bus_lug {
+        font-size: 10px !important;
+    }
+
+    .rounded-select-mapUsert {
+        padding: 5px;
+        font-size: 13px;
+        padding-left: 1px;
+    }
+
+    .rounded-button {
+        margin-left: 27px;
+        font-size: 14px;
+    }
+
+    .mapaUsert {
+        width: 128%;
+    }
+}
+
+@media (max-width: 370px) {
+
+    .input_bus_lug {
+        font-size: 9.5px !important;
+    }
+
+    .rounded-select-mapUsert {
+        margin-left: 8px;
+    }
+
+    .vertical-text-mapUsert {
+        margin-left: -254px;
+    }
+}
+
+@media(max-width:367px) {
+    .filtroMapUsert {
+        font-size: 10px;
+    }
+}
+
+@media(max-width:354px) {
+    .verespacio {
+        margin-right: -19em !important;
+        margin-top: 25em !important;
+        width: 71% !important;
+    }
+
+}
+
+@media (max-width: 344px) {
+    .floating-button {
+        left: 200px;
+    }
+
+    .verespacio {
+        margin-right: -17.5em !important;
+
+    }
+
+    .input-group-mapUsert {
+        margin-left: 13px !important;
+        /* font-size: 14px !important; */
+        padding: 4px !important;
+        width: 98% !important;
+    }
+
+    .input-group-mapUsert {
+        margin-left: 13px !important;
+        /* font-size: 14px !important; */
+        padding: 4px !important;
+        width: 98% !important;
+    }
+
+    .mapaUsert {
+        width: 134%;
+        height: 493px;
+        left: -59px;
+    }
+
+}
+
+@media (max-width: 337px) {
+    .mapaUsert {
+        width: 137%;
+    }
+}

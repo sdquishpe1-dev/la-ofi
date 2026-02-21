@@ -1,0 +1,104 @@
+/* ProgressCircle.css */
+.circular-progress {
+    position: relative;
+    width: 300px;  /* Aumenta el ancho del círculo */
+    height: 300px; /* Aumenta el alto del círculo */
+    fill: none;
+    stroke-width: 40; /* Aumenta el grosor del borde */
+    stroke-linecap: round;
+  }
+  
+  .circular-progress svg {
+    
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transform: rotate(-90deg); /* Mantiene el inicio del trazo en la parte superior */
+  }
+  
+  
+  
+  /* Ajusta la circunferencia del círculo */
+  .circle-bg {
+    stroke: #ff7373;
+    r: 130; /* Radio más grande */
+    cx: 150;
+    cy: 150;
+    stroke-width: 20px; 
+  }
+  .circle-bg2 {
+    stroke: #ff7373;
+    r: 111; /* Radio más grande */
+    cx: 150;
+    cy: 150;
+    stroke-width: 20px; 
+  }
+  
+  .circle-progress {
+    stroke: #648dcb;
+    r: 130; /* Radio más grande */
+    cx: 150;
+    cy: 150;
+    stroke-dasharray: 816.8; /* Nueva circunferencia: 2 * PI * r */
+    stroke-dashoffset: 816.8; /* Inicia vacío */
+    transition: stroke-dashoffset 1s linear;
+  }
+  .circle-progress2 {
+    stroke: #5f5e5e;
+    r: 111; /* Radio más grande */
+    cx: 150;
+    cy: 150;
+    stroke-dasharray: 697,434; /* Nueva circunferencia: 2 * PI * r */
+    stroke-dashoffset: 697,434; /* Inicia vacío */
+    transition: stroke-dashoffset 1s linear;
+  }
+  
+  .progress-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  
+  .progress-text {
+    font-size: 15px;
+    font-weight: bold;
+    fill: rgb(0, 0, 0); /* Color del texto */
+    color: #ff7373;
+    position: 'relative';
+    z-index: 1;
+  }
+  .progress-text h1{
+    font-size: 33px;
+    font-weight: bold;
+    fill: rgb(17, 11, 100); /* Color del texto */
+    color: #648dcb;
+  }
+  
+ 
+  
+  .logo-center {
+    width: 120px; /* Aumenta el tamaño del logo */
+    height: 120px;
+  }
+  
+  .circle-logo-bg {
+    stroke: black;
+    position: absolute;
+    transform: translate(15%, 16%);
+    align-items: center;
+    justify-content: center;
+    stroke-width: 0.5;
+  }
+  .vigenciaText{
+    font-size: 10px;
+    font-weight: bold;
+    fill: rgb(145, 14, 14); /* Color del texto */
+    color: #5f5e5e;
+    position: 'relative';
+    z-index: 1;
+  }

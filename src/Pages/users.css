@@ -1,0 +1,458 @@
+/* Contenedor principal del formulario */
+.form-container {
+    max-width: 1200px;
+    /* Ancho máximo del formulario */
+    margin: 20px auto;
+    /* Centrado en la página */
+    padding: 20px;
+    /* Espacio interior */
+    border-radius: 8px;
+    /* Bordes redondeados */
+    background-color: rgba(255, 255, 255, 0.9);
+    /* Fondo blanco con transparencia */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    /* Sombra sutil */
+}
+
+/* Estilo para las filas del formulario */
+.form-row {
+    display: flex;
+    /* Uso de Flexbox para columnas */
+    flex-wrap: wrap;
+    /* Permitir que las columnas se envuelvan */
+}
+
+/* Estilo para las columnas */
+.form-column {
+    flex: 1;
+    /* Las columnas ocuparán el mismo espacio */
+    min-width: 220px;
+    /* Ancho mínimo para las columnas */
+    padding: 10px;
+    /* Espacio interior de las columnas */
+    box-sizing: border-box;
+    /* Incluye padding y borde en el cálculo del ancho */
+}
+
+/* Estilo para los párrafos */
+p {
+    font-weight: bold;
+    /* Negrita para las etiquetas */
+    margin-bottom: 5px;
+    /* Espacio entre la etiqueta y el input */
+}
+
+.form-column textarea {
+    width: 90%;
+    /* Ajusta el ancho al contenedor */
+    height: 50px;
+    /* Define la altura del área de texto */
+    padding: 10px;
+    /* Espacio dentro del área de texto */
+    border: 1px solid #ccc;
+    /* Borde */
+    border-radius: 4px;
+    /* Esquinas redondeadas */
+    resize: vertical;
+    /* Permite al usuario cambiar la altura */
+    font-size: 14px;
+    /* Tamaño de fuente */
+    font-family: Arial, sans-serif;
+    /* Fuente */
+    color: #333;
+    /* Color del texto */
+    background-color: #f9f9f9;
+    /* Color de fondo */
+}
+
+.form-column textarea:focus {
+    border-color: #007bff;
+    /* Cambia el color del borde al enfocarse */
+    outline: none;
+    /* Elimina el borde azul que aparece al enfocar */
+    background-color: #fff;
+    /* Cambia el fondo al enfocarse */
+}
+
+/* Estilo para los inputs y textarea */
+input[type="text"],
+input[type="number"],
+input[type="color"],
+textarea {
+    width: 100%;
+    /* Ancho completo del input */
+    padding: 10px;
+    /* Espacio interior */
+    border: 1px solid #ccc;
+    /* Borde gris */
+    border-radius: 4px;
+    /* Bordes redondeados */
+    transition: border-color 0.3s;
+    /* Transición suave para el borde */
+}
+
+/* Cambio de borde al enfocar un input */
+input[type="text"]:focus,
+input[type="number"]:focus,
+input[type="color"]:focus,
+textarea:focus {
+    border-color: #007bff;
+    /* Borde azul al enfocar */
+    outline: none;
+    /* Sin contorno */
+}
+
+.btn-space-details {
+    background-color: rgb(255, 189, 89);
+    color: white;
+    font-weight: bold;
+}
+
+/* Ocultar el campo IdLugar */
+.hidden {
+    display: none;
+    /* Oculta el elemento */
+}
+
+.center-header-type {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 60px;
+    padding: auto;
+    text-align: center;
+    font-size: 20px;
+    margin-top: 60px;
+    background-color: rgb(245, 245, 245);
+}
+
+.video-background-type {
+    position: absolute;
+    /* Hace que el video se posicione en el fondo */
+    top: 0;
+    /* Alinea el video con la parte superior */
+    left: 0;
+    /* Alinea el video con la parte izquierda */
+    width: 100%;
+    /* Ocupa el ancho completo */
+    height: 100%;
+    /* Ocupa el alto completo */
+    object-fit: cover;
+    /* Ajusta el video sin distorsionarlo */
+    z-index: 1;
+    /* Establece el video detrás de otros elementos */
+}
+
+.form-container-type {
+    position: relative;
+    /* Permite que el formulario esté posicionado de forma relativa */
+    z-index: 2;
+    /* Asegura que el formulario esté por encima del video */
+    width: 80%;
+    margin-left: 100px;
+    padding: 20px;
+    /* Espacio interior */
+    border-radius: 8px;
+    /* Bordes redondeados */
+    background-color: rgba(255, 255, 255, 0.8);
+    /* Fondo blanco con algo de transparencia */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    /* Sombra sutil */
+    max-height: 80vh;
+    /* Limita la altura al 80% de la pantalla */
+    overflow-y: auto;
+    /* Activa el desplazamiento vertical */
+    padding-right: 10px;
+    /* Añade espacio para la barra de desplazamiento */
+}
+
+.form-row-users {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    /* Dos columnas de igual ancho */
+    margin-top: -20px;
+}
+
+.details-titulo {
+    margin-top: 100px;
+}
+
+/* Contenedor para la tabla con desplazamiento */
+.table-container-type {
+    max-height: 400px;
+    /* Altura máxima del contenedor */
+    max-width: 100%;
+
+    overflow-x: auto;
+    /* Scroll horizontal */
+    overflow-y: auto;
+    /* Scroll vertical */
+    border: 1px solid #ddd;
+    /* Borde opcional alrededor del contenedor */
+    margin-top: 20px;
+    margin: 50px;
+}
+
+.modal {
+    /* Estilos para el modal */
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.overlay {
+    /* Estilos para el fondo del modal */
+    background: rgba(0, 0, 0, 0.5);
+}
+
+/* Estilo para los encabezados de la tabla */
+.table-header {
+    background-color: rgb(255, 165, 0);
+    color: white;
+    padding: 10px;
+    text-align: left;
+    position: sticky;
+    top: 0;
+    /* Para que el encabezado permanezca visible al hacer scroll */
+    z-index: 1;
+    /* Mantiene el encabezado en la parte superior */
+}
+
+/* Estilo para las filas de la tabla */
+.table-row {
+    border-bottom: 1px solid #ddd;
+}
+
+/* Estilo para las celdas de la tabla */
+.table-cell {
+    padding: 8px;
+    text-align: left;
+}
+
+/* Estilos para el botón de editar */
+.table-cell button {
+    padding: 5px 10px;
+    background-color: #4CAF50;
+    /* Color verde para editar */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.table-cell button:hover {
+    background-color: #45a049;
+    /* Color más oscuro para editar al pasar el cursor */
+}
+
+/* Estilos para el botón de eliminar */
+.table-cell button:nth-child(2) {
+    background-color: #f44336;
+    /* Color rojo para eliminar */
+}
+
+.table-cell button:nth-child(2):hover {
+    background-color: #e41e1e;
+    /* Color más oscuro para eliminar al pasar el cursor */
+}
+
+/* Oculta las imágenes laterales y el video en pantallas pequeñas */
+@media (max-width: 768px) {
+
+    .imagenlateral1,
+    .imagenlateral2 {
+        display: none;
+    }
+
+    /* Hace que el formulario ocupe todo el ancho en pantallas pequeñas */
+    .form-container-type {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    /* Cambia el formulario a una columna */
+
+
+    /* Asegura que cada columna del formulario ocupe todo el ancho */
+    .form-column {
+        width: 100%;
+    }
+
+    /* Ajusta el botón a toda la columna */
+    .btn-space-details {
+        width: 100%;
+        padding: 10px;
+        font-size: 16px;
+    }
+
+    input[type="color"] {
+        border: none;
+        /* Elimina el borde predeterminado */
+        width: 100%;
+        /* Ajusta el ancho según sea necesario */
+        height: 38px;
+        /* Ajusta la altura según sea necesario */
+        cursor: pointer;
+        /* Cambia el cursor a una mano */
+    }
+}
+
+@media(max-width:595px) {
+    .form-container-type {
+        width: 94%;
+    }
+}
+
+@media(max-width:500px) {
+    .form-row-users {
+        grid-template-columns: auto;
+    }
+}
+
+/* Opcional: Ajuste adicional para pantallas muy pequeñas */
+@media (max-width: 480px) {
+    .center-header-type {
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    /* Ajusta el espaciado y tamaño del formulario para pantallas muy pequeñas */
+    .form-container-type {
+        padding: 10px;
+    }
+
+    p {
+        font-size: 14px;
+    }
+
+    input,
+    textarea,
+    select {
+        font-size: 14px;
+        padding: 8px;
+    }
+
+    .btn-space-details {
+        font-size: 14px;
+    }
+
+    input[type="color"] {
+        border: none;
+        /* Elimina el borde predeterminado */
+        width: 100%;
+        /* Ajusta el ancho según sea necesario */
+        height: 38px;
+        /* Ajusta la altura según sea necesario */
+        cursor: pointer;
+        /* Cambia el cursor a una mano */
+    }
+}
+.user-table-container {
+  padding: 1rem;
+  font-family: Arial, sans-serif;
+}
+
+.user-table-filtro {
+  margin-bottom: 10px;
+  padding: 8px;
+  width: 100%;
+  max-width: 300px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.user-table-wrapper {
+  overflow-x: auto;
+}
+
+.user-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 900px;
+}
+
+.user-table th,
+.user-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+
+.user-table th {
+  background-color: #f5f5f5;
+  cursor: pointer;
+}
+
+.user-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.user-table tr:hover {
+  background-color: #eef;
+}
+
+.user-table button {
+  margin-right: 5px;
+  padding: 5px 10px;
+  border: none;
+  background-color: #1976d2;
+  color: white;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.user-table button:hover {
+  background-color: #125ea8;
+}
+
+.user-table-container {
+  padding: 1rem;
+  font-family: Arial, sans-serif;
+  overflow-x: auto;
+}
+
+.user-table-wrapper {
+  overflow-x: auto;
+}
+
+.user-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 1200px; /* asegura que las columnas tengan espacio */
+}
+
+.user-table th,
+.user-table td {
+  border: 1px solid #ddd;
+  padding: 8px 10px;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.user-table th {
+  background-color: #f4f4f4;
+  font-weight: bold;
+}
+
+.user-table tr:nth-child(even) {
+  background-color: #fafafa;
+}
+
+.user-table tr:hover {
+  background-color: #eef;
+}
+
+.user-table button {
+  margin: 0 3px;
+  padding: 5px 10px;
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.user-table button:hover {
+  background-color: #145ea8;
+}

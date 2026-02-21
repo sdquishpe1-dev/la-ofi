@@ -1,0 +1,5 @@
+.places-list {
+    display: flex;
+    justify-content: center;
+    padding: 16px;
+}

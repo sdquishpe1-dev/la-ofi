@@ -1,0 +1,493 @@
+/* Estilo general */
+.navbar_style_airbnb {
+  width: 100%;
+  position: fixed;
+  left: 0;
+  background-color: white;
+  z-index: 1000;
+  transition: box-shadow 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  padding: 0.5rem 1rem;
+  font-family: 'Righteous', sans-serif;
+  transition: margin-top 0.3s ease;
+  margin-top: -15px;
+  max-height: 80px;
+}
+
+/* Scroll effect */
+.navbar_style_airbnb.scrolled {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  margin-top: -28px;
+}
+
+
+
+/* Contenedor flex general */
+.navbar__container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+
+.iconos-navbar5 {
+  width: 80px;
+}
+
+
+/* Secciones */
+.navbar__left_style_airbnb,
+.navbar__menu_style_airbnb,
+.navbar__right_style_airbnb {
+  display: flex;
+  align-items: center;
+}
+
+.navbar__left_style_airbnb {
+  flex: 1;
+}
+
+.navbar__menu_style_airbnb {
+  margin-left: -100px !important;
+  flex: 2;
+  justify-content: center;
+  gap: 1.5rem;
+  list-style: none;
+  height: 70px;
+}
+
+.navbar__right_style_airbnb {
+  flex: 1;
+  justify-content: flex-end;
+  gap: 1rem;
+}
+
+/* Logo */
+.logo-img {
+  width: 70px;
+}
+
+/* Menú */
+.navbar__menu_style_airbnb li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  position: relative;
+}
+
+.navbar__menu_style_airbnb li a:hover {
+  color: #ffbd59;
+}
+
+/* Badges */
+.new-badge_airbnb {
+  background-color: #ffbd59;
+  color: white;
+  font-size: 0.6rem;
+  padding: 2px 6px;
+  border-radius: 12px;
+  position: absolute;
+  top: 25px;
+  right: -20px;
+}
+
+/* Modo oscuro */
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 48px;
+  height: 24px;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  right: 0;
+  left: 0px;
+
+  bottom: 0;
+  background-color: #ccc;
+  border-radius: 34px;
+  transition: .4s;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0 6px;
+  font-size: 0.8rem;
+}
+
+.slider::before {
+  content: "";
+  position: absolute;
+  height: 24px;
+  width: 24px;
+  right: 20px;
+
+  bottom: 0px;
+  background-color: #000;
+  border-radius: 50%;
+  transition: transform 0.4s;
+}
+
+body.dark-mode .slider::before {
+  background-color: #ffffff;
+}
+
+input:checked+.slider {
+  background-color: #ffbd59;
+  justify-content: flex-end;
+}
+
+.thumb-icon {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  right: 20px;
+  bottom: 3px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  pointer-events: none;
+  transition: transform 0.4s;
+}
+
+/* Cuenta */
+.navbar__account-button {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  cursor: pointer;
+  background-color: #ffbd59;
+  border-radius: 12px;
+  padding: 0.3rem 0.6rem;
+  color: black;
+  transition: background-color 0.3s;
+}
+
+.navbar__account-button1 {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  cursor: pointer;
+  background-color: #ffbd59;
+  border-radius: 12px;
+  padding: 0.3rem 0.6rem;
+  color: black;
+  transition: background-color 0.3s;
+}
+
+.navbar__account-button:hover {
+  background-color: #444;
+  color: #ffbd59;
+}
+
+.navbar__avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
+
+.navbar__submenu1 {
+  position: absolute;
+  top: 70%;
+  right: 0;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  padding: 0.5rem;
+  list-style: none;
+  z-index: 2000;
+  min-width: 200px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+.navbar__submenu1 li {
+  cursor: pointer;
+  margin-bottom: 2px;
+}
+
+.submenu_user_item {
+  color: #000;
+}
+
+
+.navbar__submenu1 li:hover {
+  color: #ffbd59;
+  border-radius: 8px;
+}
+
+.navbar__username {
+  font-weight: bold;
+}
+
+.user-email {
+  font-size: 0.8rem;
+  color: gray;
+}
+
+
+/* RESPONSIVE */
+
+
+.modo-anfitrion {
+  font-size: 15px;
+  font-family: 'Righteous', sans-serif;
+  color: #000 !important;
+  font-weight: 100;
+  margin-top: 0px;
+}
+
+
+.modo-anfitrion:hover {
+  color: #FF820F;
+  font-size: 15px;
+}
+
+
+/* DARK MODE */
+body.dark-mode .navbar_style_airbnb {
+  background-color: #1e1e1e;
+  color: white;
+}
+
+body.dark-mode .navbar__menu_style_airbnb li a {
+  color: white;
+}
+
+body.dark-mode .navbar__menu_style_airbnb li a:hover {
+  color: #ffbd59;
+}
+
+body.dark-mode .navbar__account-button {
+  background-color: #333;
+  color: #ffbd59;
+}
+
+body.dark-mode .navbar__account-button1 {
+  background-color: #ffbd59;
+  color: white;
+}
+
+body.dark-mode .navbar__submenu1 {
+  background-color: #2b2b2b;
+  color: white;
+}
+
+body.dark-mode .navbar__submenu1 li:hover {
+  color: #ffbd59;
+}
+
+/* Estilos generales ya definidos previamente */
+
+/* Mostrar solo en desktop */
+.navbar__desktop {
+  display: flex;
+}
+
+
+
+.movile-tipos-espacios {
+  display: none;
+}
+
+/* Mostrar solo en mobile */
+@media (max-width: 768px) {
+  .navbar__desktop {
+    display: none;
+  }
+
+  .navbar_style_airbnb {
+    display: none;
+  }
+
+  .desktop-tipos-espacios {
+    display: none;
+  }
+
+
+  .navbar__top-right {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    padding: 0.5rem 0;
+  }
+
+  .navbar__top-right a {
+    font-size: 0.85rem;
+  }
+
+  .iconos-navbar5,
+  .new-badge_airbnb {
+    display: block;
+    /* Asegura que height funcione correctamente */
+    overflow: hidden;
+    transition: opacity 0.3s ease, transform 0.3s ease, height 0.3s ease, margin 0.3s ease;
+    opacity: 1;
+    transform: scale(1);
+    height: auto;
+    margin-bottom: 4px;
+  }
+
+  .hide-on-scroll {
+    opacity: 0;
+    transform: scale(0.9);
+    height: 0;
+    margin-bottom: 0;
+    pointer-events: none;
+  }
+
+
+  .iconos-navbar5 {
+    width: 50px;
+  }
+
+  .new-badge_airbnb {
+    position: static;
+    font-size: 0.6rem;
+    margin-top: -75px;
+
+
+  }
+}
+
+@media (min-width: 769px) {
+  .navbar__desktop {
+    display: flex;
+    width: 100%;
+  }
+
+  .navbar__left_style_airbnb {
+    flex: 1;
+  }
+
+  .navbar__menu_style_airbnb {
+    flex: 2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+  }
+
+  .navbar__right_style_airbnb {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .navbar__container {
+    flex-direction: row;
+    align-items: center;
+  }
+
+}
+
+@media (min-width: 769px) {
+  .navbar__container {
+    flex-wrap: nowrap;
+  }
+}
+
+body.dark-mode .modo-anfitrion {
+  color: #ffffff !important;
+}
+
+body.dark-mode .navbar__username {
+  color: #ffffff !important;
+}
+
+body.dark-mode .user-email {
+  color: #ffffff !important;
+}
+
+/* Barra fija inferior en móvil */
+
+
+body.dark-mode .navbar__menu_style_airbnb {
+  background-color: #1e1e1e;
+}
+
+.bottom-fixed-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  .navbar_style_airbnb.scrolled .navbar__desktop .navbar__menu_style_airbnb {
+    display: none;
+  }
+}
+
+@media (max-width: 1024px) {
+
+  .navbar__menu_style_airbnb {
+    position: absolute;
+    top: 54px;
+    right: 0;
+    background-color: white;
+    flex-direction: row;
+    /* Asegurar que los elementos del menú se muestren en fila */
+    padding: 0.5rem;
+    width: 100%;
+    z-index: 0100;
+
+  }
+
+
+  .navbar__left_style_airbnb,
+  .navbar__right_style_airbnb {
+    flex: 1 1 100%;
+    justify-content: space-between;
+    width: 100%;
+    padding: 0.5rem 0;
+  }
+
+  .navbar__container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+
+
+  /* Ajustes en los iconos de los elementos */
+  .iconos-navbar5 {
+    width: 60px;
+  }
+
+
+  .new-badge_airbnb {
+    position: static;
+    font-size: 0.6rem;
+    margin-top: -35px;
+    margin-left: -30px;
+  }
+
+  .hide-on-scroll {
+    opacity: 0;
+    transform: scale(0.9);
+    height: 0;
+    margin-bottom: 0;
+    pointer-events: none;
+  }
+}

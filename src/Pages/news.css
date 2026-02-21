@@ -1,0 +1,672 @@
+.container-news {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* Alinear elementos al centro horizontalmente */
+    margin-top: 90px;
+}
+
+.btn-publish {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    margin: 10px;
+}
+
+.btn-publish:hover {
+    background-color: #0056b3;
+}
+
+.card-news {
+    margin-bottom: 20px;
+    width: 100%;
+    max-width: 600px;
+    background-color: rgb(193, 226, 237);
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    color: rgb(1, 24, 41);
+    margin-top: 10px;
+}
+
+.form-news>input {
+    max-width: 90%;
+    padding: 10px;
+    margin: 5px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.form-news>textarea {
+    width: 90%;
+    height: 150px;
+    /* Altura del textarea */
+    padding: 10px;
+    margin: 5px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.form-news-textarea {
+    width: 90%;
+    height: 150px;
+    /* Altura del textarea */
+    padding: 10px;
+    margin: 5px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.modal {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    right: auto;
+    bottom: auto;
+    margin-right: -50%;
+    transform: translate(-50%, -50%);
+    width: 80%;
+    max-width: 500px;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    z-index: 1000;
+}
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 999;
+}
+
+.close-btn {
+    background-color: #f44336;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.card-news>h2 {
+    margin: 0;
+}
+
+.card-news>p {
+    margin: 0;
+}
+
+.card-news>img {
+    max-width: 90%;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+.card-button>button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    margin: 7px;
+}
+
+.card-button>button:hover {
+    background-color: #0056b3;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+progress {
+    width: 100%;
+    height: 20px;
+    margin-top: 10px;
+}
+
+
+/* INICIO DE ESTILOS DAVID*/
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgb(245, 245, 245);
+}
+
+.contenedor-principal {
+    width: 90%;
+    margin: 80px 100px 10px 0px;
+    margin-bottom: -1000px;
+    padding: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+.columna-ancha {
+    flex: 3;
+}
+
+.columna-estrecha {
+    flex: 2;
+}
+
+.elemento {
+    width: 100%;
+    padding: 0;
+    text-align: start;
+    margin-bottom: 0;
+}
+
+.elemento4 {
+    width: 100%;
+    padding: 0;
+    text-align: start;
+    margin-bottom: 0;
+}
+
+.elemento5 {
+    width: 100%;
+    padding: 0;
+    text-align: start;
+    margin-bottom: 0;
+}
+
+.elemento-detalles {
+    padding: 20px;
+    text-align: start;
+    margin-bottom: 0;
+}
+
+.elemento-titulo {
+    padding: 0px;
+    text-align: start;
+    margin-bottom: 0px;
+    font-family: 'ITC Bauhaus';
+    font-size: 25px;
+    
+}
+
+.elemento-titulo h1 {
+    margin-bottom: 5px;
+}
+
+.elemento2 {
+    padding: 0px;
+    width: max-content;
+    margin-bottom: 0px;
+    margin-left: -80px;
+}
+
+.elemento3 {
+    padding: 0;
+    width: max-content;
+    margin-bottom: 0px;
+}
+
+.eventos-textos-detalles {
+    color: rgba(0, 0, 0, 0.5);
+}
+
+a {
+    color: rgb(107, 11, 124);
+    text-decoration: none;
+}
+
+.evento1-image {
+    width: 450px;
+    height: 400px;
+    margin-top: -110px;
+    margin-left: -120px;
+    margin-right: -160px;
+    margin-bottom: -120px;
+    transform: scale(0.3);
+}
+
+.eventos-image {
+    width: 450px;
+    height: 400px;
+    margin-top: -150px;
+    margin-left: -10px;
+    margin-right: -160px;
+    margin-bottom: -200px;
+    transform: scale(0.2);
+}
+
+.marcas-detalles {
+    font-family: Arial, sans-serif;
+    color: rgba(0, 0, 0, 0.5);
+    margin-left: 70px;
+}
+
+.boton-eventos {
+    background-color: rgb(245, 245, 245);
+    color: rgba(0, 0, 0, 0.5);
+    font-size: 40px;
+    padding: 0 0 0 0;
+    margin-top: -10px;
+}
+
+.boton-eventos:hover {
+    background-color: rgb(245, 245, 245);
+    color: rgba(0, 0, 0, 0.5);
+}
+
+.boton-eventos2:hover {
+    background-color: rgb(245, 245, 245);
+    color: rgba(0, 0, 0, 0.5);
+}
+
+.lateral-image {
+    position: relative;
+    width: 300px;
+    margin-left: -140px;
+    margin-right: -50px;
+    margin-top: -850px;
+    margin-bottom: 100px;
+    transform: scale(0.15);
+    bottom: 0;
+}
+
+.imagen-derecha {
+
+    
+    position: relative;
+    right: 0;
+    transform: scale(0.4);
+  margin-right: -165px;
+  margin-top: -750px;
+}
+
+.btn-rosania {
+    background-color: rgb(255, 189, 89);
+    color: white;
+    font-weight: bold;
+    padding: 15px 42px;
+    margin-top: 40px;
+    margin-left: 60px;
+    border-radius: 15px;
+}
+
+
+.btn-mariscal {
+    background-color: rgb(52, 48, 43);
+    color: white;
+    font-weight: bold;
+    margin-top: 40px;
+    margin-left: 20px;
+    padding: 15px 42px;
+    border-radius: 15px;
+}
+
+.contenedor {
+    width: 95%;
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    padding: 35px 0 5px 60px;
+    background-color: #9299ff;
+    border-radius: 15px;
+    margin-top: 0px;
+}
+
+.lado-izquierdo {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+}
+
+.texto {
+    margin: 0;
+    margin-right: -200px;
+    text-align: start;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #fff;
+    font-size: 40px;
+}
+
+.texto2 {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #fff;
+    font-size: 15px;
+    text-align: start;
+
+}
+
+.btn {
+    padding: 12px 24px;
+    border: none;
+    background-color: rgb(255, 189, 89);
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 18px;
+    width: auto;
+    max-width: 200px;
+    text-align: center;
+    border-radius: 15px;
+}
+
+.boton-eventos2 {
+    background-color: rgb(245, 245, 245);
+    color: rgba(0, 0, 0, 0.5);
+    font-size: 40px;
+    padding: 0 0 0 0;
+    margin-top: -10px;
+}
+
+.imagen {
+    max-width: 70%;
+    height: auto;
+    padding: 0;
+}
+
+.imagen2 {
+    max-width: 20%;
+    padding: 0;
+    margin-top: 40px;
+}
+
+.image-section {
+    display: flex;
+    gap: 10px;
+}
+
+.image-section2 {
+    display: flex;
+    gap: 10px;
+}
+
+/* ESTILO PARA PANTALLAS PEQUEÑAS */
+@media only screen and (max-width: 768px) {
+    .contenedor-principal {
+        margin: 10px;
+        padding: 10px;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .contenedor {
+        width: 90%;
+        display: flex;
+        justify-content: start;
+        align-items: start;
+        padding: 20px 40px 15px 20px;
+        background-color: #9299ff;
+        border-radius: 15px;
+    }
+
+    .texto {
+        margin: 0;
+        margin-right: -100px;
+        text-align: start;
+        font-family: Arial, Helvetica, sans-serif;
+        color: #fff;
+        font-size: 40px;
+    }
+
+    .imagen {
+        max-width: 100%;
+        height: auto;
+        padding: 0;
+        margin-left: 40px;
+    }
+
+    .image-section {
+        display: flex;
+        gap: 10px;
+    }
+
+    .image-section2 {
+        margin-bottom: -150px;
+        display: flex;
+        gap: 10px;
+    }
+
+    .columna-ancha,
+    .columna-estrecha {
+        width: 100%;
+        margin: 0;
+        
+    }
+
+    .elemento,
+    .elemento-titulo,
+    .elemento2 {
+        padding: 0;
+        margin-bottom: 10px;
+        width: max-content;
+    }
+
+    .elemento4 {
+        padding: 0;
+        margin-bottom: 0;
+        width: max-content;
+        margin-left: -80px;
+        margin-top: 90px;
+    }
+
+    .elemento3 {
+        padding: 0;
+        margin-bottom: 0;
+        margin-left: 50px;
+    }
+
+    .elemento5 {
+        width: 100%;
+        margin-top: 50px;
+        text-align: start;
+        margin-bottom: 0;
+    }
+
+    .elemento-detalles {
+        padding: 0 0 0 0;
+        text-align: start;
+        margin-bottom: 0;
+        margin-right: 50px;
+    }
+
+    .evento1-image {
+        width: 1000%;
+        margin-left: -250px;
+
+    }
+
+    .eventos-image {
+        width: 100%;
+        height: auto;
+        margin: 0;
+        transform: scale(0.4);
+
+    }
+
+    .btn-detalles,
+    .btn-rosania,
+    .btn-mariscal {
+        width: 40%;
+        margin-bottom: 0;
+        margin-left: 20px;
+        padding: 15px 42px;
+    }
+
+    .boton-eventos {
+        background-color: rgb(245, 245, 245);
+        color: rgba(0, 0, 0, 0.5);
+        font-size: 40px;
+        padding: 0 0 0 0;
+        margin-top: 90px;
+    }
+    .boton-eventos:hover {
+        background-color: rgb(245, 245, 245);
+        color: rgba(0, 0, 0, 0.5);
+    }
+    .boton-eventos2 {
+        background-color: rgb(245, 245, 245);
+        color: rgba(0, 0, 0, 0.5);
+        font-size: 40px;
+        padding: 0 0 0 0;
+        margin-top: -20px;
+    }
+
+    .image-section {
+        align-items: center;
+    }
+
+    .lateral-image,
+    .lateral2-image {
+        display: none;
+    }
+    .container-news {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-top: 90px;
+    }
+    .btn-publish {
+        background-color: #007bff;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        cursor: pointer;
+        border-radius: 5px;
+        margin: 10px;
+    }
+    
+    .btn-publish:hover {
+        background-color: #0056b3;
+    }
+    
+    .card-news {
+        margin-bottom: 20px;
+        width: 100%;
+        max-width: 600px;
+        background-color: rgb(193, 226, 237);
+        border-radius: 10px;
+        padding: 15px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        color: rgb(1, 24, 41);
+        margin-top: 10px;
+    }
+    
+    .form-news>input {
+        max-width: 90%;
+        padding: 10px;
+        margin: 5px 0;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
+    
+    .form-news>textarea {
+        width: 90%;
+        height: 150px;
+        /* Altura del textarea */
+        padding: 10px;
+        margin: 5px 0;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
+    
+    .form-news-textarea {
+        width: 90%;
+        height: 150px;
+        /* Altura del textarea */
+        padding: 10px;
+        margin: 5px 0;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
+    
+    .modal {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        right: auto;
+        bottom: auto;
+        margin-right: -50%;
+        transform: translate(-50%, -50%);
+        width: 80%;
+        max-width: 500px;
+        background-color: #fff;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        z-index: 1000;
+    }
+    
+    .overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-color: rgba(0, 0, 0, 0.5);
+        z-index: 999;
+    }
+    
+    .close-btn {
+        background-color: #f44336;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        cursor: pointer;
+        border-radius: 5px;
+        margin-top: 10px;
+    }
+    
+    .card-news>h2 {
+        margin: 0;
+    }
+    
+    .card-news>p {
+        margin: 0;
+    }
+    
+    .card-news>img {
+        max-width: 90%;
+        border-radius: 10px;
+        margin-top: 10px;
+    }
+    
+    .card-button>button {
+        background-color: #007bff;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        cursor: pointer;
+        border-radius: 5px;
+        margin: 7px;
+    }
+    
+    .card-button>button:hover {
+        background-color: #0056b3;
+    }
+    input,
+    textarea {
+        width: 100%;
+        padding: 10px;
+        margin: 5px 0;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
+    
+    progress {
+        width: 100%;
+        height: 20px;
+        margin-top: 10px;
+    }
+}

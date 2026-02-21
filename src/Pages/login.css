@@ -1,0 +1,167 @@
+/* Contenedor principal */
+.main-container-loggin {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  min-height: 100vh;
+  margin-top: 0px;
+  z-index: 1000;
+ background-image: url(../img/fondoClaro.png) ;
+}
+
+body.dark-mode .main-container-loggin {
+  background-image: url(../img/fondoxp.png);
+}
+.form-lyr-container {
+  background-color: white;
+  padding: 30px;
+  border-radius: 40px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+body.dark-mode .form-lyr-container {
+  background-color: #2B201B;
+  color: #f1f1f1;
+  box-shadow: 0 4px 15px rgb(22, 20, 20);
+  border: #FF820F solid 1px;
+
+}
+body.dark-mode .form-lyr-container {
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+
+@media (max-width: 768px) {
+
+  .form-lyr-container {
+    padding: 20px;
+    max-width: 90%;
+  }
+}
+
+@media (max-width: 480px) {
+  .form-lyr-container {
+    padding: 15px;
+    border-radius: 25px;
+  }
+
+}
+
+.verify-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 400px;
+  margin: auto;
+  padding: 30px;
+  margin-top: 20px;
+}
+
+.verify-logo {
+  width: 30%;
+  height: auto;
+  margin-bottom: -20px;
+}
+
+.verify-title {
+  font-family: 'ITC Bauhaus', Arial, sans-serif;
+  font-size: 20px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.verify-description {
+  font-size: 15px;
+  text-align: center;
+  margin-bottom: 20px;
+  color: #797979;
+}
+
+.verify-warning {
+  color: red;
+  font-size: 14px;
+  text-align: center;
+  margin-top: -10px;
+  margin-bottom: 20px;
+}
+
+.verify-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.verify-resend-btn {
+  background-color: #86b549;
+  color: #fff;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-family: 'ITC Bauhaus', Arial, sans-serif;
+  font-size: 15px;
+  margin-top: 10px;
+}
+
+.verify-resend-btn:hover {
+  background-color: #76a23d;
+}
+
+.verify-resend-btn:disabled {
+  background-color: #a0c67d;
+  cursor: not-allowed;
+}
+
+.verify-logout-btn {
+  background-color: #eb1526;
+  color: #fff;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-family: 'ITC Bauhaus', Arial, sans-serif;
+  font-size: 15px;
+  margin-top: 20px;
+}
+
+.verify-logout-btn:hover {
+  background-color: #c0101f;
+}
+
+/* 🌙 Modo oscuro */
+body.dark-mode .verify-container {
+  background-color: #1f1f1f;
+}
+
+body.dark-mode .verify-title {
+  color: #ffffff;
+}
+
+body.dark-mode .verify-description {
+  color: #cccccc;
+}
+
+body.dark-mode .verify-warning {
+  color: #ff6b6b;
+}
+
+body.dark-mode .verify-resend-btn {
+  background-color: #6fa543;
+}
+
+body.dark-mode .verify-resend-btn:hover {
+  background-color: #5f9138;
+}
+
+body.dark-mode .verify-logout-btn {
+  background-color: #c0101f;
+}
+
+body.dark-mode .verify-logout-btn:hover {
+  background-color: #a30c17;
+}

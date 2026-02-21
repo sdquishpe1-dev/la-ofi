@@ -1,0 +1,347 @@
+.profile-container {
+  max-width: 600px;
+  width: 100%;
+  padding: 20px;
+  background-color: #fff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+.profile-form-wrapper,
+.profile-details {
+  display: flex;
+  flex-direction: column;
+}
+
+
+
+.profile-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px 0;
+  text-align: center;
+  font-size: 20px;
+  background-color: rgb(245, 245, 245);
+}
+
+.profile-subtitle {
+  margin-top: 60px;
+}
+
+.profile-section {
+  position: relative;
+  margin: 10px auto;
+  min-height: 400px;
+  max-height: 570px;
+  width: 95%;
+  border-radius: 10px;
+  background-color: rgb(245, 245, 245);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.profile-title {
+  text-align: center;
+  margin-bottom: 20px;
+  width: 100%;
+  margin-top: 60px;
+}
+
+.profile-title h2 {
+  font-size: 30px;
+  color: #333;
+  margin-bottom: 5px;
+  margin-block-start: 0.33em;
+}
+
+.profile-title p {
+  font-size: 16px;
+  color: #666;
+}
+
+.profile-form {
+  width: 100%;
+  max-width: 825px;
+}
+
+.profile-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.profile-form-column {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.profile-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.profile-form-group p {
+  font-weight: bold;
+  color: #333;
+}
+
+.profile-form-group input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+.profile-buttons {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.profile-buttons button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-size: 16px;
+}
+
+.profile-buttons button[type='submit'] {
+  background-color: #007bff;
+  color: white;
+}
+
+.profile-buttons button[type='submit']:hover {
+  background-color: #0056b3;
+}
+
+.profile-buttons button[type='button'] {
+  background-color: #e98132;
+  color: white;
+}
+
+.avatar-modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: white;
+  padding: 20px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+  border-radius: 10px;
+  z-index: 1000;
+  width: 300px;
+  text-align: center;
+}
+
+.avatar-selection-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.avatar-close-btn {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background-color: #e21c1c;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.avatar-save-btn {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background-color: #e98132;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.avatar-save-btn:hover {
+  background-color: #000000;
+}
+
+.avatar-change-btn {
+  margin-left: 20px;
+  padding: 10px 20px;
+  background-color: #78e16f;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.avatar-change-btn:hover {
+  background-color: #66c85a;
+}
+
+.profile-avatar-section {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.floating-label-wrapper {
+  position: relative;
+  margin-bottom: 10px;
+  width: 100%;
+}
+
+.floating-label-wrapper input {
+  width: 100%;
+  padding: 12px 8px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  outline: none;
+  background-color: transparent;
+  transition: border-color 0.3s, background-color 0.3s;
+}
+
+.floating-label-wrapper input:focus {
+  border-color: #007bff;
+  background-color: #f9f9f9;
+}
+
+.floating-label-wrapper label {
+  position: absolute;
+  top: 50%;
+  left: 8px;
+  transform: translateY(-50%);
+  font-size: 16px;
+  color: #aaa;
+  pointer-events: none;
+  transition: all 0.3s;
+}
+
+.floating-label-wrapper input:focus + label,
+.floating-label-wrapper input:not(:placeholder-shown) + label {
+  top: 0;
+  left: 8px;
+  font-size: 12px;
+  color: #959494;
+  background-color: white;
+  padding: 0 4px;
+}
+
+.profile-spacing {
+  margin-top: 125px;
+}
+
+@media (max-width: 1024px) {
+  .avatar-change-btn {
+    margin-left: 22px;
+  }
+
+  .avatar-selection-list {
+    margin-top: -22px;
+  }
+
+  .avatar-modal {
+    padding: 9px;
+  }
+
+  .profile-form-wrapper {
+    padding-right: 26px;
+  }
+}
+
+@media (max-width: 746px) {
+  .profile-form-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+  }
+
+  .profile-section {
+    max-height: 677px;
+  }
+
+  .profile-header {
+    margin-top: 20px;
+  }
+
+  .floating-label-wrapper input {
+    width: 100%;
+  }
+}
+body.dark-mode .profile-container,
+body.dark-mode .profile-section {
+  background-color: #1e1e1e;
+  color: #e0e0e0;
+}
+
+body.dark-mode .profile-title h2,
+body.dark-mode .profile-title p {
+  color: #f0f0f0;
+}
+
+body.dark-mode .floating-label-wrapper input {
+  background-color: #2a2a2a;
+  border: 1px solid #555;
+  color: #f0f0f0;
+}
+
+body.dark-mode .floating-label-wrapper input:focus {
+  background-color: #333;
+  border-color: #3399ff;
+}
+
+body.dark-mode .floating-label-wrapper label {
+  color: #aaa;
+}
+
+body.dark-mode .floating-label-wrapper input:focus + label,
+body.dark-mode .floating-label-wrapper input:not(:placeholder-shown) + label {
+  background-color: #1e1e1e;
+  color: #ccc;
+}
+
+body.dark-mode .avatar-change-btn {
+  background-color: #5cb85c;
+}
+
+body.dark-mode .avatar-change-btn:hover {
+  background-color: #4cae4c;
+}
+
+body.dark-mode .avatar-save-btn:hover {
+  background-color: #ff9900;
+}
+
+body.dark-mode .profile-buttons button:hover {
+  opacity: 0.9;
+}
+
+body.dark-mode .avatar-selection-list img {
+  background-color: #333;
+  border-radius: 10px;
+}
+
+body.dark-mode .avatar-selection-list img:hover {
+  outline: 2px solid #3399ff;
+}
+body.dark-mode .profile-container2 {
+    background-color: #333;
+
+}

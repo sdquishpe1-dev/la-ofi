@@ -1,0 +1,52 @@
+.privacy-container {
+    max-width: 900px;
+    margin: 3rem auto;
+    padding: 3rem 4rem;
+    border: 1px solid #ccc;
+    border-left: 5px solid #2a4d69;
+    background-color: #fdfdfd;
+    font-family: 'Georgia', serif;
+    color: #2c2c2c;
+    line-height: 1.8;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    border-radius: 6px;
+  }
+  
+  .privacy-title {
+    font-size: 2.4rem;
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+    color: #2a4d69;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 0.5rem;
+  }
+  
+  .privacy-container p {
+    margin-bottom: 1.5rem;
+    font-size: 1.05rem;
+  }
+  
+  .privacy-container strong {
+    font-weight: 600;
+  }
+  
+  .privacy-container a {
+    color: #1a3e5d;
+    text-decoration: none;
+    border-bottom: 1px dotted #1a3e5d;
+    transition: border-color 0.3s;
+  }
+  
+  .privacy-container a:hover {
+    border-color: transparent;
+  }
+  
+  .privacy-note {
+    font-size: 0.95rem;
+    color: #555;
+    font-style: italic;
+    border-top: 1px dashed #ccc;
+    padding-top: 1rem;
+    margin-top: 2rem;
+  }
+  

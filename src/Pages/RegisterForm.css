@@ -1,0 +1,364 @@
+.form-container-reg {
+    margin-left: 15px;
+    width: 90%;
+    display: grid;
+    gap: 8px;
+    grid-template-columns: 1fr 1fr;
+    /* Dos columnas de igual tamaño */
+    margin-top: 15px;
+}
+
+.logor {
+    width: 60%;
+    /* Para que ocupe todo el ancho disponible */
+    height: auto;
+    /* Para que mantenga las proporciones */
+    margin-bottom: 7px;
+    margin-right: 135px;
+    margin-left: 60px;
+}
+
+.info-message2 {
+    text-align: left;
+    margin-left: 40px;
+    margin-bottom: 25px;
+    margin-top: -10px;
+    text-decoration: underline;
+
+}
+
+/* Estilo para el campo input con borde verde */
+.name input {
+    border: 2px solid #7678ed;
+    /* Borde verde de 2px */
+    padding: 10px;
+    /* Aumenta el padding para un mejor espacio interno */
+    border-radius: 4px;
+    /* Añade esquinas redondeadas */
+    outline: none;
+    margin-bottom: -5px;
+}
+
+/* Opción para cambiar el borde al hacer focus */
+.name input:focus {
+    border-color: rgb(81, 50, 205);
+    /* Cambia a un verde más brillante al hacer focus */
+    box-shadow: 0 0 5px rgb(78, 50, 205);
+    /* Añade un efecto de sombra verde al hacer focus */
+}
+
+.name p {
+    margin-left: -150px;
+    margin-bottom: 5px;
+
+}
+/* Estilo para el campo input con borde verde */
+.lastname input {
+    border: 2px solid #7678ed;
+    /* Borde verde de 2px */
+    padding: 10px;
+    /* Aumenta el padding para un mejor espacio interno */
+    border-radius: 4px;
+    /* Añade esquinas redondeadas */
+    outline: none;
+    margin-bottom: -5px;
+}
+
+/* Opción para cambiar el borde al hacer focus */
+.lastname input:focus {
+    border-color: rgb(81, 50, 205);
+    /* Cambia a un verde más brillante al hacer focus */
+    box-shadow: 0 0 5px rgb(78, 50, 205);
+    /* Añade un efecto de sombra verde al hacer focus */
+}
+.lastname p {
+    margin-left: -150px;
+    margin-bottom: 5px;
+}
+/* Estilo para el campo input con borde verde */
+.email_r input {
+    border: 2px solid #7678ed;
+    /* Borde verde de 2px */
+    padding: 10px;
+    /* Aumenta el padding para un mejor espacio interno */
+    border-radius: 4px;
+    /* Añade esquinas redondeadas */
+    outline: none;
+    margin-bottom: -5px;
+}
+
+/* Opción para cambiar el borde al hacer focus */
+.email_r input:focus {
+    border-color: rgb(81, 50, 205);
+    /* Cambia a un verde más brillante al hacer focus */
+    box-shadow: 0 0 5px rgb(78, 50, 205);
+    /* Añade un efecto de sombra verde al hacer focus */
+}
+.email_r p {
+    margin-left: -150px;
+    margin-bottom: 5px;
+}
+/* Estilo para el campo input con borde verde */
+.pass input {
+    border: 2px solid #7678ed;
+    /* Borde verde de 2px */
+    padding: 10px;
+    /* Aumenta el padding para un mejor espacio interno */
+    border-radius: 4px;
+    /* Añade esquinas redondeadas */
+    outline: none;
+    margin-bottom: -5px;
+}
+
+/* Opción para cambiar el borde al hacer focus */
+.pass input:focus {
+    border-color: rgb(81, 50, 205);
+    /* Cambia a un verde más brillante al hacer focus */
+    box-shadow: 0 0 5px rgb(78, 50, 205);
+    /* Añade un efecto de sombra verde al hacer focus */
+}
+.pass p {
+    margin-left: -130px;
+    margin-bottom: 5px;
+}
+/* Estilo para el campo input con borde verde */
+.confpass input {
+    border: 2px solid #7678ed;
+    /* Borde verde de 2px */
+    padding: 10px;
+    /* Aumenta el padding para un mejor espacio interno */
+    border-radius: 4px;
+    /* Añade esquinas redondeadas */
+    outline: none;
+    margin-bottom: -5px;
+}
+
+/* Opción para cambiar el borde al hacer focus */
+.confpass input:focus {
+    border-color: rgb(81, 50, 205);
+    /* Cambia a un verde más brillante al hacer focus */
+    box-shadow: 0 0 5px rgb(78, 50, 205);
+    /* Añade un efecto de sombra verde al hacer focus */
+}
+.confpass p {
+    margin-left: -50px;
+    margin-bottom: 5px;
+}
+/* Estilo para el campo input con borde verde */
+.cedula input {
+    border: 2px solid #7678ed;
+    /* Borde verde de 2px */
+    padding: 10px;
+    /* Aumenta el padding para un mejor espacio interno */
+    border-radius: 4px;
+    /* Añade esquinas redondeadas */
+    outline: none;
+    margin-bottom: -5px;
+}
+
+/* Opción para cambiar el borde al hacer focus */
+.cedula input:focus {
+    border-color: rgb(81, 50, 205);
+    /* Cambia a un verde más brillante al hacer focus */
+    box-shadow: 0 0 5px rgb(78, 50, 205);
+    /* Añade un efecto de sombra verde al hacer focus */
+}
+.cedula p {
+    margin-left: -150px;
+    margin-bottom: 5px;
+}
+/* Estilo para el campo input con borde verde */
+.ruc input {
+    border: 2px solid #7678ed;
+    /* Borde verde de 2px */
+    padding: 10px;
+    /* Aumenta el padding para un mejor espacio interno */
+    border-radius: 4px;
+    /* Añade esquinas redondeadas */
+    outline: none;
+    margin-bottom: 15px;
+}
+
+/* Opción para cambiar el borde al hacer focus */
+.ruc input:focus {
+    border-color: rgb(81, 50, 205);
+    /* Cambia a un verde más brillante al hacer focus */
+    box-shadow: 0 0 5px rgb(78, 50, 205);
+    /* Añade un efecto de sombra verde al hacer focus */
+}
+.ruc p {
+    margin-left: -150px;
+    margin-bottom: 5px;
+}
+.name,
+.lastname,
+.email_r,
+.pass,
+.confpass,
+.cedula,
+.ruc {
+    margin-top: 6px;
+    position: relative;
+    width: 90%;
+    /* Asegura que el contenedor del campo ocupe todo el ancho disponible */
+}
+
+/* Ajustes para los campos de entrada y etiquetas */
+input {
+    width: 100%;
+    padding: 6px;
+    /* Aumentar el padding para más espacio dentro del input */
+    font-size: 14px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+    background: #fff;
+    /* Asegura un fondo blanco para el input */
+}
+
+input:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+/* Estilos generales para los labels */
+label {
+    position: absolute;
+    left: 15px;
+    /* Ajustar la distancia desde el borde izquierdo */
+    top: 15px;
+    /* Ajusta la posición vertical inicial del label */
+    font-size: 14px;
+    color: #666;
+    transition: 0.2s ease all;
+    pointer-events: none;
+    /* Evita que el label interfiera con los clics del input */
+    background-color: #f9f9f9;
+    /* Fondo de la etiqueta para que se vea bien sobre el input */
+    padding: 0 5px;
+    /* Espacio alrededor del texto de la etiqueta */
+}
+
+/* Estilos específicos para los labels cuando el campo está enfocado o tiene valor */
+input:focus+label,
+input:not(:placeholder-shown)+label {
+    top: -10px;
+    /* Mueve la etiqueta arriba cuando el input está enfocado o tiene valor */
+    font-size: 12px;
+    color: #007bff;
+}
+
+
+
+
+
+
+/* Estilos para el contenedor del checkbox y el botón */
+.checkbox-container {
+    display: flex;
+    align-items: center;
+    margin-top: -112px;
+    margin-left: 234px;
+    grid-column: span 2;
+    /* Ocupa ambas columnas */
+}
+
+/* Estilos para el checkbox */
+.checkbox-container input[type="checkbox"] {
+    margin-right: 10px;
+}
+
+/* Estilos para el botón de registro */
+.registarse {
+    margin-top: -48px;
+    text-align: center;
+    grid-column: span 2;
+    /* Ocupa ambas columnas */
+}
+
+.btn-reg {
+    background-color: #1c9f03;
+    font-family: 'ITC Bauhaus', Arial, sans-serif;
+    color: #fff;
+    padding: 10px 40px;
+    margin-top: 50px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 20px;
+    transition: background-color 0.3s;
+}
+
+.btn-reg:hover {
+    background-color: #1c9f03;
+}
+
+
+
+
+/* Estilos para el modal */
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 51%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    width: 80%;
+    max-width: 500px;
+    position: relative;
+}
+
+.close {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.modal-body {
+    margin-bottom: 20px;
+}
+
+.modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.modal-actions button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+.modal-actions .btn-secondary {
+    background-color: #f0f0f0;
+    color: #333;
+}
+
+.modal-actions .btn-secondary:hover {
+    background-color: #e0e0e0;
+}
+
+.modal-actions button:first-child {
+    background-color: #007bff;
+    color: #fff;
+}
+
+.modal-actions button:first-child:hover {
+    background-color: #0056b3;
+}

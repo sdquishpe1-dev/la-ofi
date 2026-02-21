@@ -1,0 +1,18 @@
+.place-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin: 20px 0;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
+    width: 80%; /* Ajusta el ancho del card */
+    max-width: 400px; /* Añade un máximo ancho si es necesario */
+}
+.place-card img {
+    width: 80%;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}

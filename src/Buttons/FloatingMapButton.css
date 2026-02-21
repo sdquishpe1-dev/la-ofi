@@ -1,0 +1,41 @@
+.floating-map-btn {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #1976d2;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 12px 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    z-index: 990;
+  }
+  @media (max-width: 768px) {
+    .floating-map-btn {
+        bottom: 70px;
+
+    }
+  }
+  
+  .floating-map-btn:hover {
+    background-color: #1565c0;
+  }
+  
+  /* Modo oscuro si el body tiene la clase dark-mode */
+  body.dark-mode .floating-map-btn {
+    background-color: #424242;
+    color: #fff;
+    box-shadow: 0 4px 8px rgba(255, 255, 255, 0.1);
+  }
+  
+  body.dark-mode .floating-map-btn:hover {
+    background-color: #303030;
+  }
+  

@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "laofi-f175b",
+  "private_key_id": "63ece660b73eedcc64ffc6b302eadf03dae525d9",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDZDzEZRPmKauUg\nWpE2wOE1VxIf/i1BIRP6Y0CftBLzm3uZ31AgFgY1wEm/1pkcZcTA+40mqShc1rTy\nJHRQ1toXnf0ry7tTju3n+H/LQJGb7wCvQWPTDZ8MQxl0/F2LefAOD/hJWlm/1o+s\n92WnDA2G44JNP8gp58zCEFvyFDevo5g2oTtQ1PjZa+zTEpf2rdos0fMVuzN7XXx8\neOdZrBepDa7AJ8j0KJIU2bSj912Z9J60WjVBV80WZYA60F56itt9RkgS6/RAvjYk\nIrUR0RXhSJ+fqzCgMX+vMfnEeV9FyAQueiT2fwM5nf43T3I2+6FTQKq91/LlR0sm\neQTUNAVfAgMBAAECggEAL4Od0dRBc8VWhrCMnRm3sr9unkY7jcg54VOcr9jxVRYy\nBkrV9VAc5+NBwZauSYMVgNEP4uigh0IQtfi45YFCmGzjIJUmWnItLdw9zTZDKYk1\n8yczPN38dOizR+J+b6uvmsRwK0512wKSzOATBnAi/eYLffF6VYICVnDST7mRPwb/\nNWXbQz/8tnflFmpz+smK3jUVL72IN423vVSr2E+WlVkl/VKFgp4bUvN3liWQS2nJ\n2NN+iXki44Y5yOh9aCrym0bYKNbHMTpfnlal+OSdL3wLFQVU24vkYXXblRNZj8Ug\nIzhkO7OSQ09+Gi7vYT3Pu+veGDq5VJ2wgHkh2AJ4oQKBgQD8q4FSDDs5vXG5pKvF\n40BssLHMvNYcjmfv+Sa1JBHkaBd0AcfRA78YtJknE+Tc7+WMp1aSip8TLNyQeI5F\nDNeZWC3NBnxjgLlrE6d3GmuGwbWrV/ne4l7Zk6773z2d9QFYI5a40h/Dh1T2miOB\nNK2A/HxmMCkIvjj6u1+96RHItwKBgQDb64nTVb6vimO0qCV3XfSW7Ln7XM7R9E/2\ndMCiQazr0pRPQbPlJWrnGhu/ZF4xIYKA0dpatgN9MVuWcZhkAfKX3ee0DNjrghHX\nJn871U2J6TJ5xmsVsj8AzkaNEIswN9pEZPV9sxjw/E826H5SAnZd1iYy/hcZj1J1\n/xLPxFVwmQKBgQDJIpW9hLMY0a/YQjfjPXYpj7bZ7nDbJpmitEmV5PLBSgNxe4Fe\n54aV2h4Yt4N2RRoMj6Eg4myjTRD/iJhoa0KtdT5weXtHkk8H6AtlioiSK1282jm0\nrasntKKVKi7YsRKy4RG4arySYAbIkAc3cYG0rkkw56GirhqZrdMXUJOxnQKBgQC8\nQK/GfEuysGARMS6BM6g/2XyKszNHfj9E1URgoJ+JbsUN40w/BvyvvyWpfB01KV4x\nL3Ie3Fe4PxwLeEnesdwcLBQ/iA/X6YukBIw9h6XMPBa9LyBTfjV4VxsFfffn2qe4\njEOoyjq7bv/QHMylHv577OjeFatocctAvow31fTdYQKBgH8ily9TC7zWbbCRszsc\ny31CImUUmVscSzWclwMqeycAXpClrLCDhP/kFDafES8x8s6GWKtoW56yLGN1tduR\ngZmMu91Y9Q7u0KX328lZHLalZWTdb90J+dnovveXT447qwfMbkkE4pNbwrkrXIVA\nfbhuNBSwdh+eGSc6JAM0EpI2\n-----END PRIVATE KEY-----\n",
+  "client_email": "laofi-calendar-service@laofi-f175b.iam.gserviceaccount.com",
+  "client_id": "117821629276356809586",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/laofi-calendar-service%40laofi-f175b.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

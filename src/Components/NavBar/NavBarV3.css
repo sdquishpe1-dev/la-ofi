@@ -1,0 +1,455 @@
+/* Navbar.scss */
+
+/* Estilo general para el navbar */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease, display 0.3s ease, top 0.3s ease;
+    padding: 0.5rem;
+    box-shadow: 0 2px rgb(224, 224, 224);
+
+}
+.iconos-navbar6{
+    width: 80px;
+}
+.navbar.scrolled{
+    top: -10px;
+}
+/* Contenedor principal de tipoespacios */
+.tipoespacios-menu {
+    border-top: 1px solid rgb(224, 224, 224);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    width: 100%;
+    text-align: center;
+    align-items: center;
+}
+
+.new-badge_c {
+    background-color: #ffbd59;
+    color: white;
+    font-size: 0.6rem;
+    padding: 2px 6px;
+    border-radius: 12px;
+    position: absolute;
+    top: 25px;
+    right: 800px;
+}
+
+.tipoespacio-item {
+    display: flex;
+    flex-direction: column;
+    /* Apilamos verticalmente */
+    align-items: center;
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.tipoespacio-item:hover {
+    opacity: 0.9;
+}
+
+
+.tipoespacio-icono {
+    width: 54px;
+    /* tamaño del ícono */
+    object-fit: contain;
+
+}
+
+
+.navbar.scrolled {
+    background-color: rgb(255, 255, 255);
+    /* Cambiar fondo cuando se hace scroll */
+    opacity: 0.95;
+    /* Ajustar la opacidad cuando se hace scroll */
+    box-shadow: 0 2px 8px rgb(184, 184, 184);
+    /* Sombra cuando se hace scroll */
+    margin-top: -5px;
+}
+
+.tipoespacio-icono.scrolled {
+    display: none;
+}
+
+/* Contenedor del navbar */
+.navbar__container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+    box-sizing: border-box;
+    position: relative;
+    
+}
+
+
+/* Estilo para el logo */
+.navbar__logo {
+    display: flex;
+    align-items: center;
+    font-size: 1.25rem;
+    font-weight: bold;
+}
+
+.navbar__logo .logo-img {
+    width: 60px;
+    height: auto;
+    margin-right: 1rem;
+}
+
+/* Estilo para el menú */
+.navbar__menu_c {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+
+    margin-right: 1rem;
+    transition: max-height 0.3s ease-in-out;
+    margin-left: 0px !important;
+    flex: 2;
+    justify-content: center;
+    gap: 1.5rem;
+    list-style: none;
+    height: 70px;
+}
+
+.navbar__menu_c.scrolled{
+    height: 50px;
+}
+.navbar__menu_c li {
+    list-style: none;
+}
+
+.navbar__menu_c li a {
+    text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  position: relative;
+}
+
+.navbar__menu li a:hover {
+    color: rgb(255, 189, 89);
+    border-radius: 15px;
+}
+
+/* Estilos para el menú hamburguesa */
+.navbar__hamburger {
+    display: none;
+    cursor: pointer;
+}
+
+
+.navbar__hamburger.open {
+    display: block;
+}
+
+@media (max-width: 768px) {
+    .navbar__container{
+        display: none;
+    }
+    .navbar__menu_c {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: #fffcfc;
+
+        padding: 1rem;
+        gap: 1rem;
+        z-index: 40;
+        transition: max-height 0.3s ease-in-out;
+        overflow: hidden;
+        max-height: 0;
+    }
+
+    .navbar__menu_c.open {
+        display: flex;
+        max-height: 500px;
+    }
+
+    .navbar__hamburger {
+        display: block;
+        margin-right: 30px;
+    }
+
+    .navbar__menu_c li {
+        text-align: left;
+    }
+
+
+    .logo-img {
+        width: 40px;
+        /* Ajusta el tamaño del logo */
+    }
+
+    .navbar__menu_c {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: #fff;
+        padding: 1rem;
+        gap: 1rem;
+    }
+
+    .navbar__menu_c.open {
+        display: flex;
+    }
+
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 1rem;
+    }
+
+    .tipoespacios-menu {
+        border-top: 1px solid rgb(224, 224, 224);
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0px;
+        width: 100%;
+        text-align: center;
+        align-items: center;
+    }
+
+    .tipoespacio-item {
+        display: flex;
+        flex-direction: column;
+        /* Apilamos verticalmente */
+        align-items: center;
+        cursor: pointer;
+        transition: background-color 0.3s;
+
+    }
+
+    .tipoespacio-icono {
+        width: 40px;
+
+    }
+
+    span {
+        font-size: 10px;
+    }
+}
+.navbar__right {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 1rem;
+}
+.navbar__account {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.navbar__color_letra{
+    color: #000;
+}
+.navbar__color_letra:hover{
+    color: #FF820F;
+}
+body.dark-mode .navbar__color_letra{
+    color: #fff;
+}
+body.dark-mode .navbar__color_letra:hover{
+    color: #FF820F;
+}
+.navbar__account-button {
+    display: flex;
+    align-items: center;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: rgb(0, 0, 0);
+    background-color: rgb(255, 189, 89);
+    border-radius: 15px;
+    gap: 0.5rem;
+    margin-top: -7px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.navbar__account-button:hover {
+    color: rgb(255, 189, 89);
+    border-radius: 15px;
+
+}
+
+.navbar__avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+}
+
+.navbar__username {
+    font-size: 0.9rem;
+    color: rgb(0, 0, 0);
+    margin-right: 0.3rem;
+}
+
+.navbar__icon {
+    font-size: 1rem;
+    color: white;
+}
+
+.navbar__submenu_2 {
+    position: absolute;
+    top: 80px;
+    right: 0;
+    background-color: #e4e4e4;
+    color: rgb(0, 0, 0);
+    list-style: none;
+    padding: 0.5rem 0;
+    margin: 0;
+    border-radius: 0.5rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    z-index: 100;
+    padding: 10px;
+}
+
+.navbar__submenu_2 li {
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    white-space: nowrap;
+
+}
+
+.navbar__submenu_2 li:hover {
+    border-radius: 15px;
+    color: rgb(255, 189, 89);
+}
+
+.navbar.menu-open {
+    background-color: rgb(255, 189, 89);
+    opacity: 1;
+    box-shadow: 0 2px 8px rgb(89, 92, 255);
+}
+
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 60px;
+    height: 32px;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #000;
+    /* negro en modo claro por defecto */
+    border-radius: 34px;
+    cursor: pointer;
+    transition: background-color 0.4s;
+}
+
+/* Cambiar fondo a azul cuando está activado (modo oscuro) */
+.switch input:checked+.slider {
+    background-color: #ffbd59;
+}
+
+/* El círculo deslizante */
+
+/* Deslizar el círculo a la derecha cuando está activado */
+.switch input:checked+.slider::before {
+    transform: translateX(26px);
+}
+
+
+/* Mover el ícono junto con el círculo al activarse */
+.switch input:checked+.slider .thumb-icon {
+    transform: translateX(26px);
+}
+
+/* === MODO CLARO (por defecto, ya está en tu CSS) === */
+body.light-mode .navbar {
+    background-color: white;
+    color: black;
+}
+
+body.light-mode .navbar__menu_c li a {
+    color: black;
+}
+
+body.light-mode .navbar__menu_c li a:hover {
+    color: rgb(255, 189, 89);
+}
+
+body.light-mode .navbar__account-button {
+    background-color: rgb(255, 189, 89);
+    color: black;
+}
+
+body.light-mode .navbar__submenu_2 {
+    background-color: #e4e4e4;
+    color: black;
+}
+
+/* === MODO OSCURO === */
+body.dark-mode .navbar {
+    background-color: #1a1a1a;
+    color: white;
+    box-shadow: 0 2px 8px rgba(255, 255, 255, 0.1);
+}
+
+body.dark-mode .navbar__menu_c li a {
+    color: white;
+}
+
+body.dark-mode .navbar__menu_c li a:hover {
+    color: rgb(255, 189, 89);
+}
+
+body.dark-mode .navbar__account-button {
+    background-color: #333;
+    color: rgb(255, 189, 89);
+}
+
+body.dark-mode .navbar__submenu_2 {
+    background-color: #2b2b2b;
+    color: white;
+}
+
+body.dark-mode .navbar__submenu_2 li:hover {
+    color: rgb(255, 189, 89);
+}
+
+body.dark-mode .navbar__menu_c {
+    background-color: #1a1a1a;
+}
+
+body.dark-mode .tipoespacios-menu {
+    background-color: #1a1a1a;
+}

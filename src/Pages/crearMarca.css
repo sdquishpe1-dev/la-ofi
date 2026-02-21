@@ -1,0 +1,98 @@
+.crear-marca-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.mensaje {
+  text-align: center;
+  margin-bottom: 1rem;
+  font-weight: bold;
+  color: green;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.form-field {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-field.full {
+  grid-column: span 2;
+}
+
+.form-field input,
+.form-field textarea {
+  padding: 1rem 0.75rem 0.25rem;
+  border: none;
+  border-bottom: 2px solid #ccc;
+  outline: none;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+  background: transparent;
+}
+
+.form-field input:focus,
+.form-field textarea:focus {
+  border-bottom-color: #3f51b5;
+}
+
+.form-field label {
+  position: absolute;
+  top: 1rem;
+  left: 0.75rem;
+  color: #999;
+  pointer-events: none;
+  transition: 0.2s ease all;
+  font-size: 1rem;
+}
+
+.form-field input:focus + label,
+.form-field input:not(:placeholder-shown) + label,
+.form-field textarea:focus + label,
+.form-field textarea:not(:placeholder-shown) + label {
+  top: -0.6rem;
+  left: 0.5rem;
+  font-size: 0.75rem;
+  color: #3f51b5;
+  background: white;
+  padding: 0 0.25rem;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.submit-button {
+  padding: 1rem 2rem;
+  font-size: 1rem;
+  border: none;
+  background-color: #3f51b5;
+  color: white;
+  cursor: pointer;
+  align-self: center;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+.submit-button:hover {
+  background-color: #303f9f;
+}

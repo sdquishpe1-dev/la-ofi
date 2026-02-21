@@ -1,0 +1,76 @@
+.eventos-widget {
+  position: fixed;
+  z-index: 995;
+  background-color: #ffbd59;
+  color: #000;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  transition: all 0.3s ease-in-out;
+  overflow: hidden;
+}
+
+/* Layout header del widget */
+.eventos-widget__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.6rem 1rem;
+}
+
+/* Botón de abrir/cerrar iframe */
+.eventos-widget__button {
+  background: none;
+  border: none;
+  color: #000;
+  font-weight: bold;
+  font-size: 0.95rem;
+  cursor: pointer;
+  padding: 0;
+}
+
+.eventos-widget__button:hover {
+  text-decoration: underline;
+}
+
+/* Botón de cierre total */
+.eventos-widget__close {
+  background: transparent;
+  border: none;
+  font-size: 1.2rem;
+  color: #000;
+  cursor: pointer;
+}
+
+/* Contenedor del iframe */
+.eventos-widget__iframe-container {
+  width: 100%;
+  height: 400px;
+  background: #fff;
+  border-top: 1px solid #ccc;
+}
+
+/* POSICIONAMIENTO RESPONSIVE */
+@media (max-width: 768px) {
+  .eventos-widget {
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    border-radius: 12px 12px 0 0;
+  }
+}
+
+@media (min-width: 769px) {
+  .eventos-widget {
+    bottom: 30px;
+    right: 30px;
+    width: 360px;
+  }
+
+  .eventos-widget.expanded {
+    height: 500px;
+  }
+}
+
+.eventos-widget:not(.expanded) {
+  height: auto;
+}

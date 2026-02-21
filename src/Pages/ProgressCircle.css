@@ -1,0 +1,88 @@
+/* ProgressCircle.css */
+.circular-progress {
+    position: relative;
+    width: 300px;  /* Aumenta el ancho del círculo */
+    height: 300px; /* Aumenta el alto del círculo */
+    fill: none;
+    stroke-width: 40; /* Aumenta el grosor del borde */
+    stroke-linecap: round;
+  }
+  
+  .circular-progress svg {
+    
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transform: rotate(-90deg); /* Mantiene el inicio del trazo en la parte superior */
+  }
+  
+  
+  
+  /* Ajusta la circunferencia del círculo */
+  .circle-bg {
+    stroke: #bd5d5d;
+    r: 130; /* Radio más grande */
+    cx: 150;
+    cy: 150;
+  }
+  .circle-bg2 {
+    stroke: #bd5d5d;
+    r: 90; /* Radio más grande */
+    cx: 150;
+    cy: 150;
+  }
+  
+  .circle-progress {
+    stroke: #648dcb;
+    r: 130; /* Radio más grande */
+    cx: 150;
+    cy: 150;
+    stroke-dasharray: 816.8; /* Nueva circunferencia: 2 * PI * r */
+    stroke-dashoffset: 816.8; /* Inicia vacío */
+    transition: stroke-dashoffset 1s linear;
+  }
+  .circle-progress2 {
+    stroke: #5f5e5e;
+    r: 90; /* Radio más grande */
+    cx: 150;
+    cy: 150;
+    stroke-dasharray: 565,486; /* Nueva circunferencia: 2 * PI * r */
+    stroke-dashoffset: 565,486; /* Inicia vacío */
+    transition: stroke-dashoffset 1s linear;
+  }
+  
+  .progress-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .logo-center {
+    width: 120px; /* Aumenta el tamaño del logo */
+    height: 120px;
+  }
+  
+  .circle-logo-bg {
+    stroke: black;
+    position: absolute;
+    transform: translate(15%, 16%);
+    align-items: center;
+    justify-content: center;
+    stroke-width: 0.5;
+  }
+  .progress-text {
+    font-size: 20px;
+    font-weight: bold;
+    fill: rgb(0, 0, 0); /* Color del texto */
+  }
+  
+  .progress-text2 {
+    font-size: 16px;
+    font-weight: bold;
+    fill: rgb(0, 0, 0);
+  }
+  

@@ -1,0 +1,382 @@
+
+
+.logo-login{
+  width: 30%;
+  margin-bottom: -25px;
+}
+
+.text-loggin {
+  font-size: 20px;
+  text-align: center;
+}
+
+/* Floating label styles */
+.floating-label2 {
+  position: relative;
+  width: 100%;
+}
+
+.floating-label2 input {
+  width: 90%;
+  padding: 12px 8px;
+  border: 1px solid #FF820F;
+  border-radius: 5px;
+  background-color: transparent;
+  transition: 0.3s;
+}
+
+.floating-label2 input:focus {
+  border-color: #FF820F;
+}
+
+.floating-label2 label {
+  position: absolute;
+  top: 50%;
+  left: 10px;
+  transform: translateY(-50%);
+  font-size: 13px;
+  color: #aaa;
+  transition: 0.3s;
+  background-color: #fff;
+}
+
+.floating-label2 input:focus + label,
+.floating-label2 input:not(:placeholder-shown) + label {
+  top: 0;
+  font-size: 12px;
+  color: #aaa;
+  
+}
+
+/* Mueve el label hacia arriba si el input tiene contenido */
+.floating-label2 input:focus + label,
+.floating-label2 input.filled + label {
+  top: 0;
+  font-size: 12px;
+  color: #555;
+}
+
+
+/* Custom checkbox */
+.custom-checkbox {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.custom-checkbox input {
+  display: none;
+}
+
+.custom-checkbox .checkmark {
+  width: 18px;
+  height: 18px;
+  background-color: #ccc;
+  border-radius: 4px;
+  margin-right: 10px;
+  position: relative;
+}
+
+.custom-checkbox input:checked + .checkmark {
+  background-color: #FF820F;
+}
+
+.custom-checkbox .checkmark::after {
+  content: '';
+  position: absolute;
+  top: 4px;
+  left: 6px;
+  width: 5px;
+  height: 10px;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.custom-checkbox input:checked + .checkmark::after {
+  opacity: 1;
+}
+
+/* Forgot password link */
+.forgot-password {
+  margin-left: auto;
+  font-size: 14px;
+  transition: color 0.3s;
+  
+}
+
+
+
+
+.info-message {
+  margin-top: 20px;
+  font-size: 15px;
+  text-align: center;
+}
+
+.clickable {
+  color: #FF820F;
+  cursor: pointer;
+}
+
+.clickable:hover {
+  color: #d86800;
+  text-decoration: underline;
+}
+.auth-bnt{
+  background-color: #ff820f;
+}
+
+.buttonlog button {
+    background-color: #FF820F;
+    color: #fff;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+ 
+}
+
+
+/* Mensaje de error */
+.error-message {
+  color: red;
+  font-size: 14px;
+  margin-top: 0px;
+  margin-right: 70px;
+  margin-bottom: 0px;
+}
+
+/* Input con error */
+.floating-label2 input.error {
+  border-color: red;
+}
+
+/* Estilo del input al enfocarse */
+.floating-label2 input:focus {
+  border-color: #FF820F;
+}
+
+.floating-label2 input.error:focus {
+  border-color: red;
+}
+
+.iconerror {
+
+  color: red;
+  margin-left: 20px;
+}
+
+.fondoError {
+  background-color: #f8d7da;
+  display: flex;
+  padding: 20px;
+  border-radius: 5px;
+  margin-top: 0px;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  
+  
+}
+
+/* Label en rojo si el input tiene un error */
+.floating-label2 input.error + label {
+  color: red;
+}
+
+
+
+/* Input con error al enfocarse */
+.floating-label2 input.error:focus {
+  border-color: red;
+}
+
+.btn-google {
+  background-color: #4285F4  !important;
+  color: #fff;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.btn-auth {
+  background-color: #FF820F  !important;
+  color: #fff;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+
+.btn-google:hover {
+  background-color: #7fadf7  !important;
+}
+
+.auth-title {
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+  font-family: 'ITC Bauhaus', Arial, sans-serif;
+}
+
+.auth-description {
+  text-align: center;
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 1rem;
+}
+
+.auth-alert {
+  background-color: #f8d7da;
+  color: #721c24;
+  padding: 10px 15px;
+  border-radius: 5px;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.divider {
+  text-align: center;
+  margin: 1rem 0;
+  font-size: 0.8rem;
+  color: #888;
+  position: relative;
+}
+
+.divider::before,
+.divider::after {
+  content: '';
+  position: absolute;
+  height: 1px;
+  width: 35%;
+  top: 50%;
+  background: #ccc;
+}
+
+.divider::before {
+  left: 0;
+}
+
+.divider::after {
+  right: 0;
+}
+
+.full-width {
+  width: 100%;
+}
+
+.auth-footer {
+  text-align: center;
+  font-size: 0.9rem;
+  margin-top: 1rem;
+}
+body.dark-mode .auth-footer {
+  color: #cccccc;
+}
+
+.btn-auth:hover{
+background-color: #fd9533 !important;
+}
+body.dark-mode {
+  background-color: #2B201B;
+  color: #f1f1f1;
+}
+
+
+
+body.dark-mode .auth-title,
+body.dark-mode .text-loggin {
+  color: #ffffff;
+}
+
+body.dark-mode .auth-description {
+  color: #cccccc;
+}
+
+body.dark-mode .floating-label2 input {
+  background-color: transparent;
+  color: #ffffff;
+  border-color: #FF820F;
+}
+
+body.dark-mode .floating-label2 input::placeholder {
+  color: #999;
+}
+
+body.dark-mode .floating-label2 label {
+  background-color: #2a2a2a;
+  color: #aaa;
+}
+
+body.dark-mode .floating-label2 input:focus + label,
+body.dark-mode .floating-label2 input:not(:placeholder-shown) + label {
+  color: #ff820f;
+}
+
+body.dark-mode .floating-label2 input.filled + label {
+  color: #ffffff;
+}
+
+body.dark-mode .forgot-password,
+body.dark-mode .clickable {
+  color: #ff820f;
+}
+
+body.dark-mode .clickable:hover {
+  color: #ffa94d;
+}
+
+body.dark-mode .btn {
+  background-color: #ff820f;
+  color: #ffffff;
+}
+
+body.dark-mode .btn:hover {
+  background-color: #fd9533;
+}
+
+body.dark-mode .btn-google {
+  background-color: #4285F4 !important;
+  color: white;
+}
+
+body.dark-mode .btn-google:hover {
+  background-color: #7fadf7 !important;
+}
+
+body.dark-mode .auth-alert {
+  background-color: #5c2c2e;
+  color: #f8d7da;
+}
+
+body.dark-mode .divider {
+  color: #aaaaaa;
+}
+
+body.dark-mode .divider::before,
+body.dark-mode .divider::after {
+  background: #555;
+}
+
+body.dark-mode .fondoError {
+  background-color: #5c2c2e;
+  color: #f8d7da;
+}
+
+body.dark-mode .logo-login {
+  filter: brightness(1.1);
+}

@@ -1,0 +1,193 @@
+/* Fondo oscuro semitransparente */
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(43, 32, 27, 0.85);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+  animation: fadeInOverlay 0.5s ease forwards;
+}
+
+@keyframes fadeInOverlay {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Popup con entrada suave */
+.popup-tarjeta {
+  background-color: #F6F4F1;
+  padding: 30px 45px;
+  border-radius: 18px;
+  box-shadow:
+    0 4px 30px rgba(255, 130, 15, 0.4),
+    0 0 10px 3px rgba(255, 130, 15, 0.3);
+  max-width: 420px;
+  text-align: center;
+  font-family: 'Arial', sans-serif;
+  color: #2B201B;
+  position: relative;
+  animation: popupIn 0.6s cubic-bezier(0.68, -0.55, 0.27, 1.55) forwards;
+  transform-origin: center bottom;
+}
+
+@keyframes popupIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.8) translateY(40px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+/* Título y párrafo con efecto typing */
+@keyframes typing {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+@keyframes blink-caret {
+  0%, 100% { border-color: transparent; }
+  50% { border-color: #FF820F; }
+}
+
+.popup-tarjeta h2,
+.popup-tarjeta p {
+  overflow: hidden;
+  white-space: nowrap;
+  border-right: 3px solid #FF820F;
+  display: inline-block;
+  margin: 0 auto 10px auto;
+  font-weight: 700;
+  animation:
+    typing 3s steps(40, end) forwards,
+    blink-caret 0.75s step-end infinite;
+  max-width: 100%;
+}
+
+/* Ajusta párrafo para que tenga líneas normales, no forced nowrap */
+.popup-tarjeta p {
+  white-space: normal;
+  border: none;
+  animation: none;
+  margin-bottom: 20px;
+  font-weight: 400;
+  color: #4a4032;
+}
+
+/* Botón con resplandor y transición suave */
+.cta-btn {
+  background-color: #FF820F;
+  color: #F6F4F1;
+  border: none;
+  padding: 14px 36px;
+  border-radius: 40px;
+  font-weight: 700;
+  font-size: 18px;
+  cursor: pointer;
+  box-shadow:
+    0 0 8px #FF820F,
+    0 0 20px #FF820F66;
+  transition: background-color 0.3s ease, box-shadow 0.4s ease;
+}
+
+.cta-btn:hover {
+  background-color: #e06f00;
+  box-shadow:
+    0 0 12px #e06f00,
+    0 0 28px #e06f0044,
+    0 0 40px #e06f0022;
+}
+
+/* Botón cerrar */
+.cerrar-btn {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  background: transparent;
+  border: none;
+  font-size: 28px;
+  cursor: pointer;
+  color: #2B201B;
+  font-weight: 900;
+  transition: color 0.3s ease;
+}
+
+.cerrar-btn:hover {
+  color: #FF820F;
+}
+
+/* Barra de progreso con glow animado */
+.progress-bar {
+  position: relative;
+  height: 6px;
+  width: 100%;
+  margin-top: 25px;
+  background-color: #ddd;
+  border-radius: 5px;
+  overflow: hidden;
+  box-shadow: inset 0 0 6px #FF820F44;
+}
+
+.progress-bar::before {
+  content: "";
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(90deg, #FF820F, #FFD186, #FF820F);
+  animation: progressAnim linear forwards;
+  animation-duration: var(--animation-duration, 3000ms);
+  left: 0;
+  top: 0;
+  transform-origin: left;
+  filter: drop-shadow(0 0 5px #FF820FAA);
+}
+
+@keyframes progressAnim {
+  from { transform: scaleX(1); }
+  to { transform: scaleX(0); }
+}
+
+/* Modo oscuro */
+
+body.dark-mode .popup-overlay {
+  background-color: rgba(246, 244, 241, 0.9);
+}
+
+body.dark-mode .popup-tarjeta {
+  background-color: #2B201B;
+  color: #F6F4F1;
+  box-shadow:
+    0 4px 30px rgba(255, 130, 15, 0.8),
+    0 0 10px 5px #FF820F99;
+}
+
+body.dark-mode .popup-tarjeta h2 {
+  color: #FFB347;
+}
+
+body.dark-mode .cta-btn {
+  background-color: #FFB347;
+  color: #2B201B;
+  box-shadow:
+    0 0 15px #FFB347,
+    0 0 30px #FFB34766;
+}
+
+body.dark-mode .cta-btn:hover {
+  background-color: #e0a020;
+}
+
+body.dark-mode .cerrar-btn {
+  color: #F6F4F1;
+}
+
+body.dark-mode .cerrar-btn:hover {
+  color: #FFB347;
+}

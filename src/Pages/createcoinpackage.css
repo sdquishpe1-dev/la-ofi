@@ -1,0 +1,207 @@
+.create-package-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  margin-top: 70px;
+}
+
+.create-package-title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.container {
+  max-width: 600px;
+  width: 100%;
+  padding: 20px;
+  background-color: #fff;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  margin-bottom: 20px; /* Espacio entre el formulario y la lista */
+}
+
+.form-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.Campo {
+  margin-bottom: 15px;
+  width: 100%;
+}
+
+.Campo label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.Campo input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 4px;
+  border: 1px solid #ddd;
+}
+
+.picker {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.color-picker {
+  max-width: 45%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.Campo .btn {
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  text-align: center;
+}
+
+.Campo .btn:hover {
+  background-color: #0056b3;
+}
+
+.package-list {
+  max-width: 600px;
+  width: 100%;
+  background-color: #fff;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.package-list h2 {
+  margin-bottom: 10px;
+}
+
+.package-list table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.package-list th, .package-list td {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.package-list th {
+  background-color: #f7f7f7;
+}
+
+.package-list td {
+  background-color: #fff;
+}
+
+.package-list button {
+  padding: 5px 10px;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.package-list button:hover {
+  background-color: #0056b3;
+}
+
+/* Modal Styles */
+.modal-container {
+  background: white;
+  padding: 2rem;
+  max-width: 500px;
+  margin: auto;
+  border-radius: 10px;
+  position: relative;
+}
+
+.overlay-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Toggle button styles */
+.btn-toggle {
+  font-size: 1.125rem;
+  background-color: transparent !important;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-toggle.active {
+  color: #28a745;
+}
+
+.btn-toggle.inactive {
+  color: #dc3545;
+}
+
+.btn-toggle:hover {
+  opacity: 0.8;
+}
+.color-box {
+  width: 30px;
+  height: 30px;
+  border-radius: 10px; /* Hace el div redondo */
+}
+.package-list {
+  overflow-x: auto;
+  width: 100%; /* Asegura que la tabla ocupe el 100% del ancho disponible */
+}
+
+@media (max-width: 768px) {
+
+  .package-list table {
+    width: 100% !important; /* Asegura que la tabla ocupe todo el ancho en pantallas pequeñas */
+    display: block;
+    overflow-x: auto;
+    margin-left: 25%;
+  }
+
+  .package-list table th,
+  .package-list table td {
+    white-space: nowrap;
+    padding: 10px;
+  }
+
+  .package-list table thead {
+    display: none; /* Oculta el encabezado en móviles */
+  }
+
+  .package-list table tr {
+    display: block;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+  }
+
+  .package-list table td {
+    display: block;
+    text-align: right;
+    padding: 8px;
+  }
+
+  .package-list table td::before {
+    content: attr(data-label);
+    font-weight: bold;
+    text-transform: uppercase;
+    display: block;
+  }
+}

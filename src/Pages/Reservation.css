@@ -1,0 +1,159 @@
+/* General Styles */
+.reservation-container {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+/* Estilos específicos para Reservation */
+.reservation-main-content {
+    display: flex;
+    flex-direction: column; /* Cambia a column para que el MapShow ocupe el ancho completo */
+    align-items: center;
+    margin-top: 90px; /* Ajusta el margen superior */
+    width: 100%; /* Ancho completo */
+}
+
+.reservation-h1,
+.reservation-h2 {
+    text-align: center;
+}
+
+/* Estilos para el formulario de reserva */
+.reservation-section {
+    width: 100%;
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #fff;
+}
+
+.reservation-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.reservation-form h2,
+.reservation-form p {
+    margin: 10px 0;
+}
+
+.reservation-slider-container {
+    width: 100%;
+    margin: 20px 0;
+}
+
+.reservation-slider {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.reservation-confirmar {
+    padding: 10px 20px;
+    background-color: #007BFF;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.reservation-confirmar:hover {
+    background-color: #0056b3;
+}
+
+.reservation-reservas-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.reservation-reservation {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin: 10px 0;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    width: 100%;
+    max-width: 600px;
+}
+
+.reservation-reservation p {
+    margin: 5px 0;
+}
+
+.reservation-btn-edit, .reservation-btn-delete {
+    padding: 5px 10px;
+    margin: 5px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.reservation-btn-edit {
+    background-color: #28a745;
+    color: #fff;
+}
+
+.reservation-btn-edit:hover {
+    background-color: #218838;
+}
+
+.reservation-btn-delete {
+    background-color: #dc3545;
+    color: #fff;
+}
+
+.reservation-btn-delete:hover {
+    background-color: #c82333;
+}
+
+/* Estilos adicionales para el QR */
+.qr-code-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.qr-code-container h2 {
+    margin-bottom: 20px;
+}
+
+.qr-code {
+    margin: 20px 0;
+}
+
+/* Estilos para el modal */
+.reservation-modal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80%;
+    max-width: 600px;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+}
+
+.reservation-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 999;
+}

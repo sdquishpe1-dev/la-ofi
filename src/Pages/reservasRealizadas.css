@@ -1,0 +1,202 @@
+
+.resv-presentation {
+  padding: 2rem;
+}
+
+
+@media screen and (max-width: 768px)  {
+  .resv-presentation{
+    margin-top: 20px;
+  }
+}
+.resv-background {
+  background-color: #ffffff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.05);
+}
+
+body.dark-mode .resv-background {
+  background-color: #1e1e1e;
+}
+
+.resv-title {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  color: #2b201b;
+}
+
+body.dark-mode .resv-title {
+  color: #ff820f;
+}
+
+.resv-search {
+  padding: 0.6rem 1rem;
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+}
+
+body.dark-mode .resv-search {
+  background-color: #2a2a2a;
+  color: white;
+  border: 1px solid #444;
+}
+
+.resv-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  flex-wrap: wrap;
+}
+
+.resv-grid {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.resv-column {
+  flex: 1 1 300px;
+}
+
+.resv-image {
+  width: 100%;
+  max-width: 300px;
+  border-radius: 10px;
+}
+
+.resv-info {
+  margin-top: 1rem;
+}
+
+.resv-header,
+.resv-user,
+.resv-type {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 0.6rem;
+}
+
+.resv-icon {
+  margin-right: 0.5rem;
+  color: #ff820f;
+}
+
+.resv-logo {
+  width: 40px;
+  height: 40px;
+}
+
+.resv-section-title {
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.resv-detail {
+  margin-bottom: 0.8rem;
+}
+
+.resv-divider {
+  height: 1px;
+  background-color: #ccc;
+  margin: 0.8rem 0;
+}
+
+body.dark-mode .resv-divider {
+  background-color: #444;
+}
+
+.resv-review-btn {
+  margin-top: 1rem;
+  padding: 0.6rem 1.2rem;
+  background-color: #ff820f;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+}
+
+.resv-nav-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 2rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.resv-nav-btn.prev {
+  left: -30px;
+}
+
+.resv-nav-btn.next {
+  right: -30px;
+}
+
+.resv-modal {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 12px;
+  max-width: 500px;
+  margin: 2rem auto;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+body.dark-mode .resv-modal {
+  background-color: #1e1e1e;
+}
+
+.resv-comment {
+  margin-top: 1rem;
+}
+
+.resv-textarea {
+  width: 100%;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  padding: 1rem;
+}
+
+body.dark-mode .resv-textarea {
+  background-color: #2a2a2a;
+  color: white;
+  border: 1px solid #555;
+}
+
+.resv-modal-actions {
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+}
+
+.resv-btn {
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  border: none;
+  font-weight: bold;
+}
+
+.resv-btn.cancel {
+  background-color: #ccc;
+}
+
+.resv-btn.save {
+  background-color: #28a745;
+  color: white;
+}
+
+body.dark-mode .resv-btn.cancel {
+  background-color: #444;
+  color: white;
+}
+
+body.dark-mode .resv-btn.save {
+  background-color: #1f8e3e;
+}

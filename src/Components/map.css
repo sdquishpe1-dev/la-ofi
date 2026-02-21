@@ -1,0 +1,21 @@
+.map-container {
+    flex: 1;
+    height: 100%;
+    position: relative;
+}
+
+.map-wrapper {
+    height: 100%;
+    width: 100%;
+    position: relative;
+}
+
+.leaflet-top, .leaflet-bottom {
+    z-index: 400; /* Asegúrate de que los controles del mapa estén en un z-index alto */
+}
+
+.leaflet-control-container {
+    top: 10px; /* Ajusta esta posición según sea necesario */
+    left: 10px;
+    right: unset; /* Resetea cualquier posición previa */
+}

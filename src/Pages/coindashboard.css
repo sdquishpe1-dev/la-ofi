@@ -1,0 +1,183 @@
+.coinsdash-container {
+  font-family: 'Poppins', sans-serif;
+  background-image:url('../img/fondoxp.png');
+  color: white;
+  padding: 20px;
+  max-width: 400px;
+  margin: auto;
+}
+
+.coinsdash-top {
+  text-align: center;
+  letter-spacing: 5px;
+  font-size: 14px;
+  color: #ccc;
+}
+
+.coinsdash-logo {
+  font-size: 40px;
+  text-align: center;
+  font-weight: bold;
+  color: white;
+}
+.coinsdash-logo img{
+  max-width: 240px;
+  margin-top: -30px;
+}
+
+
+.dot-orange {
+  color: orange;
+}
+
+.coinsdash-user {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  margin-top: -20px;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.welcome-text {
+  margin: 0;
+  font-weight: bold;
+  font-size: 14px;
+  color: antiquewhite;
+}
+
+.work-text {
+  margin: 0;
+  font-size: 12px;
+  color: #aaa;
+}
+
+.notif-icon {
+  position: relative;
+  font-size: 20px;
+  color: white;
+}
+
+.notif-dot {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  background: orange;
+  color: black;
+  font-size: 10px;
+  border-radius: 50%;
+  padding: 2px 5px;
+}
+
+.coinsdash-balance-card {
+  background: #2a2a2a;
+  border-radius: 15px;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+.balance-label {
+  font-size: 13px;
+  color: #ccc;
+  margin-bottom: 5px;
+}
+
+.balance-value {
+  font-size: 34px;
+  font-weight: bold;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.amount {
+  color: white;
+  font-size: 45px;
+  margin-top: 0px;
+}
+
+.coinsdash-banner {
+  background: orange;
+  color: white;
+  text-align: center;
+  padding: 12px;
+  font-weight: bold;
+  font-size: 16px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  letter-spacing: 4px;
+}
+
+.coinsdash-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  text-align: center;
+}
+
+.grid-item {
+  background: #2a2a2a;
+  border-radius: 15px;
+  transition: background 0.3s;
+}
+
+.grid-item img {
+  height: 200px;
+  margin-bottom: 8px;
+}
+
+.grid-item p {
+  margin: 0;
+  font-size: 13px;
+  text-transform: uppercase;
+}
+
+.grid-item:hover {
+  background: #383838;
+}
+
+.coinsdash-footer {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 12px;
+  letter-spacing: 4px;
+  color: #888;
+}
+@media (min-width: 768px) {
+  .coinsdash-container {
+    display: flex;
+    max-width: 1400px;
+
+    gap: 60px; /* ← aumenta este valor para más separación */
+  }
+
+  .coinsdash-grid {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 columnas */
+    gap: 15px;
+  }
+
+  .coinsdash-main-content {
+    flex: 2;
+  }
+
+  .grid-item img {
+    height: 160px;
+  }
+
+  .coinsdash-footer {
+    margin-top: 60px;
+  }
+}

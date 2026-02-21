@@ -1,0 +1,308 @@
+.fb_perfil_contenedor {
+  max-width: 1100px;
+  margin: auto;
+  font-family: 'Segoe UI', sans-serif;
+  position: relative;
+  background-color: #fff;
+}
+
+.fb_perfil_portada {
+  height: 220px;
+  background: linear-gradient(120deg, #b17852, #ff8616);
+}
+
+.fb_perfil_foto-grande {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 4px solid #fff;
+  position: absolute;
+  top: 140px;
+  left: 30px;
+  background: white;
+  z-index: 2;
+}
+
+.fb_perfil_foto-grande img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.fb_perfil_contenido {
+  padding: 2rem 1rem;
+  padding-top: 5rem;
+}
+
+.fb_perfil_encabezado {
+  margin-left: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.fb_perfil_encabezado h1 {
+  font-size: 2rem;
+  margin: 0;
+}
+
+.fb_perfil_tipo {
+  color: #666;
+  margin-left: 1rem;
+}
+
+.fb_perfil_boton-editar {
+  background: #1877f2;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 1rem;
+}
+
+.fb_perfil_boton-editar:hover {
+  background: #145db2;
+}
+
+.fb_perfil_layout {
+  display: flex;
+  flex-direction: row;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+/* Izquierda: info */
+.fb_perfil_columna-izquierda {
+  flex: 1;
+  min-width: 280px;
+}
+
+/* Derecha: servicios */
+.fb_perfil_columna-derecha {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Tarjetas generales */
+.fb_perfil_card {
+  background: #f0f2f5;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.05);
+}
+
+/* Servicios como post estilo Facebook */
+.fb_perfil_card-servicio {
+  background: #ffffff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.fb_perfil_card-servicio img {
+  width: 100%;
+  border-radius: 8px;
+  margin-top: 0.5rem;
+  object-fit: cover;
+}
+
+/* Lista redes */
+.fb_perfil_redes {
+  list-style: none;
+  padding-left: 0;
+}
+
+.fb_perfil_redes li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.6rem;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .fb_perfil_layout {
+    flex-direction: column;
+  }
+  .fb_perfil_contenedor{
+    margin-top: 20px;
+  }
+
+  .fb_perfil_encabezado {
+    margin-left: 0;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .fb_perfil_foto-grande {
+    left: 50%;
+    transform: translateX(-50%);
+    top: 120px;
+  }
+}
+.fb_perfil_modal_overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.fb_perfil_modal {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 500px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+.fb_perfil_modal h2 {
+  margin-top: 0;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.fb_perfil_modal p {
+  color: #555;
+  margin-bottom: 1.5rem;
+}
+
+.fb_perfil_modal_acciones {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.fb_perfil_boton-accion {
+  background-color: #28a745;
+  color: #fff;
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.fb_perfil_boton-accion:hover {
+  background-color: #218838;
+}
+
+.fb_perfil_boton-cerrar {
+  background-color: #dc3545;
+  color: #fff;
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.fb_perfil_boton-cerrar:hover {
+  background-color: #c82333;
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.modal-content {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  width: 90%;
+  max-width: 400px;
+}
+
+.smartconnect-container {
+  padding: 20px;
+  text-align: center;
+}
+
+.smartconnect-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.smartconnect-subtitle {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.smartconnect-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.smartconnect-btn {
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: none;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.download-btn {
+  background-color: #007bff;
+  color: white;
+}
+
+.download-btn:hover {
+  background-color: #0056b3;
+}
+
+.view-btn {
+  background-color: #28a745;
+  color: white;
+}
+
+.view-btn:hover {
+  background-color: #1e7e34;
+}
+
+body.dark-mode .fb_perfil_modal {
+  background: #121212;
+  color: #fff;
+}
+
+body.dark-mode .fb_perfil_modal_acciones button {
+  background-color: #28a745;
+  color: #fff;
+}
+
+body.dark-mode .fb_perfil_modal_acciones button:hover {
+  background-color: #1e7e34;
+}
+body.dark-mode .fb_perfil_modal_acciones button:active {
+  background-color: #1b1b1b;
+}
+body.dark-mode .fb_perfil_contenedor{
+  background-color: #121212;
+}
+body.dark-mode .fb_perfil_card {
+  background-color: #242424;
+}
+body.dark-mode .fb_perfil_card p{
+  color: #fff;
+}

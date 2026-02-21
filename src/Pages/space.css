@@ -1,0 +1,584 @@
+.input-group-space {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* Asegura que los elementos estén distribuidos */
+    width: 70%;
+    /* Ajusta el tamaño del contenedor */
+    padding: 1px;
+    border: 2px solid #fcbf49;
+    border-radius: 50px;
+    overflow: hidden;
+    /* Para que los bordes redondeados apliquen a todos los elementos */
+    background-color: white;
+    margin: 20px auto;
+    /* Centra el contenedor horizontalmente */
+    margin-bottom: -90px;
+}
+
+.input-group-space-table {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* Asegura que los elementos estén distribuidos */
+    width: 80%;
+    /* Ajusta el tamaño del contenedor */
+    padding: 1px;
+    border: 2px solid #fcbf49;
+    border-radius: 50px;
+    overflow: hidden;
+    /* Para que los bordes redondeados apliquen a todos los elementos */
+    background-color: white;
+    margin: 20px auto;
+    /* Centra el contenedor horizontalmente */
+    margin-top: 50px;
+}
+
+.input-space {
+    font-size: 20px;
+    padding: 15px;
+    border: none;
+    outline: none;
+    width: 50%;
+}
+
+.rounded-select {
+    padding: 10px;
+    font-size: 18px;
+    color: rgb(88, 84, 76);
+    border: none;
+    outline: none;
+    background-color: white;
+    width: 50%;
+    /* Ajusta el ancho del select */
+    border-right: 1px solid #ccc;
+    /* Agrega separación entre el select y el botón */
+}
+
+.rounded-button-admin {
+    padding: 5px 1px;
+    border: none;
+    border-radius: 50px;
+    font-size: 25px;
+    background-color: #3ba1c8;
+    color: white;
+    margin: auto;
+    cursor: pointer;
+    outline: none;
+    width: 20%;
+    /* Ajusta el tamaño del botón */
+}
+
+.rounded-button:hover {
+    background-color: rgb(255, 165, 0);
+}
+
+
+.contenedor-principal-space {
+    width: 100%;
+    margin-top: 120px;
+}
+
+.columna-1-space {
+    margin-left: 100px;
+    flex: 3;
+}
+
+.columna-2-space {
+    flex: 3;
+}
+
+.vertical-line {
+    border-left: 2px solid rgb(114, 105, 105);
+    height: 600px;
+    margin: 0 20px;
+}
+
+.contenedor-space {
+    width: 95%;
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    padding: 5px 0 5px 60px;
+    border-radius: 15px;
+}
+
+.lado-izquierdo-space {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+}
+
+.image-button {
+    width: 100%;
+    height: auto;
+    padding: 0;
+    border: none;
+    background: none;
+}
+
+.image-button:hover {
+    padding: 0;
+    border: none;
+    background: none;
+}
+
+.image-button img {
+    display: block;
+    width: 50%;
+    height: auto;
+}
+
+
+
+.image2-space {
+    display: block;
+    width: 30%;
+    height: auto;
+    margin-left: 200px;
+}
+
+.image3-space {
+    margin-left: -50px;
+    display: block;
+    width: 50%;
+    height: auto;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.image4-space {
+    display: block;
+    width: 40%;
+    height: auto;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.botones-space {
+    width: 50%;
+    height: auto;
+}
+
+.vertical-text-space {
+    display: inline-block;
+    transform: rotate(-90deg);
+    /* Rotar el texto para que aparezca en vertical */
+    white-space: nowrap;
+    /* Mantiene el texto en posición vertical */
+    font-family: 'ITC Bauhaus', Arial, sans-serif;
+    /* Usando la fuente importada */
+    font-size: 30px;
+    margin-left: -500px;
+    margin-top: 120px;
+}
+
+.btn-spaces {
+    background-color: rgb(251, 235, 120);
+    color: black;
+    font-weight: bold;
+    margin-top: 29px;
+}
+
+/* Estilos para el overlay del modal */
+.ReactModal__Overlay {
+    background-color: rgba(0, 0, 0, 0.7);
+    /* Fondo oscuro y transparente */
+    z-index: 1000;
+    /* Asegura que el overlay esté sobre todo lo demás */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    /* Asegura que el contenido no se desborde */
+}
+
+/* Estilos para el contenido del modal */
+.ReactModal__Content {
+    background-color: #ffffff;
+    /* Fondo blanco */
+    border-radius: 12px;
+    /* Esquinas redondeadas */
+    padding: 30px;
+    /* Espacio interno */
+    width: 100%;
+    max-width: 500px;
+    /* Ancho máximo del modal */
+    max-height: 80vh;
+    /* Limitar la altura máxima al 80% de la pantalla */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    /* Sombra suave */
+    position: relative;
+    animation: fadeIn 0.3s ease-in-out;
+    /* Animación suave al aparecer */
+    overflow-y: auto;
+    /* Agregar scroll vertical si el contenido es muy largo */
+}
+
+/* Estilos adicionales para el scroll */
+.ReactModal__Content::-webkit-scrollbar {
+    width: 8px;
+    /* Ancho de la barra de scroll */
+}
+
+.ReactModal__Content::-webkit-scrollbar-thumb {
+    background-color: rgba(0, 0, 0, 0.2);
+    /* Color del thumb de la barra */
+    border-radius: 10px;
+    /* Bordes redondeados */
+}
+
+.ReactModal__Content::-webkit-scrollbar-thumb:hover {
+    background-color: rgba(0, 0, 0, 0.4);
+    /* Cambia el color al pasar el mouse */
+}
+
+/* Encabezado del modal */
+.ReactModal__Content h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    color: #333;
+    /* Color del texto */
+    font-family: 'Helvetica Neue', sans-serif;
+    /* Fuente elegante */
+    text-align: center;
+    word-break: break-word;
+    /* Romper palabras largas si es necesario */
+}
+
+/* Estilos para los inputs dentro del modal */
+.ReactModal__Content input {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    /* Borde sutil */
+    border-radius: 8px;
+    /* Bordes redondeados */
+    font-size: 1rem;
+    color: #333;
+    /* Color del texto */
+    background-color: #f9f9f9;
+    transition: border-color 0.2s ease-in-out;
+}
+
+.ReactModal__Content input:focus {
+    border-color: rgb(48, 86, 158);
+    /* Borde azul cuando se selecciona */
+    outline: none;
+}
+
+/* Botones */
+.ReactModal__Content button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease-in-out;
+}
+
+.ReactModal__Content button[type="submit"] {
+    background-color: rgb(48, 86, 158);
+    color: white;
+}
+
+.ReactModal__Content button[type="submit"]:hover {
+    background-color: #0056b3;
+}
+
+.ReactModal__Content button.close-modal {
+    background-color: #6c757d;
+    color: white;
+}
+
+.ReactModal__Content button.close-modal:hover {
+    background-color: #495057;
+}
+
+/* Botón para eliminar */
+.ReactModal__Content button.delete-button {
+    background-color: #dc3545;
+    color: white;
+}
+
+.ReactModal__Content button.delete-button:hover {
+    background-color: #c82333;
+}
+
+/* Animación para mostrar el modal */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Estilos adicionales para el modal de confirmación de eliminación */
+.confirmation-modal {
+    text-align: center;
+}
+
+.confirmation-modal p {
+    color: #666;
+    margin-bottom: 20px;
+    font-size: 1rem;
+}
+
+/* Estilo para el contenedor del select */
+select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    font-size: 1rem;
+    color: #333;
+    transition: border-color 0.3s ease;
+    appearance: none;
+    /* Remover la flecha predeterminada del select */
+    background-image: url('data:image/svg+xml;charset=US-ASCII,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 4 5"><path fill="%23333" d="M2 0L0 2h4L2 0z"/></svg>');
+    /* Flecha personalizada */
+    background-repeat: no-repeat;
+    background-position: right 12px top 50%;
+    background-size: 12px;
+}
+
+select:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+select option {
+    font-size: 1rem;
+    padding: 10px;
+}
+
+/* Estilo del div contenedor del select */
+div p {
+    font-size: 1rem;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 5px;
+    font-family: 'Helvetica Neue', sans-serif;
+}
+
+/* Estilo cuando se pasa el mouse sobre las opciones del select */
+select option:hover {
+    background-color: #f1f1f1;
+}
+
+.filtrado-map {
+    width: 90%;
+}
+
+/* Contenedor para la tabla con desplazamiento */
+.table-container-space-admin {
+    border-collapse: collapse;
+    width: 90%;
+    overflow-x: auto;
+    overflow-y: auto;
+    border: 1px solid #ddd;
+    margin-top: 20px;
+    margin: 40px;
+    margin-left: 90px;
+}
+
+/* Estilo para los encabezados de la tabla */
+.table-header {
+    background-color: rgb(255, 165, 0);
+    color: white;
+    padding: 10px;
+    text-align: left;
+    position: sticky;
+    top: 0;
+    /* Para que el encabezado permanezca visible al hacer scroll */
+    z-index: 1;
+    /* Mantiene el encabezado en la parte superior */
+}
+
+/* Estilo para las filas de la tabla */
+.table-row {
+    border-bottom: 1px solid #ddd;
+}
+
+/* Estilo para las celdas de la tabla */
+.table-cell {
+    padding: 8px;
+    text-align: left;
+}
+
+/* Estilos para el botón de editar */
+.table-cell button {
+    padding: 5px 10px;
+    background-color: #4CAF50;
+    /* Color verde para editar */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.table-cell button:hover {
+    background-color: #45a049;
+    /* Color más oscuro para editar al pasar el cursor */
+}
+
+/* Estilos para el botón de eliminar */
+.table-cell button:nth-child(2) {
+    background-color: #f44336;
+    /* Color rojo para eliminar */
+}
+
+.table-cell button:nth-child(2):hover {
+    background-color: #e41e1e;
+    /* Color más oscuro para eliminar al pasar el cursor */
+}
+
+/* Estilos para el input de nombre del lugar */
+#nombreLugar {
+    width: 90%;
+}
+
+.input-space {
+    font-size: 20px;
+    padding: 15px;
+    width: 40%;
+    border: none;
+    margin: 0;
+    padding: 10px;
+    outline: none;
+    border-radius: 5px;
+    box-shadow: none;
+    appearance: none;
+    -webkit-appearance: none;
+}
+
+.mapaAdmin {
+    width: 100%;
+    height: 500px;
+    left: -50px;
+}
+
+@media (max-width: 1024px) {
+    .table-container-space-admin {
+        margin-left: 51px;
+        width: 90%;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .input-space {
+        font-size: 15px;
+    }
+
+    .table-container-space-admin {
+        margin-left: 51px;
+        width: 90%;
+        font-size: 15px;
+    }
+}
+
+@media (max-width:695px) {
+    .btn-spaces {
+        margin-left: -100px;
+    }
+
+    .table-container-space-admin {
+        margin-left: 13px;
+        width: 90%;
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 480px) {
+    .btn-spaces {
+        margin-left: -200px;
+    }
+
+    .mapaAdmin {
+        width: 129%;
+        height: 400px;
+        left: -93px;
+    }
+
+    .input-group-space {
+        width: 90%;
+    }
+
+    /* Contenedor para la tabla con desplazamiento */
+    .table-container-space-admin {
+        width: 90%;
+        margin-left: 10px;
+    }
+
+    .rounded-button-admin {
+        padding: 3px 1px;
+        font-size: 12px;
+    }
+
+    .rounded-select {
+        padding: 1px;
+        font-size: 12px;
+        width: 25%;
+        margin-left: 21px;
+    }
+
+    .columna-1-space {
+        flex: 3;
+    }
+
+    .btn-contenedor {
+        margin-left: 110px;
+    }
+}
+
+@media (max-width: 425px) {
+    .rounded-button-admin {
+        padding: 2px;
+        width: 91px;
+    }
+}
+
+@media (max-width: 382px) {
+    .mapaAdmin {
+        width: 132%;
+    }
+}
+
+@media (max-width: 365px) {
+    .mapaAdmin {
+        width: 135%;
+    }
+}
+
+@media (max-width: 340px) {
+    .mapaAdmin {
+        width: 140%;
+    }
+}
+
+@media (max-width: 300px) {
+    .mapaAdmin {
+        width: 145%;
+    }
+}
+
+
+.logo-marca {
+    height: 100px;
+    width: auto;
+    object-fit: cover;
+    margin-top: 40px;
+}

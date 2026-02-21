@@ -1,0 +1,560 @@
+/* Layout principal */
+* {
+  font-family: 'Righteous', sans-serif;
+}
+
+.hero-section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 2rem;
+  background-image: url(../../img/fondoClaro.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  /* Muy suave y claro */
+  gap: 2rem;
+  margin-top: 20px;
+}
+
+body.dark-mode .hero-section {
+  background: #1f2024;
+  /* Gris muy oscuro */
+  background-image: url(../../img/fondoxp.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Logo contenedor */
+.logo-home-cont {
+  height: 200px;
+  background-image: url(../../images/Logo.png);
+  background-size: contain;
+  /* La imagen se adapta sin recortar */
+  background-position: center;
+  background-repeat: no-repeat;
+  margin-bottom: 1.5rem;
+  width: 100%;
+  max-width: 300px;
+  /* Limita tamaño para no estirar demasiado */
+}
+
+body.dark-mode .logo-home-cont {
+  background-image: url(../../img/logoDark.png);
+  height: 180px;
+  /* Ajuste sutil para modo oscuro */
+  margin-bottom: 2rem;
+}
+
+/* Contenedor central */
+.hero-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: space-between;
+  flex: 1;
+  max-width: 1000px;
+  margin-top: 80px;
+}
+
+/* Info lado izquierdo */
+.hero-info {
+  flex: 1;
+  min-width: 300px;
+  max-width: 450px;
+  color: #444;
+  /* Gris oscuro pero suave */
+  line-height: 1.5;
+  font-family: 'Righteous', sans-serif;
+}
+
+body.dark-mode .hero-info {
+  color: #ddd;
+  /* Gris claro para modo oscuro */
+}
+
+/* Botones de acción */
+.action-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.primary-btn {
+  background-color: #2B201B;
+  /* Azul pastel sobrio */
+  color: #2f3e46;
+  /* Azul grisáceo oscuro para texto */
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  user-select: none;
+}
+
+.primary-btn:hover {
+  background-color: #7d99a5;
+  /* Azul pastel un poco más oscuro */
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 10px rgba(241, 123, 13, 0.95);
+}
+
+.primary-btn:active {
+  transform: translateY(1px);
+  box-shadow: none;
+}
+
+body.dark-mode .primary-btn {
+  background-color: #2B201B;
+  /* Azul pastel oscuro para modo oscuro */
+  color: #e0e0e0;
+}
+
+body.dark-mode .primary-btn:hover {
+  background-color: #57707a;
+  color: #fff;
+  box-shadow: 0 6px 10px rgba(241, 123, 13, 0.95);
+
+}
+
+/* Caja de búsqueda */
+.search-box {
+  flex: 1;
+  min-width: 300px;
+  max-width: 450px;
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 6px 12px rgba(163, 188, 195, 0.3);
+  /* Sombra suave azul pastel */
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 6px 15px rgba(241, 123, 13, 0.95);
+
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body.dark-mode .search-box {
+  background: #2a2d34;
+  box-shadow: 0 6px 15px rgba(241, 123, 13, 0.95);
+  color: #e0e0e0;
+}
+
+/* Botones superiores */
+.top-buttons {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 16px 16px 0 0;
+  overflow: hidden;
+}
+
+.top-buttons a {
+  flex: 1;
+  text-decoration: none;
+}
+
+.btn-reserva,
+.btn-servicios,
+.green-btn {
+  width: 100%;
+  padding: 0.9rem 1rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  border-radius: 12px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  user-select: none;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Verde pastel para Reserva */
+.btn-reserva,
+.green-btn {
+  background-color: #ff820f;
+  /* Verde pastel suave */
+  color: #2f4f2f;
+  /* Verde oscuro para texto */
+}
+
+.btn-reserva:hover,
+.green-btn:hover {
+  background-color: #7fc070;
+  color: #fff;
+  box-shadow: 0 4px 8px rgba(241, 123, 13, 0.95);
+}
+
+/* Naranja pastel para Servicios */
+.btn-servicios {
+  background-color: #ff820f;
+  /* Naranja pastel */
+  color: #7a4f1e;
+  /* Marrón oscuro */
+}
+
+.btn-servicios:hover {
+  background-color: #d9a165;
+  color: #fff;
+  box-shadow: 0 4px 8px rgba(241, 123, 13, 0.95);
+}
+
+body.dark-mode .btn-reserva {
+  background-color: #729b70;
+  color: #d6e6d6;
+}
+
+body.dark-mode .btn-reserva:hover {
+  background-color: #597b59;
+  color: #fff;
+}
+
+body.dark-mode .btn-servicios {
+  background-color: #ca7e3e;
+  color: #f9f4e8;
+}
+
+body.dark-mode .btn-servicios:hover {
+  background-color: #9f5f26;
+  color: #fff;
+}
+
+/* Formulario */
+.search-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.search-form h4 {
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+  text-align: center;
+  color: #3c4858;
+}
+
+body.dark-mode .search-form h4 {
+  color: #cbd5e0;
+}
+
+.input-select {
+  padding: 0.6rem 0.8rem;
+  font-size: 1rem;
+  border-radius: 10px;
+  border: 1px solid #b0bec5;
+  /* Gris azulado suave */
+  width: 100%;
+  background-color: #f7f9fa;
+  color: #2e3c43;
+  transition: border-color 0.3s ease, background-color 0.3s ease;
+}
+
+.input-select:focus {
+  outline: none;
+  border-color: #7da9c9;
+  background-color: #e7f0fa;
+}
+
+body.dark-mode .input-select {
+  background: #3a3f48;
+  border: 1px solid #56606a;
+  color: #d0d7dd;
+}
+
+body.dark-mode .input-select:focus {
+  background-color: #4b5360;
+  border-color: #7da9c9;
+  color: #fff;
+}
+
+/* Mensajes de modal */
+.modal-msg {
+  background-color: #f8d7da;
+  color: #721c24;
+  margin-top: 1rem;
+  padding: 1rem 1.2rem;
+  border-left: 5px solid #f44336;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+body.dark-mode .modal-msg {
+  background-color: #5b1f24;
+  color: #f4cccc;
+  border-left-color: #d32f2f;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-section {
+    margin-top: 40px;
+  }
+
+  .hero-content {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero-info,
+  .search-box {
+    max-width: 100%;
+  }
+
+  .action-buttons {
+    justify-content: center;
+  }
+
+  .top-buttons {
+    flex-direction: column;
+    gap: 1rem;
+    align-items: stretch;
+    margin-bottom: 1rem;
+  }
+
+  .btn-reserva,
+  .btn-servicios,
+  .green-btn {
+    border-radius: 12px;
+  }
+}
+
+/* Contenedor logo: centrado total */
+.logo-home-cont {
+  height: 300px;
+  max-width: 300px;
+  margin: 0 auto 1.5rem auto;
+  /* Centra horizontalmente con margen automático */
+  background-image: url(../../images/Logo.png);
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  /* Para centrar verticalmente */
+  align-items: center;
+  justify-content: center;
+}
+
+/* Modo oscuro logo */
+body.dark-mode .logo-home-cont {
+  height: 300px;
+  max-width: 300px;
+  background-image: url(../../img/logoDark.png);
+}
+
+/* Info texto: color blanco puro en dark mode */
+.hero-info {
+  flex: 1;
+  min-width: 300px;
+  max-width: 450px;
+  color: #444;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.5;
+}
+
+body.dark-mode .hero-info {
+  color: #fff;
+  /* Blanco puro para contraste */
+}
+
+/* Texto general */
+.text-1 {
+  font-size: 1.1rem;
+  font-family: 'Righteous', sans-serif;
+  margin-bottom: 1.5rem;
+  font-weight: 500;
+  text-align: center;
+}
+
+body.dark-mode .text-1 {
+  color: #fff;
+  /* Gris oscuro para contraste */
+}
+
+/* Botones de acción: pegados y centrados */
+.action-buttons {
+  display: flex;
+  gap: 0.5rem;
+  /* Espacio pequeño entre botones */
+  justify-content: center;
+  flex-wrap: nowrap;
+  /* No romper línea */
+  margin-top: 1rem;
+}
+
+.primary-btn {
+  background-color: #2B201B;
+  color: #F6F4F1;
+  border: none;
+  padding: 0.75rem 2rem;
+  /* Un poco más ancho para mejor click */
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  user-select: none;
+  min-width: 140px;
+  /* Tamaño mínimo uniforme */
+  text-align: center;
+}
+
+.primary-btn:hover {
+  background-color: #2B201B;
+  color: #F6F4F1;
+  transform: translateY(-4px);
+  box-shadow: 0 6px 10px rgba(241, 123, 13, 0.95);
+}
+
+.primary-btn:active {
+  transform: translateY(1px);
+  box-shadow: none;
+}
+
+body.dark-mode .primary-btn {
+  background-color: #FF820F;
+  color: #F6F4F1;
+}
+
+body.dark-mode .primary-btn:hover {
+  background-color: #F6F4F1;
+  color: #FF820F;
+  box-shadow: 0 4px 8px rgba(241, 123, 13, 0.95);
+
+}
+
+/* Caja búsqueda y botones superiores (respetando diseño y pegados) */
+.top-buttons {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  border-radius: 16px 16px 0 0;
+  overflow: hidden;
+  justify-content: center;
+}
+
+.top-buttons a {
+  flex: 1;
+  text-decoration: none;
+}
+
+.btn-reserva,
+.btn-servicios,
+.green-btn {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  border-radius: 12px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  user-select: none;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(241, 123, 13, 0.1);
+  min-width: 130px;
+}
+
+.btn-reserva,
+.green-btn {
+  background-color: #2B201B;
+  color: #F6F4F1;
+}
+
+.btn-reserva:hover,
+.green-btn:hover {
+  background-color: #F6F4F1;
+  color: #2B201B;
+  box-shadow: 0 4px 8px rgba(241, 123, 13, 0.95);
+}
+
+.btn-servicios {
+
+  background-color: #F6F4F1;
+  color: #2B201B;
+}
+
+.btn-servicios:hover {
+  background-color: #2B201B;
+  color: #F6F4F1;
+  box-shadow: 0 4px 8px rgba(241, 123, 13, 0.95);
+}
+
+body.dark-mode .btn-reserva {
+  background-color: #FF820F;
+  color: #F6F4F1;
+}
+
+body.dark-mode .btn-reserva:hover {
+  background-color: #F6F4F1;
+  color: #FF820F;
+  box-shadow: 0 4px 8px rgba(241, 123, 13, 0.95);
+
+}
+
+body.dark-mode .btn-servicios {
+  background-color: #F6F4F1;
+  color: #FF820F;
+}
+
+body.dark-mode .green-btn {
+  background-color: #F6F4F1;
+  color: #FF820F;
+}
+
+body.dark-mode .btn-servicios:hover {
+  background-color: #FF820F;
+  color: #F6F4F1;
+  box-shadow: 0 4px 8px rgba(241, 123, 13, 0.95);
+
+}
+
+body.dark-mode .green-btn:hover {
+  background-color: #FF820F;
+  color: #F6F4F1;
+  box-shadow: 0 4px 8px rgba(241, 123, 13, 0.95);
+
+}
+
+/* Responsive ajustes */
+@media (max-width: 768px) {
+  .hero-section {
+    margin-top: 40px;
+  }
+
+  .hero-content {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero-info,
+  .search-box {
+    max-width: 100%;
+  }
+
+  .action-buttons {
+    justify-content: center;
+    gap: 1rem;
+    /* Más espacio en móvil */
+  }
+
+  .top-buttons {
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 1rem;
+  }
+
+  .btn-reserva,
+  .btn-servicios,
+  .green-btn {
+    border-radius: 12px;
+    min-width: auto;
+    width: 100%;
+  }
+}

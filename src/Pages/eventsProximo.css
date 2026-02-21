@@ -1,0 +1,21 @@
+.contenedor-events {
+    background-size: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 75px;
+}
+@media(max-width:1111px){
+    .MiecolesNeg1,
+    .MiecolesNeg2,
+    .Kamay1,
+    .Kamay2{
+        width: 78%;
+    }
+}
+
+
+

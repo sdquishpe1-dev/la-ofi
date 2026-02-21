@@ -1,0 +1,436 @@
+/* 🌐 Layout Principal */
+.espacio-container {
+    padding: 2rem;
+  }
+  
+  .espacio-header {
+    text-align: center;
+    margin-bottom: 1.5rem;
+  }
+  
+  .espacio-titulo {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-top: 50px;
+  }
+  
+  .espacio-subtitulo {
+    font-size: 1.2rem;
+    color: #ccc;
+  }
+  
+  /* 🖼️ Carrusel de Imágenes */
+  .espacio-carrusel-multiple {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 2rem;
+  }
+  
+  .carrusel-center {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    width: 100%;
+    max-width: 1000px;
+  }
+  
+  .carrusel-item-multi {
+    flex: 0 0 30%;
+    opacity: 0.5;
+    transform: scale(0.9);
+    transition: all 0.4s ease;
+    z-index: 1;
+  }
+  
+  .carrusel-item-multi.active {
+    flex: 0 0 40%;
+    opacity: 1;
+    transform: scale(1.05);
+    z-index: 2;
+  }
+  
+  .espacio-img-multiple {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  }
+
+  .carrusel-btn {
+    position: absolute;
+    z-index: 10;
+    font-size: 2.5rem;
+    background: rgba(0, 0, 0, 0.4);
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding: 0.5rem 1rem;
+    border-radius: 50%;
+    transition: background 0.3s;
+  }
+  
+  .carrusel-btn:hover {
+    background: rgba(0, 0, 0, 0.7);
+  }
+  
+  .carrusel-prev {
+    left: 10px;
+  }
+  
+  .carrusel-next {
+    right: 10px;
+  }
+  
+  @media (max-width: 768px) {
+    .carrusel-item-multi {
+      flex: 0 0 90%;
+    }
+  
+    .carrusel-item-multi.active {
+      flex: 0 0 95%;
+    }
+  }
+  
+  /* 🧾 Contenido de Información y Reserva */
+  .espacio-content2 {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+  }
+  
+  @media (min-width: 1024px) {
+    .espacio-content2 {
+      flex-direction: row;
+      align-items: flex-start;
+    }
+  }
+  
+  .espacio-info-detalle {
+    flex: 1;
+    padding: 2rem;
+    border-radius: 16px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+  }
+  
+  
+  /* 💰 Precio */
+  .precio {
+    font-weight: bold;
+    margin-top: 0.5rem;
+  }
+  
+
+  /* 📍 Mapa */
+  .espacio-mapa {
+    margin-top: 3rem;
+    border-radius: 16px;
+    overflow: hidden;
+  }
+  
+  .espacio-mapa iframe {
+    width: 100%;
+    height: 300px;
+    border: none;
+  }
+  
+  /* 📅 Tarjeta de Reserva */
+  .reserva-sticky {
+    position: sticky;
+    top: 70px;
+    flex: 1;
+    max-width: 350px;
+  }
+  
+  .reserva-card {
+    background: white;
+    color: black;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  }
+  
+  .reserva-card h3 {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+  }
+  
+  .reserva-fechas,
+  .reserva-horas,
+  .reserva-huespedes {
+    margin-bottom: 1rem;
+  }
+  
+  .reserva-fechas input,
+  .reserva-horas select,
+  .reserva-huespedes select {
+    width: 100%;
+    padding: 0.5rem;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+  }
+  
+  .reserva-horas-rango {
+    display: flex;
+    gap: 0.5rem;
+  }
+  
+  .reserva-horas-rango select {
+    flex: 1;
+    padding: 0.5rem;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+  }
+  
+  /* ✅ Botón principal */
+  .reservar-btn-full {
+    width: 100%;
+    padding: 0.75rem;
+    background: linear-gradient(90deg, #ff385c, #ff0066);
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s;
+  }
+  
+  .reservar-btn-full:hover {
+    background: linear-gradient(90deg, #e6004c, #cc0044);
+  }
+  
+  /* 🌙 Modo Oscuro */
+  body.dark-mode {
+    background-color: #121212;
+    color: #f5f5f5;
+  }
+  
+  .dark-mode .espacio-titulo {
+    color: #ffbd59;
+  }
+  
+  .dark-mode .espacio-subtitulo {
+    color: #ccc;
+  }
+  
+  .dark-mode .espacio-info-detalle {
+    color: #f5f5f5;
+    border: 1px solid #444;
+  }
+  
+  .dark-mode .reservar-btn,
+  .dark-mode .reservar-btn-full {
+    background: linear-gradient(90deg, #ff385c, #ff0066);
+    color: #fff;
+  }
+  
+  .dark-mode .reservar-btn-full:hover {
+    background: linear-gradient(90deg, #e6004c, #cc0044);
+  }
+  
+  .dark-mode .reserva-card {
+    background-color: #1e1e1e;
+    color: #f5f5f5;
+    border: 1px solid #333;
+  }
+  
+  .dark-mode .reserva-card input,
+  .dark-mode .reserva-card select,
+  .dark-mode .reserva-horas-rango select {
+    background-color: #2c2c2c;
+    color: #f5f5f5;
+    border: 1px solid #444;
+  }
+  
+  .dark-mode .reserva-card label {
+    color: #ccc;
+  }
+  
+  .dark-mode .espacio-mapa iframe {
+    filter: grayscale(100%) invert(90%) contrast(120%);
+  }
+  .horas-scroll {
+    display: flex;
+    overflow-x: auto;
+    gap: 0.5rem;
+    padding: 0.5rem 0;
+    scroll-behavior: smooth;
+  }
+  
+  .hora-bloque {
+    min-width: 80px;
+    padding: 0.6rem;
+    text-align: center;
+    background-color: #eee;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    user-select: none;
+    transition: 0.3s ease;
+  }
+  
+  .hora-bloque:hover {
+    background-color: #ccc;
+  }
+  
+  .hora-bloque.activo {
+    background-color: #ff385c;
+    color: white;
+  }
+  
+  .hora-bloque.rango {
+    background-color: #ffc0cb;
+  }
+  
+  /* 🌙 Modo oscuro */
+  .dark-mode .hora-bloque {
+    background-color: #2c2c2c;
+    color: #f5f5f5;
+  }
+  
+  .dark-mode .hora-bloque:hover {
+    background-color: #444;
+  }
+  
+  .dark-mode .hora-bloque.rango {
+    background-color: #803244;
+  }
+  
+  .dark-mode .hora-bloque.activo {
+    background-color: #ff385c;
+    color: white;
+  }
+  .hora-bloque.bloqueada {
+    background-color: #ddd;
+    color: #888;
+    cursor: not-allowed;
+  }
+  
+  .dark-mode .hora-bloque.bloqueada {
+    background-color: #333;
+    color: #777;
+  }
+  .hora-bloque.bloqueada {
+    background-color: #ddd;
+    color: #888;
+    cursor: not-allowed;
+  }
+  
+  .dark-mode .hora-bloque.bloqueada {
+    background-color: #333;
+    color: #777;
+  }
+ /* 📋 Sección principal de reseñas */
+.resenas-section {
+    margin-top: 3rem;
+    padding: 1rem 0;
+    border-top: 1px solid #ddd;
+  }
+  
+  .resenas-section h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  /* 📊 Resumen por categoría */
+  .resena-resumen {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+  }
+  
+  .resena-categoria {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 100px;
+    font-size: 0.95rem;
+  }
+  
+  .resena-categoria p {
+    margin: 0;
+    font-weight: 500;
+    color: #555;
+  }
+  
+  .resena-categoria span {
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-top: 0.3rem;
+  }
+  
+  /* 🧾 Lista de reseñas individuales */
+  .resenas-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+  }
+  
+  /* 🧑 Detalle de una reseña */
+  .resena-item {
+    background: #f9f9f9;
+    border-radius: 12px;
+    padding: 1rem;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    transition: transform 0.2s;
+  }
+  
+  .resena-item:hover {
+    transform: translateY(-2px);
+  }
+  
+  .resena-usuario {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .resena-usuario img {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+  
+  .resena-calificacion {
+    color: #fbbf24;
+    font-size: 1.1rem;
+    margin: 0.3rem 0;
+  }
+  
+  .resena-texto {
+    font-style: italic;
+    color: #333;
+  }
+  
+  /* 🌙 Modo oscuro */
+  body.dark-mode .resena-item {
+    background-color: #1f1f1f;
+    box-shadow: 0 2px 8px rgba(255,255,255,0.05);
+  }
+  
+  body.dark-mode .resena-categoria p,
+  body.dark-mode .resena-texto {
+    color: #ccc;
+  }
+  
+  body.dark-mode .resena-categoria span {
+    color: #f5f5f5;
+  }
+  
+  body.dark-mode .resena-calificacion {
+    color: #ffd966;
+  }
+  
+  body.dark-mode .espacio-info-detalle p {
+    color: #ccc;
+  }
+  .reservar-btn-full:disabled {
+    background: linear-gradient(90deg, #a1a1a1, #a0a0a0);
+  color: #666666; /* Color del texto cuando está deshabilitado */
+  cursor: not-allowed; /* Indica que el botón no es clickeable */
+}

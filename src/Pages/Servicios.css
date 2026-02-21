@@ -1,0 +1,302 @@
+/* AppServicios.css personalizado */
+
+
+.app-servicios {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+.slider-servicios {
+  height: 400px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.overlay-servicios {
+  background-color: rgba(0, 0, 0, 0.5);
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.overlay-servicios h1 {
+  color: white;
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.overlay-servicios .buscador-servicios {
+  background-color: white;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  padding: 0.5rem 1rem;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  width: 90%;
+  max-width: 500px;
+}
+
+.overlay-servicios .buscador-servicios input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+}
+
+.overlay-servicios .buscador-servicios button {
+  background-color: #ff5a5f;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  padding: 0.5rem 0.8rem;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.servicios-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  padding: 2rem 1rem;
+  background-color: white;
+}
+
+.servicio-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 0.9rem;
+  color: #333;
+  width: 80px;
+  text-align: center;
+}
+
+.servicio-item .icono-servicio {
+  font-size: 2rem;
+  color: #ff5a5f;
+  margin-bottom: 0.5rem;
+}
+
+.proyectos-area {
+  padding: 2rem 1rem;
+}
+
+.proyectos-area h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.grid-proyectos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 1rem;
+}
+
+.card-proyecto {
+  background-color: white;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 0 6px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.card-proyecto:hover {
+  transform: translateY(-5px);
+}
+
+.card-proyecto .titulo-proyecto {
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.card-proyecto .rating-proyecto {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+@media (max-width: 768px) {
+  .overlay-servicios h1 {
+    font-size: 1.8rem;
+  }
+
+  .servicios-grid {
+    gap: 1rem;
+  }
+
+  .servicio-item {
+    width: 70px;
+  }
+
+  .overlay-servicios .buscador-servicios {
+    flex-direction: row;
+  }
+}
+
+.destacados-area {
+  padding: 2rem 1rem;
+  background-color: #f8f8f8;
+  text-align: center;
+}
+
+.destacados-area h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  color: #333;
+}
+
+.grid-marcas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.card-marcas {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 0.9rem;
+  color: #333;
+  width: 80px;
+  text-align: center;
+}
+
+.card-marcas:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+}
+.card-marca img{
+  width: 45px;
+}
+.logo-marca {
+  max-width: 180px;
+  max-height: 180px;
+  margin-bottom: 10px;
+  object-fit: contain;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+
+.card-marca h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #222;
+}
+
+.card-marca p {
+  margin: 0.3rem 0 0;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+@media (max-width: 600px) {
+  .destacados-area h2 {
+    font-size: 1.5rem;
+  }
+
+  .logo-marca {
+    width: 48px;
+    height: 48px;
+  }
+
+  .card-marca h3 {
+    font-size: 1rem;
+  }
+
+  .card-marca p {
+    font-size: 0.8rem;
+  }
+}
+
+/* Flechas del carrusel */
+.slick-prev,
+.slick-next {
+  z-index: 10;
+  width: 36px;
+  height: 36px;
+  background-color: rgba(0, 0, 0, 0.4);
+  border-radius: 50%;
+  display: flex !important;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.slick-prev:hover,
+.slick-next:hover {
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+.slick-prev::before,
+.slick-next::before {
+  font-size: 18px;
+  color: white;
+  opacity: 1;
+}
+
+/* Asegura que no desborde */
+.slick-slide {
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+/* Servicios */
+.carousel-servicios .servicio-item {
+  background-color: #f9f9f9;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+}
+
+.carousel-servicios .servicio-item:hover {
+  transform: translateY(-4px);
+}
+
+/* Proyectos */
+.carousel-proyectos .card-proyecto {
+  background-color: #ffffff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* Marcas */
+.carousel-marcas .card-marca {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  border: 2px solid #eee;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+  transition: transform 0.3s;
+}
+
+.carousel-marcas .card-marca:hover {
+  transform: scale(1.03);
+}
+
+.logo-marca {
+  max-width: 80px;
+  max-height: 80px;
+  margin-bottom: 10px;
+  object-fit: contain;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
