@@ -7,12 +7,7 @@
 
 # testing
 /coverage
-#keys
-/functions 
-#token
-/functions/token.json
-#credentials
-/functions/credentials.json
+
 # production
 /build
 
@@ -27,7 +22,7 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
-echo "functions/keys/*.json" >> .gitignore
-echo "functions/token.json" >> .gitignore
-echo "functions/credentials.json" >> .gitignore
+#echo "functions/keys/*.json" >> .gitignore
+#echo "functions/token.json" >> .gitignore
+#echo "functions/credentials.json" >> .gitignore
 
