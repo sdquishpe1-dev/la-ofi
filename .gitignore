@@ -7,7 +7,12 @@
 
 # testing
 /coverage
-
+#keys
+/functions/keys 
+#token
+/functions/token.json
+#credentials
+/functions/credentials.json
 # production
 /build
 
